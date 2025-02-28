@@ -4,20 +4,23 @@ import styles from "./page.module.css";
 import Link from "next/link";
 import { Pagination, Divider } from "@mui/material";
 import React from "react";
-import { useRouter, usePathname } from "next/navigation";
+import { useRouter, usePathname, useSearchParams } from "next/navigation";
 
 export default function WordList() {
   const router = useRouter();
   const pathname = usePathname();
+  const searchParams = useSearchParams();
   const level = pathname.split('/')[1];
   const wordsData = require(`../../data/${level}-words.json`);
-  const [page, setPage] = React.useState(1);
+  const initialPage = parseInt(searchParams.get('page')) || 1;
+  const [page, setPage] = React.useState(initialPage);
   const wordsPerPage = 100;
   const words = wordsData.list || [];
   const totalPages = Math.ceil(words.length / wordsPerPage);
 
   const handlePageChange = (event, value) => {
     setPage(value);
+    router.push(`${pathname}?page=${value}`);
   };
 
   const currentWords = words.slice(
@@ -39,12 +42,12 @@ export default function WordList() {
             <tbody>
               {currentWords.map((word, index) => (
                 <React.Fragment key={word.id}>
-                  <tr>
-                    <td onClick={() => router.push(`/${level}/${word.id}`)} style={{ cursor: 'pointer' }}>{word.id}</td>
-                    <td onClick={() => router.push(`/${level}/${word.id}`)} style={{ cursor: 'pointer' }}>{word.word}</td>
-                    <td onClick={() => router.push(`/${level}/${word.id}`)} style={{ cursor: 'pointer' }}>({word.kana})</td>
-                    <td onClick={() => router.push(`/${level}/${word.id}`)} style={{ cursor: 'pointer' }}>({word.romaji})</td>
-                    <td onClick={() => router.push(`/${level}/${word.id}`)} style={{ cursor: 'pointer' }}>{word.translation}</td>
+                  <tr onClick={() => router.push(`/${level}/${word.id}`)} style={{ cursor: 'pointer' }}>
+                    <td>{word.id}</td>
+                    <td>{word.word}</td>
+                    <td>({word.kana})</td>
+                    <td>({word.romaji})</td>
+                    <td>{word.translation}</td>
                   </tr>
                   {index < currentWords.length - 1 && (
                     <tr>

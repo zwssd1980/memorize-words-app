@@ -18,6 +18,7 @@ export default function WordDetail() {
   const [swipeDirection, setSwipeDirection] = useState(null);
   const wordsData = require(`../../../data/${params.level}-words.json`);
   const words = wordsData.list || [];
+  const currentPage = Math.ceil((words.findIndex(w => w.id === params.id) + 1) / 100);
 
   useEffect(() => {
     const currentWord = words.find(w => w.id === params.id);
@@ -110,9 +111,9 @@ export default function WordDetail() {
     <div className={styles.page}>
       <main className={styles.main}>
         <div className={styles.header}>
-          <Link href={`/${params.level}`} className={styles.backLink}>
-            <ArrowBack /> 返回列表
-          </Link>
+          <button onClick={() => router.push(`/${params.level}?page=${currentPage}`)} className={styles.backLink}>
+            <ArrowBack /> 返回
+          </button>
           <h1 className={styles.title}>单词详情</h1>
         </div>
         <Card 
@@ -126,27 +127,15 @@ export default function WordDetail() {
           <CardContent>
             <div className={styles.wordContent}>
               <div className={styles.wordItem}>
-                <label>序号</label>
-                <span className={styles.wordText}>{words.findIndex(w => w.id === params.id) + 1}</span>
-              </div>
-              <div className={styles.wordItem}>
-                <label>单词</label>
                 <span className={styles.wordText}>{word.word}</span>
               </div>
               <div className={styles.wordItem}>
-                <label>假名</label>
-                <span>{word.kana}</span>
+                <span>{word.kana}[{word.pos}]</span>
               </div>
               <div className={styles.wordItem}>
-                <label>罗马音</label>
                 <span>{word.romaji}</span>
               </div>
               <div className={styles.wordItem}>
-                <label>词性</label>
-                <span>{word.pos}</span>
-              </div>
-              <div className={styles.wordItem}>
-                <label>含义</label>
                 <span>{word.translation}</span>
               </div>
             </div>
@@ -165,6 +154,9 @@ export default function WordDetail() {
               >
                 <NavigateNext />
               </IconButton>
+            </div>
+            <div className={styles.wordNumber}>
+              {words.findIndex(w => w.id === params.id) + 1}
             </div>
           </CardContent>
         </Card>

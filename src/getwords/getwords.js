@@ -5,7 +5,7 @@ const fs = require('fs').promises;
 async function fetchWordList(pageNum) {
     try {
         const formData = new FormData();
-        formData.append('level', 1);
+        formData.append('level', 5);
         formData.append('pageNum', pageNum);
 
         const response = await axios.post(`https://jastudy.net/jlptvocab.php`, formData, {
@@ -22,7 +22,7 @@ async function fetchWordList(pageNum) {
 }
 
 async function getAllWords() {
-    const totalPages = 370;
+    const totalPages = 57;
     let allWords = [];
 
     console.log('开始获取单词数据...');
@@ -41,7 +41,7 @@ async function getAllWords() {
 }
 
 async function saveToFile(words) {
-    const outputPath = '../data/n1-words.json';
+    const outputPath = '../data/n5-words.json';
     const data = {
         totalCount: words.length,
         list: words

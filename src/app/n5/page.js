@@ -21,6 +21,8 @@ export default function N5WordList() {
                 <th>序号</th>
                 <th>单词</th>
                 <th>假名</th>
+                <th>罗马音</th>
+                <th>词性</th>
                 <th>含义</th>
               </tr>
             </thead>
@@ -28,9 +30,11 @@ export default function N5WordList() {
               {words.map((word) => (
                 <tr key={word.id}>
                   <td>{word.id}</td>
-                  <td>{word.japanese}</td>
-                  <td>{word.hiragana}</td>
-                  <td>{word.chinese}</td>
+                  <td>{word.word}</td>
+                  <td>{word.kana}</td>
+                  <td>{word.romaji}</td>
+                  <td>{word.pos}</td>
+                  <td>{word.translation}</td>
                 </tr>
               ))}
             </tbody>

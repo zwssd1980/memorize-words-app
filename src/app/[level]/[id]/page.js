@@ -16,8 +16,8 @@ export default function WordDetail() {
   const [touchMove, setTouchMove] = useState(null);
   const [isAnimating, setIsAnimating] = useState(false);
   const [swipeDirection, setSwipeDirection] = useState(null);
-  const n5WordsData = require('../../../data/n5-words.json');
-  const words = n5WordsData.list || [];
+  const wordsData = require(`../../../data/${params.level}-words.json`);
+  const words = wordsData.list || [];
 
   useEffect(() => {
     const currentWord = words.find(w => w.id === params.id);
@@ -49,7 +49,7 @@ export default function WordDetail() {
       setIsAnimating(true);
       setSwipeDirection('left');
       setTimeout(() => {
-        router.push(`/n5/${words[currentIndex + 1].id}`);
+        router.push(`/${params.level}/${words[currentIndex + 1].id}`);
         setIsAnimating(false);
         const wordCard = document.querySelector(`.${styles.wordCard}`);
         if (wordCard) {
@@ -63,7 +63,7 @@ export default function WordDetail() {
       setIsAnimating(true);
       setSwipeDirection('right');
       setTimeout(() => {
-        router.push(`/n5/${words[currentIndex - 1].id}`);
+        router.push(`/${params.level}/${words[currentIndex - 1].id}`);
         setIsAnimating(false);
         const wordCard = document.querySelector(`.${styles.wordCard}`);
         if (wordCard) {
@@ -97,10 +97,10 @@ export default function WordDetail() {
   const navigateToWord = (direction) => {
     const currentIndex = words.findIndex(w => w.id === params.id);
     if (direction === 'next' && currentIndex < words.length - 1) {
-      router.push(`/n5/${words[currentIndex + 1].id}`);
+      router.push(`/${params.level}/${words[currentIndex + 1].id}`);
     }
     if (direction === 'prev' && currentIndex > 0) {
-      router.push(`/n5/${words[currentIndex - 1].id}`);
+      router.push(`/${params.level}/${words[currentIndex - 1].id}`);
     }
   };
 
@@ -110,7 +110,7 @@ export default function WordDetail() {
     <div className={styles.page}>
       <main className={styles.main}>
         <div className={styles.header}>
-          <Link href="/n5" className={styles.backLink}>
+          <Link href={`/${params.level}`} className={styles.backLink}>
             <ArrowBack /> 返回列表
           </Link>
           <h1 className={styles.title}>单词详情</h1>

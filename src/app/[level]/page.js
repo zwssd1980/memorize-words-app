@@ -4,14 +4,16 @@ import styles from "./page.module.css";
 import Link from "next/link";
 import { Pagination, Divider } from "@mui/material";
 import React from "react";
-import { useRouter } from "next/navigation";
+import { useRouter, usePathname } from "next/navigation";
 
-export default function N5WordList() {
+export default function WordList() {
   const router = useRouter();
-  const n5WordsData = require("../../data/n5-words.json");
+  const pathname = usePathname();
+  const level = pathname.split('/')[1];
+  const wordsData = require(`../../data/${level}-words.json`);
   const [page, setPage] = React.useState(1);
   const wordsPerPage = 100;
-  const words = n5WordsData.list || [];
+  const words = wordsData.list || [];
   const totalPages = Math.ceil(words.length / wordsPerPage);
 
   const handlePageChange = (event, value) => {
@@ -30,7 +32,7 @@ export default function N5WordList() {
           <Link href="/" className={styles.backLink}>
             返回首页
           </Link>
-          <h1 className={styles.title}>N5 单词列表</h1>
+          <h1 className={styles.title}>{level.toUpperCase()} 单词列表</h1>
         </div>
         <div className={styles.tableContainer}>
           <table className={styles.table}>
@@ -38,11 +40,11 @@ export default function N5WordList() {
               {currentWords.map((word, index) => (
                 <React.Fragment key={word.id}>
                   <tr>
-                    <td onClick={() => router.push(`/n5/${word.id}`)} style={{ cursor: 'pointer' }}>{word.id}</td>
-                    <td onClick={() => router.push(`/n5/${word.id}`)} style={{ cursor: 'pointer' }}>{word.word}</td>
-                    <td onClick={() => router.push(`/n5/${word.id}`)} style={{ cursor: 'pointer' }}>({word.kana})</td>
-                    <td onClick={() => router.push(`/n5/${word.id}`)} style={{ cursor: 'pointer' }}>({word.romaji})</td>
-                    <td onClick={() => router.push(`/n5/${word.id}`)} style={{ cursor: 'pointer' }}>{word.translation}</td>
+                    <td onClick={() => router.push(`/${level}/${word.id}`)} style={{ cursor: 'pointer' }}>{word.id}</td>
+                    <td onClick={() => router.push(`/${level}/${word.id}`)} style={{ cursor: 'pointer' }}>{word.word}</td>
+                    <td onClick={() => router.push(`/${level}/${word.id}`)} style={{ cursor: 'pointer' }}>({word.kana})</td>
+                    <td onClick={() => router.push(`/${level}/${word.id}`)} style={{ cursor: 'pointer' }}>({word.romaji})</td>
+                    <td onClick={() => router.push(`/${level}/${word.id}`)} style={{ cursor: 'pointer' }}>{word.translation}</td>
                   </tr>
                   {index < currentWords.length - 1 && (
                     <tr>

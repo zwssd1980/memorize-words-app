@@ -155,7 +155,7 @@ export default function WordDetail() {
                 <NavigateNext />
               </IconButton>
             </div>
-            <div className={styles.wordNumber}>
+            <div className={`${styles.wordNumber} ${(words.findIndex(w => w.id === params.id) + 1) % 100 === 0 ? styles.hundredthNumber : (words.findIndex(w => w.id === params.id) + 1) % 10 === 0 ? styles.tenthNumber : ''}`}>
               {words.findIndex(w => w.id === params.id) + 1}
             </div>
           </CardContent>

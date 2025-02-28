@@ -13,8 +13,8 @@
 .header {
   display: flex;
   align-items: center;
-  margin-bottom: 24px;
   gap: 16px;
+  margin-bottom: 24px;
 }
 
 .backLink {
@@ -37,6 +37,14 @@
   margin: 0;
 }
 
+.controls {
+  margin-bottom: 20px;
+}
+
+.wordsPerPageSelect {
+  min-width: 120px;
+}
+
 .tableContainer {
   background: white;
   border-radius: 12px;
@@ -47,7 +55,92 @@
 .table {
   width: 100%;
   border-collapse: collapse;
-  font-size: 16px;
+}
+
+.table td {
+  padding: 12px;
+  font-size: 14px;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  padding: 20px 0;
+}
+
+@media (prefers-color-scheme: dark) {
+  .page {
+    background-color: #1a1a1a;
+  }
+
+  .title {
+    color: #fff;
+  }
+
+  .backLink {
+    background-color: #333;
+    color: #fff;
+  }
+
+  .backLink:hover {
+    background-color: #444;
+  }
+
+  .tableContainer {
+    background: #2a2a2a;
+  }
+
+  .table td {
+    color: #fff;
+  }
+}
+
+@media (max-width: 600px) {
+  .page {
+    padding: 12px;
+  }
+
+  .main {
+    padding: 12px;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+
+  .controls {
+    width: 100%;
+  }
+
+  .wordsPerPageSelect {
+    width: 100%;
+  }
+
+  .table td {
+    padding: 8px;
+    font-size: 16px;
+  }
+
+  .pagination {
+    padding: 16px 0;
+  }
+
+  /* 优化移动端分页按钮大小和间距 */
+  .pagination :global(.MuiPagination-ul) {
+    gap: 4px;
+  }
+
+  .pagination :global(.MuiPaginationItem-root) {
+    min-width: 32px;
+    height: 32px;
+    font-size: 12px;
+  }
 }
 
 .table th,
@@ -144,7 +237,7 @@
     display: block;
     width: 100%;
     border-bottom: none;
-    padding: 12px 8px;
+    padding: 8px;
     background-color: #f8f8f8;
   }
 

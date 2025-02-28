@@ -2,25 +2,57 @@
 
 import styles from "./page.module.css";
 import Link from "next/link";
-import { Pagination, Divider } from "@mui/material";
-import React from "react";
+import {
+  Pagination,
+  Divider,
+  Select,
+  MenuItem,
+  FormControl,
+  InputLabel,
+  Table,
+  TableBody,
+  TableCell,
+  TableContainer,
+  TableHead,
+  TableRow,
+  Paper,
+  Typography,
+  Tooltip,
+} from "@mui/material";
+import React, { useEffect } from "react";
 import { useRouter, usePathname, useSearchParams } from "next/navigation";
 
 export default function WordList() {
   const router = useRouter();
   const pathname = usePathname();
   const searchParams = useSearchParams();
-  const level = pathname.split('/')[1];
+  const level = pathname.split("/")[1];
   const wordsData = require(`../../data/${level}-words.json`);
-  const initialPage = parseInt(searchParams.get('page')) || 1;
+  const initialPage = parseInt(searchParams.get("page")) || 1;
   const [page, setPage] = React.useState(initialPage);
-  const wordsPerPage = 100;
+  const [wordsPerPage, setWordsPerPage] = React.useState(
+    parseInt(localStorage.getItem("wordsPerPage")) || 100
+  );
   const words = wordsData.list || [];
   const totalPages = Math.ceil(words.length / wordsPerPage);
+
+  useEffect(() => {
+    // 保存当前浏览位置和每页显示数量到本地存储
+    localStorage.setItem("lastVisitedLevel", level);
+    localStorage.setItem("lastVisitedPage", page.toString());
+    localStorage.setItem("wordsPerPage", wordsPerPage.toString());
+  }, [level, page, wordsPerPage]);
 
   const handlePageChange = (event, value) => {
     setPage(value);
     router.push(`${pathname}?page=${value}`);
+  };
+
+  const handleWordsPerPageChange = (event) => {
+    const newWordsPerPage = event.target.value;
+    setWordsPerPage(newWordsPerPage);
+    setPage(1);
+    router.push(`${pathname}?page=1`);
   };
 
   const currentWords = words.slice(
@@ -32,34 +64,92 @@ export default function WordList() {
     <div className={styles.page}>
       <main className={styles.main}>
         <div className={styles.header}>
-          <Link href="/" className={styles.backLink}>
+          <Link
+            href="/"
+            className={styles.backLink}
+            onClick={() => {
+              localStorage.removeItem("lastVisitedLevel");
+              localStorage.removeItem("lastVisitedPage");
+            }}
+          >
             返回首页
           </Link>
           <h1 className={styles.title}>{level.toUpperCase()} 单词列表</h1>
         </div>
+        <div className={styles.controls}>
+          <FormControl size="small" className={styles.wordsPerPageSelect}>
+            <InputLabel>每页显示</InputLabel>
+            <Select
+              value={wordsPerPage}
+              label="每页显示"
+              onChange={handleWordsPerPageChange}
+            >
+              <MenuItem value={50}>50个</MenuItem>
+              <MenuItem value={100}>100个</MenuItem>
+              <MenuItem value={200}>200个</MenuItem>
+            </Select>
+          </FormControl>
+        </div>
         <div className={styles.tableContainer}>
-          <table className={styles.table}>
-            <tbody>
-              {currentWords.map((word, index) => (
-                <React.Fragment key={word.id}>
-                  <tr onClick={() => router.push(`/${level}/${word.id}`)} style={{ cursor: 'pointer' }}>
-                    <td>{word.id}</td>
-                    <td>{word.word}</td>
-                    <td>({word.kana})</td>
-                    <td>({word.romaji})</td>
-                    <td>{word.translation}</td>
-                  </tr>
-                  {index < currentWords.length - 1 && (
-                    <tr>
-                      <td colSpan={5} style={{ padding: 0 }}>
-                        <Divider sx={{ borderColor: '#2196f3', borderBottomWidth: '2px' }} />
-                      </td>
-                    </tr>
-                  )}
-                </React.Fragment>
-              ))}
-            </tbody>
-          </table>
+          <TableContainer component={Paper}>
+            <Table>
+              <TableBody>
+                {currentWords.map((word) => (
+                  <React.Fragment key={word.id}>
+                    <TableRow
+                      hover
+                      onClick={() => router.push(`/${level}/${word.id}`)}                      
+                      sx={{ cursor: "pointer" }}
+                    >
+                      <TableCell sx={{ padding: "2px" }}>{word.id}</TableCell>
+                      <TableCell sx={{ padding: "2px" }}>
+                      <Tooltip title={word.translation} placement="top">
+                          <Typography
+                            sx={{
+                              maxWidth: "100%",
+                              display: "block",
+                              whiteSpace: "normal",
+                              wordBreak: "break-word"
+                            }}
+                          >
+                        <strong>{word.word}({word.kana})</strong>
+                        </Typography>
+                        </Tooltip>
+                      </TableCell>
+                    </TableRow>
+                    <TableRow
+                      hover
+                      onClick={() => router.push(`/${level}/${word.id}`)}                      
+                      sx={{
+                        cursor: "pointer",
+                        backgroundColor: "rgba(0, 0, 0, 0.02)",
+                      }}
+                    >
+                      <TableCell colSpan={2} sx={{ padding: "2px" }}>
+                        <Tooltip title={word.translation} placement="top">
+                          <Typography
+                            sx={{
+                              maxWidth: "100%",
+                              display: "block",
+                              whiteSpace: "normal",
+                              wordBreak: "break-word"
+                            }}
+                          >
+                            {word.translation}
+                          </Typography>
+                        </Tooltip>
+                      </TableCell>
+                    </TableRow>
+                    <TableRow>
+                      <TableCell colSpan={2} sx={{ padding: 0 }}>
+                        <Divider sx={{ height: "2px", backgroundColor: "#1976d2" }} />
+                      </TableCell>
+                    </TableRow>
+                  </React.Fragment>
+                ))}
+              </TableBody>
+            </Table>
+          </TableContainer>
           <div className={styles.pagination}>
             <Pagination
               count={totalPages}
@@ -67,6 +157,8 @@ export default function WordList() {
               onChange={handlePageChange}
               color="primary"
               size="large"
+              siblingCount={1}
+              boundaryCount={1}
             />
           </div>
         </div>

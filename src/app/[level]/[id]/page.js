@@ -138,6 +138,9 @@ export default function WordDetail() {
               <div className={styles.wordItem}>
                 <span>{word.translation}</span>
               </div>
+              <div className={styles.wordItem}>
+                <span>{word.english}</span>
+              </div>
             </div>
             <div className={styles.navigation}>
               <IconButton 

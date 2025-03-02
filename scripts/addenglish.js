@@ -3,7 +3,7 @@ const axios = require('axios');
 const path = require('path');
 
 // 读取 JSON 文件
-const jsonPath = path.join(__dirname, '../src/data/n3-words.json');
+const jsonPath = path.join(__dirname, '../src/data/n2-words.json');
 const data = JSON.parse(fs.readFileSync(jsonPath, 'utf8'));
 
 // 延迟函数，避免请求过快

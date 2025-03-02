@@ -115,6 +115,9 @@ export default function WordDetail() {
             <ArrowBack /> 返回
           </button>
           <h1 className={styles.title}>单词详情</h1>
+          <button onClick={() => router.push('/gojuon')} className={styles.gojuonButton}>
+            五十音
+          </button>
         </div>
         <Card 
           className={`${styles.wordCard} ${isAnimating ? (swipeDirection === 'left' ? styles.slideLeft : swipeDirection === 'right' ? styles.slideRight : styles.slideReset) : ''}`}

@@ -5,7 +5,7 @@ import styles from './page.module.css';
 import Link from 'next/link';
 import React, { useEffect, useState } from 'react';
 import { IconButton, Card, CardContent } from '@mui/material';
-import { ArrowBack, NavigateBefore, NavigateNext } from '@mui/icons-material';
+import { ArrowBack, NavigateBefore, NavigateNext, VolumeUp } from '@mui/icons-material';
 
 export default function WordDetail() {
   const params = useParams();
@@ -130,7 +130,22 @@ export default function WordDetail() {
           <CardContent>
             <div className={styles.wordContent}>
               <div className={styles.wordItem}>
-                <span className={styles.wordText}>{word.word}</span>
+                <span className={styles.wordText} 
+                    onClick={() => {
+                      const apiKey = 'bf6accdc7c8a46c7b2707c0f36fa5792';
+                      const url = `https://api.voicerss.org/?key=${apiKey}&hl=ja-jp&src=${encodeURIComponent(word.kana)}&r=-3`;
+                      const audio = new Audio(url);
+                      audio.play();
+                    }}>
+                  {word.word}
+                  <IconButton
+                    size="small"
+                    color="primary"
+                    sx={{ ml: 1 }}
+                  >
+                    <VolumeUp />
+                  </IconButton>
+                </span>
               </div>
               <div className={styles.wordItem}>
                 <span>{word.kana}[{word.pos}]</span>
@@ -141,8 +156,23 @@ export default function WordDetail() {
               <div className={styles.wordItem}>
                 <span>{word.translation}</span>
               </div>
-              <div className={styles.wordItem}>
-                <span>{word.english}</span>
+              <div className={styles.wordItem}
+                onClick={() => {
+                  const apiKey = 'bf6accdc7c8a46c7b2707c0f36fa5792';
+                  const url = `https://api.voicerss.org/?key=${apiKey}&hl=en-us&src=${encodeURIComponent(word.english)}&r=-3`;
+                  const audio = new Audio(url);
+                  audio.play();
+                }}
+                >
+                <span>{word.english}
+                <IconButton
+                    size="small"
+                    color="primary"
+                    sx={{ ml: 1 }}
+                  >
+                    <VolumeUp />
+                  </IconButton>
+                  </span>
               </div>
             </div>
             <div className={styles.navigation}>

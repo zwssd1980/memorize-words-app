@@ -130,7 +130,7 @@ export default function WordDetail() {
                 <span className={styles.wordText} 
                     onClick={() => {
                       const apiKey = 'bf6accdc7c8a46c7b2707c0f36fa5792';
-                      const url = `https://api.voicerss.org/?key=${apiKey}&hl=en-us&src=${encodeURIComponent(word.kana)}`;
+                      const url = `https://api.voicerss.org/?key=${apiKey}&hl=en-us&src=${encodeURIComponent(word.word)}`;
                       const audio = new Audio(url);
                       audio.play();
                     }}>

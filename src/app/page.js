@@ -30,7 +30,7 @@ export default function Home() {
   return (
     <div className={styles.page}>
       <main className={styles.main}>
-        <h1 className={styles.title}>日语单词学习</h1>
+        <h1 className={styles.title}>英语单词学习</h1>
         <div className={styles.grid}>
           {levels.map((level) => (
             <Link href={`/${level.id}`} key={level.id}>

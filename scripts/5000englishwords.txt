@@ -128,10 +128,8 @@ ad.全部；都
 my
 my pron.我的 , 我的
 44
-
 make
 vt.使；迫使
-
 45
 about
 关于
@@ -262,10 +260,8 @@ ad.也
 new
 adj.新的
 88
-
 because
 conj.因为
-
 89
 day
 n.日
@@ -396,10 +392,8 @@ vt.问
 need
 n.&amp;v.必要，需要；必须
 132
-
 too
 ad.也
-
 133
 feel
 v.感觉，感到
@@ -530,10 +524,8 @@ n.力量
 American
 american n. 美国人 , a.美洲的 n.美国人
 176
-
 show
 show v.展示 n.外观 , 显示
-
 177
 part
 n.部分
@@ -664,10 +656,8 @@ prep.没有
 before
 adv.以前，从前
 220
-
 large
 a.大的
-
 221
 all
 ad.全部；都
@@ -798,10 +788,8 @@ v.供应
 service
 n.服务 v.保养
 264
-
 around
 prep.在…四周 adv.各处
-
 265
 friend
 friend n.朋友 , n.朋友
@@ -932,10 +920,8 @@ n.改变，找头 v.改变，换车
 team
 n.队
 308
-
 minute
 n.分钟
-
 309
 best
 a.最好的；最大的
@@ -1066,10 +1052,8 @@ History 历史课 , n.历史,历史学;来历,经历
 party
 party n.聚会 , n.共产党(小写指党)
 352
-
 within
 ad.在内部 n.内部
-
 353
 grow
 vt./vi.种植；生长
@@ -1200,10 +1184,8 @@ vt.考虑，细想；认为 vi.考虑，细想
 appear
 n.&amp;v.出现，问世；好像是
 396
-
 actually
 ad.真实地；实际地
-
 397
 buy
 vt.买
@@ -1334,10 +1316,8 @@ adv.努力地 adj.困难的
 field
 n.田野；原野；场地
 440
-
 else
 adv.此外；别的
-
 441
 pass
 v.经过；通过
@@ -1468,10 +1448,8 @@ vt.,vi./n.希望；期望
 even
 adv.更加；甚至
 484
-
 develop
 v.发展，进展；发扬，开发
-
 485
 view
 vt.把…看成是；当作是；认为
@@ -1602,10 +1580,8 @@ pron.谁的
 matter
 vi.要紧，有关系
 528
-
 everyone
 pron.每人
-
 529
 center
 n.中心，中央
@@ -1736,10 +1712,8 @@ n.墙壁
 patient
 a.&amp;n.有耐心的，能忍耐的；病人，患者
 572
-
 worker
 n.工人；工作人员
-
 573
 news
 n.新闻
@@ -1802,8 +1776,7 @@ film
 n.电影，胶卷
 593
 Republican
-Republican a.&amp;n.共和党的;共和党人 , a.共和国的；共和党的 n.共和
-党党员
+Republican a.&amp;n.共和党的;共和党人 , a.共和国的；共和党的 n.共和党党员
 594
 tree
 n.树
@@ -1868,10 +1841,8 @@ n.兄；弟
 energy
 n.能量
 615
-
 period
 n.期间，一段时间
-
 616
 course
 n.进程，过程，课程
@@ -2002,10 +1973,8 @@ pron.任何一个
 increase
 v.&amp;n.增加
 659
-
 security
 n.安全
-
 660
 bank
 n.银行
@@ -2136,10 +2105,8 @@ n.&amp;v.声音，声响；发声
 note
 vt.记；注意
 703
-
 fine
 a.美好的
-
 704
 before
 adv.以前，从前
@@ -2270,10 +2237,8 @@ prep.在/到…较远的一边，超出，超过
 happy
 a.幸福的
 747
-
 exactly
 ad.确切地；精确地
-
 748
 protect
 vt.保护
@@ -2404,10 +2369,8 @@ n.惊奇；奇迹
 attack
 v.攻击
 791
-
 herself
 pron.她自己
-
 792
 region
 n.地区，区域
@@ -2538,10 +2501,8 @@ n.权威；权力
 miss
 miss v.想念；思念 , n.小姐
 835
-
 design
 vt./vi.设计；预定，指定 n.设计；图案
-
 836
 sort
 n.种类 vt.分类
@@ -2672,10 +2633,8 @@ v.排除，消除，去掉；摘掉
 manager
 n.经理
 879
-
 help
 Help 帮助 , 帮助
-
 880
 close
 Close 关闭 , vt.关，闭
@@ -2806,10 +2765,8 @@ vi.回答，答复；响应，有反应(to)
 statement
 n.陈述；声明
 923
-
 maintain
 vt.维持；维修；供养
-
 924
 charge
 vt.索价；指控 n.价钱，费用；负荷
@@ -2940,10 +2897,8 @@ adv.,prep.,adj./n.在里面；在…里面
 conference
 n.会议
 967
-
 unit
 n.单元
-
 968
 best
 a.最好的；最大的
@@ -3074,10 +3029,8 @@ n.书包；提包；袋子
 heat
 n.热 vt.加热
 1011
-
 fall
 n.&amp;v.落下，跌落，降落
-
 1012
 marriage
 n.结婚，婚姻
@@ -3208,10 +3161,8 @@ n.厨房；炊具
 consumer
 n.消费者，用户
 1055
-
 shot
 n.射击；弹丸，子弹；射门，投篮
-
 1056
 budget
 n.预算 vt.把…编入预算；安排，预定
@@ -3342,10 +3293,8 @@ n.代表团;使馆
 fast
 ad.快
 1099
-
 alone
 ad.独自；单独
-
 1100
 customer
 n.顾客，消费者
@@ -3476,10 +3425,8 @@ v.刺痛
 species
 n.物种
 1143
-
 immediately
 ad.立即地，即刻地；直接地，紧密地
-
 1144
 track
 n.跑道；径运动；田径运动
@@ -3610,10 +3557,8 @@ British a.英国(人)的 n.英国人 , adj. 英国的
 encourage
 vt.鼓励
 1187
-
 lot
 n.许多
-
 1188
 lot
 n.许多
@@ -3742,10 +3687,8 @@ ad.慢慢地
 scale
 n.刻度，表度；规模；比例(尺)；天平
 1230
-
 bit
 n.一点，一片，一些
-
 1231
 university
 n.大学
@@ -3876,10 +3819,8 @@ n.出席，到场
 independent
 a.独立的,不受约束的
 1274
-
 district
 n.区，行政区；地区，区域
-
 1275
 shape
 n.&amp;v.形状，外形；形成，成形
@@ -4010,10 +3951,8 @@ n.基础，根据；主要成份；军事基地
 bright
 a.聪明的
 1318
-
 operate
 vt.操作
-
 1319
 guest
 n.客人
@@ -4144,10 +4083,8 @@ v.&amp;n.叫，喊；哭泣
 equipment
 n.设备；装备
 1362
-
 worth
 a.值…钱，相当于…的
-
 1363
 associate
 vt.联想
@@ -4278,10 +4215,8 @@ vt.指定…用于
 female
 a.雌的，女(性)的 n.女子；雌性动物
 1406
-
 youth
 n.青春，青年时期，青年，青年人
-
 1407
 wave
 vt./vi.挥手(致意)
@@ -4412,10 +4347,8 @@ n.邻居
 complete
 a.全部的
 1450
-
 drive
 v.驾驶
-
 1451
 function
 n.操作
@@ -4546,10 +4479,8 @@ n.正义，公正；司法
 participate
 vi.参与，参加
 1494
-
 daily
 a.每日的
-
 1495
 fair
 a.公平的
@@ -4680,10 +4611,8 @@ n.盘子
 hate
 v.&amp;n.恨，憎恨，讨厌
 1538
-
 otherwise
 ad.否则的话 a.另外的；其他方面的
-
 1539
 writing
 n.书法；笔迹
@@ -4814,10 +4743,8 @@ num.第四
 salt
 n.盐；经验丰富的老水手 vt.腌制
 1582
-
 expand
 vt./vi.扩大，膨胀，扩张
-
 1583
 importance
 n.重要(性)
@@ -4946,10 +4873,8 @@ vt./vi.预言；预示
 weather
 n.天气
 1625
-
 presidential
 a.总统(校长)的；总统(校长)职务的
-
 1626
 emotional
 a.感情的，情绪的
@@ -5080,10 +5005,8 @@ n.暴风雨
 union
 n.工会，协会；结合，联合
 1669
-
 record
 n.档案 v.记录；录音
-
 1670
 desk
 n.书桌
@@ -5214,10 +5137,8 @@ n.访问者
 loan
 n.借出的东西；货款
 1713
-
 currently
 ad.目前
-
 1714
 comfortable
 a.舒适的
@@ -5346,10 +5267,8 @@ n.瓶子
 hardly
 ad.几乎不
 1756
-
 setting
 n.环境，背景；调节(点)，(舞台等的)布景
-
 1757
 launch
 vt.发射；使(船)下水 n.发射，(船)下水
@@ -5480,10 +5399,8 @@ n.政治家; [贬]政客
 steal
 v.偷窃
 1800
-
 pursue
 vt.从事；忙于；继续
-
 1801
 slip
 vi.滑动，滑过；溜，溜走 vt.使滑动
@@ -5614,10 +5531,8 @@ n.风景；风景画
 used
 v.过去惯常，过去经常
 1844
-
 bowl
 n.碗，钵，碗状物
-
 1845
 equal
 a.相等的
@@ -5641,8 +5556,7 @@ except
 prep.除…之外
 1852
 conservative
-Conservative n.(美国)保守党 , a.保守的；小心谨慎的；防腐的 n.保守的
-人
+Conservative n.(美国)保守党 , a.保守的；小心谨慎的；防腐的 n.保守的人
 1853
 eliminate
 vt.排除，消灭
@@ -5746,10 +5660,8 @@ a.&amp;n.秘密的，机密的；秘密，奥秘
 debt
 n.债务，欠债
 1887
-
 rare
 a.稀有的；杰出的
-
 1888
 his
 pron.他的
@@ -5880,10 +5792,8 @@ n.云，云状物
 stretch
 v.伸延
 1931
-
 winner
 n.胜利者；优胜者
-
 1932
 volume
 n.卷；册
@@ -6014,10 +5924,8 @@ ad.特别，专门
 tired
 adj.疲劳的
 1975
-
 rise
 vi.升起；发源；起立
-
 1976
 tie
 v.领带；结(领带)
@@ -6148,10 +6056,8 @@ prep.向，往，朝...方向
 expose
 vt.揭露；暴露
 2019
-
 rural
 a.(像)乡村的；有乡村(生活)特点的
-
 2020
 AIDS
 n.艾滋病，即获得性免疫缺损综合症
@@ -6282,10 +6188,8 @@ v.骑；乘
 virtually
 ad.实际地，实质地，事实上
 2063
-
 first
 a./ad.第一
-
 2064
 addition
 n.附加物
@@ -6416,10 +6320,8 @@ n.&amp;vt.回顾；复习
 wrap
 v.卷，包，缠绕
 2107
-
 lab
 n．实验室
-
 2108
 offer
 v.出价；出现
@@ -6550,10 +6452,8 @@ vi.恢复，痊愈 vt.重新获得；收回，挽回
 factory
 n.工厂，制造厂
 2151
-
 selection
 n.挑选
-
 2152
 primarily
 ad.主要地
@@ -6684,10 +6584,8 @@ n.婚礼
 inform
 vt.告知
 2195
-
 portion
 n.一部分；一份
-
 2196
 territory
 n.领土，领地
@@ -6818,10 +6716,8 @@ n.&amp;v.答复，回答
 cycle
 n.周期；循环
 2239
-
 opposite
 n.对立面，对立物
-
 2240
 lock
 n.&amp;v.锁
@@ -6952,10 +6848,8 @@ v.灰尘，尘土
 breathe
 v.呼吸
 2283
-
 elect
 v.选举
-
 2284
 investigator
 n.调查者
@@ -7086,10 +6980,8 @@ n.习惯
 competitive
 a.竞争的，比的
 2327
-
 juice
 n.汁，液
-
 2328
 congressional
 a.美国国会的，议会的
@@ -7173,8 +7065,7 @@ entry
 n.进入；入口；登记，条目，账目
 2355
 fat
-fat a.肥胖的；厚的，丰满的 n.脂肪，肥肉 , (file allocation table)文件分配
-表
+fat a.肥胖的；厚的，丰满的 n.脂肪，肥肉 , (file allocation table)文件分配表
 2356
 king
 n.国王
@@ -7218,10 +7109,8 @@ n.亚洲人 adj.亚洲的，亚洲人的
 entertainment
 n.娱乐
 2370
-
 bean
 n.豆；豆科植物
-
 2371
 evaluation
 n.估价
@@ -7352,10 +7241,8 @@ a.神经质的；紧张的
 tourist
 n.游客
 2414
-
 light
 n.灯光；灯
-
 2415
 toss
 vt.抛，掷；使动荡 vi.摇摆，颠簸
@@ -7486,10 +7373,8 @@ n.拥护者，支持者
 accompany
 vt.陪伴，陪同；和...一起发生(存在)
 2458
-
 silver
 n.银子
-
 2459
 teenager
 n.13 岁到 19 岁的年轻人
@@ -7620,10 +7505,8 @@ adv.不久
 line
 n.行业
 2502
-
 administrator
 n.管理者
-
 2503
 date
 n.&amp;v.日期；日子；年代；注日期
@@ -7754,10 +7637,8 @@ v.绕，卷
 Latin
 Latin a.拉丁的，拉丁人(语)的 n.拉丁语(人) , a.拉丁的 n.拉丁语
 2546
-
 rapidly
 ad.快速地，迅速地
-
 2547
 jail
 n.监狱，看守所；监禁 vt.监禁；拘留，禁锢
@@ -7888,10 +7769,8 @@ a.平坦的，扁平的
 brand
 n.商标，牌子
 2590
-
 assure
 vt.使确信，使放心(of)；向…保证
-
 2591
 mad
 a.疯；神经错乱
@@ -8022,10 +7901,8 @@ assign v.指派，指定；分配；过户；转让 , 分配
 gang
 n.一队，一族；一群，一帮
 2634
-
 developing
 a.发展中的
-
 2635
 classic
 a.经典的，典型的
@@ -8156,10 +8033,8 @@ ad.粗略地，概略地
 lawsuit
 n.诉讼(案件)
 2678
-
 bottom
 n.底，底部，基础，根基
-
 2679
 testimony
 n.证明；公开的表明
@@ -8290,10 +8165,8 @@ a.愚蠢的，迟钝的
 dispute
 vt.对	提出质疑
 2722
-
 fortune
 n.财富；运气
-
 2723
 strategic
 a.战略(上)的；战略上重要的
@@ -8422,12 +8295,7 @@ decline
 vi.下降；衰退 vt.拒绝 n.下降；衰落
 2765
 conservative
-Conservative n.(美国)保守党 , a.保守的；小心谨慎的；防腐的 n.保守的
-
-
-
-人
-
+Conservative n.(美国)保守党 , a.保守的；小心谨慎的；防腐的 n.保守的人
 2766
 process
 n.过程；制作法
@@ -8558,10 +8426,8 @@ n.音响设备中放光盘或磁带的装置；甲板
 similarly
 ad.相似地，类似地
 2809
-
 newly
 ad.新近，最近；重新，以新的方法
-
 2810
 pole
 n.极(点)
@@ -8692,10 +8558,8 @@ Thirty num.三十 , llum ．三十，三十个（人或物）
 justify
 vt.证明…是正当的；为…辩护
 2853
-
 protest
 vt./vi.抗议，反对
-
 2854
 crash
 v.(使)哗啦一声坠落(或倒下，破碎) n.坠落
@@ -8826,10 +8690,8 @@ n.&amp;a.最喜爱的人(或物)；最喜爱的
 practice
 n.实践，实施；练习，实习
 2897
-
 properly
 ad.正确地，适当地；真正地
-
 2898
 fade
 vi.消失; 褪色; 衰弱
@@ -8960,10 +8822,8 @@ n.声誉；荣誉
 segment
 n.切片，部分；段，节
 2941
-
 nowhere
 ad.任何地方都不
-
 2942
 poet
 n.诗人
@@ -9094,10 +8954,8 @@ n.想像，幻想
 scared
 a.害怕
 2985
-
 guide
 n.向导 v.指导
-
 2986
 plot
 vt.绘图
@@ -9228,10 +9086,8 @@ n.烟草
 survivor
 n.幸存者；生还者；残存物
 3029
-
 besides
 ad.此外
-
 3030
 in
 prep.在…里
@@ -9362,10 +9218,8 @@ PC
 helpful
 adj.乐于助人的；有帮助的
 3073
-
 impress
 vt.给…深刻的印象，使铭记
-
 3074
 heel
 n.脚跟，鞋跟
@@ -9496,10 +9350,8 @@ a.足够的，充分的
 narrative
 n.叙述文，故事；叙述，讲述
 3117
-
 photographer
 n.摄影师
-
 3118
 helicopter
 n.直升飞机
@@ -9630,10 +9482,8 @@ vt.经历，遭受，忍受
 sequence
 n.顺序；连续；一连串
 3161
-
 demonstration
 n.(情绪的)显示，表露；示威游行
-
 3162
 jet
 n.喷射；喷气式飞机
@@ -9764,10 +9614,8 @@ v.徘徊，漫步；迷路，迷失
 submit
 vt.提交，呈递
 3205
-
 economics
 n.经济学；经济
-
 3206
 naked
 a.裸体的
@@ -9898,10 +9746,8 @@ n.测量
 province
 n.省
 3249
-
 ease
 n.悠闲；舒适；自在；安心
-
 3250
 seize
 v.抓住
@@ -10032,10 +9878,8 @@ n.烹饪
 frequent
 a.频繁的
 3293
-
 ban
 vt.禁止，取缔 n.禁止；禁令
-
 3294
 swing
 v.(使)摆动；(使)转向 n.摆动；秋千
@@ -10152,8 +9996,7 @@ prescription
 n.处方的药；处方，药方
 3332
 African-America
-n
-非洲裔美国人(指美国黑人)
+n.非洲裔美国人(指美国黑人)
 3333
 chase
 v.追逐，追赶
@@ -10164,10 +10007,8 @@ vt.用文件证明
 brick
 n.砖
 3336
-
 recruit
 vt./vi.征募(新兵)，吸收；补充 n.新成员
-
 3337
 patch
 n.补片，补丁，斑 vt.修补(衣服等的洞等)
@@ -10298,10 +10139,8 @@ n.膝部；(跑道的)一圈
 grave
 a.严重的；严肃的
 3380
-
 toe
 n.脚趾；足尖
-
 3381
 container
 n.容器
@@ -10432,10 +10271,8 @@ a.紧的，牢的 ad.坚定地，稳固地
 receiver
 n.电视或收音机的接收器；电话听筒
 3424
-
 ritual
 n.仪式，典礼 a.仪式的，典礼的
-
 3425
 insect
 n.虫，昆虫
@@ -10566,10 +10403,8 @@ n.糖果
 evil
 a.坏的，邪恶的
 3468
-
 final
 a.最后的，最终的，决定性的
-
 3469
 finance
 n.财政，金融；经费，资金
@@ -10700,10 +10535,8 @@ T-shirt n.T 恤衫 , n. t 恤衫
 online
 adj．& adv．在线；上网
 3512
-
 unemployment
 n.失业
-
 3513
 civilization
 n.文明
@@ -10834,10 +10667,8 @@ prep.不像，和…不同
 trunk
 n.树干
 3556
-
 rumor
 n.谣言；传闻
-
 3557
 implementation
 n.实施，贯彻
@@ -10968,10 +10799,8 @@ n.水晶；晶粒 a.清澈透明的，晶体的
 recession
 n.(工商业的)衷退(期)，萧条(期)
 3600
-
 wish
 v.&amp;n.祝，祝愿；希望，想要
-
 3601
 top
 n.&amp;v.顶，顶部；高于，超过
@@ -11102,10 +10931,8 @@ v./n.(leapt 或leaped)跳跃；飞跃
 random
 a./ad.胡乱的，任意的，随便的 n.无目标
 3644
-
 past
 a.&amp;n.&amp;prep.过去的；过去；过，经过
-
 3645
 wrist
 n.手腕
@@ -11236,10 +11063,8 @@ n.便笺薄
 transmission
 n.传送，传递；播送，发射
 3688
-
 await
 vt.等待
-
 3689
 retired
 adj.退休的
@@ -11370,10 +11195,8 @@ n.东南(部) ad.朝东南方向 a.(朝)东南方的
 intelligent
 a.聪明的；明智的
 3732
-
 wherever
 conj.无论哪里 ad.无论什么地方
-
 3733
 ballot
 n.投票；投票总数；选票 v.投票表决
@@ -11504,10 +11327,8 @@ a.可怕的，恐怖的；讨厌的
 behavioral
 a.行为的
 3776
-
 exclusive
 a.不算；不包括；把...排斥在外
-
 3777
 scatter
 vt.撒播；使散开，驱散 vi.分散，消散
@@ -11638,10 +11459,8 @@ a.电的，电气的
 hook
 n.钩，钩状物
 3820
-
 detective
 n.侦探
-
 3821
 traveler
 n.旅客，旅游者
@@ -11772,10 +11591,8 @@ n.神学，宗教
 nonprofit
 a.非赢利的
 3864
-
 crawl
 vi.&amp;n.爬(行)
-
 3865
 oxygen
 n.氧，氧气
@@ -11820,8 +11637,7 @@ opera
 n.a musical play 歌剧(院)
 3879
 Japanese
-Japanese n.日本人；日语；日文 a.日本的；日本语的 , adj. 日本的；n. 日
-本人
+Japanese n.日本人；日语；日文 a.日本的；日本语的 , adj. 日本的；n. 日本人
 3880
 bite
 vt./vi./n.咬，叮，蜇
@@ -11904,10 +11720,8 @@ a.以色列的
 envelope
 n.信封
 3907
-
 destination
 n.目的地，终点
-
 3908
 fist
 n.拳头
@@ -12038,10 +11852,8 @@ vt.辩论
 bias
 n.偏见
 3951
-
 huh
 int.哼! 哈!
-
 3952
 metaphor
 n.隐喻
@@ -12172,10 +11984,8 @@ n.详细目录，清单
 productive
 a.多产的，富有的
 3995
-
 assembly
 n.组装；集会
-
 3996
 civic
 a.公民的，市民的
@@ -12306,10 +12116,8 @@ n.潮汐，潮流
 hopefully
 ad.in a hopeful manner 怀着希望；但愿
 4039
-
 readily
 ad.乐意地；很快地，容易地
-
 4040
 cooperate
 v.合作，协作；配合
@@ -12440,10 +12248,8 @@ v.监督
 stem
 vi.起源（于）
 4083
-
 elder
 n.年长者
-
 4084
 pro
 ad.从正面 n.赞成的意见；赞成者
@@ -12574,10 +12380,8 @@ pron.我们的
 senior
 a.&amp;n.（大学）四年级的（学生）
 4127
-
 dignity
 n.尊严
-
 4128
 carpet
 n.地毯
@@ -12708,10 +12512,8 @@ v.联合
 cage
 n.笼
 4171
-
 equip
 vt.装备，配备
-
 4172
 shrimp
 n.(小)虾
@@ -12842,10 +12644,8 @@ a.平静，镇静，沉着
 jewelry
 n.珠宝，首饰
 4215
-
 Cuban
 n.&amp;a.古巴(人)的
-
 4216
 haul
 vt.拖曳
@@ -12976,10 +12776,8 @@ n.伤亡人员；受害人，损失的东西
 republic
 n.共和国
 4259
-
 execution
 n.实行；执行，履行
-
 4260
 terrific
 a.极好的；玩得很愉快的
@@ -13110,10 +12908,8 @@ n.短袜
 near
 a.不远；亲近的
 4303
-
 jump
 v.&amp;n.跳跃，跳动
-
 4304
 eleven
 num.十一
@@ -13244,10 +13040,8 @@ ad.幸运地，幸亏
 cocaine
 n.可卡因
 4347
-
 illusion
 n.错觉；幻觉
-
 4348
 anonymous
 a.匿名的，无名的，姓氏不明的
@@ -13378,10 +13172,8 @@ ad.所以，因此
 legislature
 n.立法机关
 4391
-
 associate
 vt.联想
-
 4392
 franchise
 n.特权，特权；专营权，特许权
@@ -13512,10 +13304,8 @@ adj.having no precedent 空前的，无先例的
 columnist
 n.专栏作家
 4435
-
 workout
 n．(口语)体育锻炼，训练
-
 4436
 preliminary
 adj.初步的，预备的
@@ -13646,10 +13436,8 @@ n.目录
 outsider
 n.局外人，外人
 4479
-
 sacrifice
 n.牺牲 vt.牺牲
-
 4480
 desperately
 ad.绝望地；拼命地
@@ -13780,10 +13568,8 @@ n.集会场所，市场
 openly
 ad.公开地
 4523
-
 unfair
 a.不公平的，不公正的
-
 4524
 terrain
 n.地带，地形
@@ -13914,10 +13700,8 @@ vi.吹牛，自夸
 pat
 Pat (狗名) , n.轻拍 v.轻抚 [同]tap
 4567
-
 sole
 a.唯一的
-
 4568
 publicity
 n.宣传，广告
@@ -14048,10 +13832,8 @@ n.奴隶制度；奴隶身份
 blank
 a.空白的；空着的；茫然的，无表情的
 4611
-
 commodity
 n.日用品，商品，物品
-
 4612
 cure
 n.&amp;v.治愈，医治
@@ -14182,10 +13964,8 @@ programming
 cheer
 v.&amp;n.喝采，欢呼；(使)振奋
 4655
-
 outlet
 n.出口, 出路
-
 4656
 intact
 a.完整无损的
@@ -14316,10 +14096,8 @@ adj./pron.任何；任何一个；一些
 liver
 n.肝；肝脏
 4699
-
 harmony
 n.协调，和谐；融洽，一致
-
 4700
 solely
 ad.独自地，单独地
@@ -14450,10 +14228,8 @@ n.自治(权)；自主
 enact
 v.制定(法律等)，通过(法案等)
 4743
-
 round
 a.圆的 ad.在周围 prep.围绕着 n.一圈
-
 4744
 thread
 n.&amp;v.线；穿线，穿过
@@ -14584,10 +14360,8 @@ v.产生
 projection
 n.凸出物
 4787
-
 battle
 n.战役
-
 4788
 suitable
 a.合适的；适当的
@@ -14710,16 +14484,13 @@ integrated
 a.成整体的，完全的，完整的
 4828
 ha
-Ha int.哈！(表示惊异，愉快，怀疑，胜利等) , int.哈(表示惊讶、欢乐、
-胜利、愠怒等)
+Ha int.哈！(表示惊异，愉快，怀疑，胜利等) , int.哈(表示惊讶、欢乐、胜利、愠怒等)
 4829
 youngster
 n.年青人；少年
 4830
-
 broadcast
 n./vt./vi.广播，播音
-
 4831
 premium
 n.加付款；赠品 a.高级的；售价高的
@@ -14848,12 +14619,7 @@ consecutive
 a.连续的，连贯的
 4873
 republican
-Republican a.&amp;n.共和党的;共和党人 , a.共和国的；共和党的 n.共和
-
-
-
-党党员
-
+Republican a.&amp;n.共和党的;共和党人 , a.共和国的；共和党的 n.共和党党员
 4874
 coordinate
 vt.调整
@@ -14984,10 +14750,8 @@ n.弓；蝴蝶结；鞠躬，点头
 twentieth
 a.第二十的 n.二十分之一
 4917
-
 balanced
 adj.平衡的；协调的
-
 4918
 foreigner
 n.外国人
@@ -15118,10 +14882,8 @@ vt.吐出
 harvest
 n.&amp;v.收获
 4961
-
 kneel
 v.跪下
-
 4962
 vacuum
 n.真空；真空吸尘器

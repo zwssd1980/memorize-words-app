@@ -1,0 +1,5002 @@
+[
+  {
+    "id": "1",
+    "word": "the",
+    "translation": "art.这(那)；这(那)些"
+  },
+  {
+    "id": "2",
+    "word": "be",
+    "translation": "v.是"
+  },
+  {
+    "id": "3",
+    "word": "and",
+    "translation": "AND 逻辑与 , conj.和；又；而且"
+  },
+  {
+    "id": "4",
+    "word": "of",
+    "translation": "prep.…的"
+  },
+  {
+    "id": "5",
+    "word": "a",
+    "translation": "art.一"
+  },
+  {
+    "id": "6",
+    "word": "in",
+    "translation": "prep.在…里"
+  },
+  {
+    "id": "7",
+    "word": "to",
+    "translation": "prep.向；往"
+  },
+  {
+    "id": "8",
+    "word": "have",
+    "translation": "v.有"
+  },
+  {
+    "id": "9",
+    "word": "to",
+    "translation": "prep.向；往"
+  },
+  {
+    "id": "10",
+    "word": "it",
+    "translation": "it pron.它 , Information Technology"
+  },
+  {
+    "id": "11",
+    "word": "I",
+    "translation": "I pron.我 , pron. 我"
+  },
+  {
+    "id": "12",
+    "word": "that",
+    "translation": "that a.&amp;pron.那个 , a.那 pron.那 ad.那样"
+  },
+  {
+    "id": "13",
+    "word": "for",
+    "translation": "prep.为"
+  },
+  {
+    "id": "14",
+    "word": "you",
+    "translation": "pron.你；你们"
+  },
+  {
+    "id": "15",
+    "word": "he",
+    "translation": "pron.他"
+  },
+  {
+    "id": "16",
+    "word": "with",
+    "translation": "prep.有；以；用；和"
+  },
+  {
+    "id": "17",
+    "word": "on",
+    "translation": "prep.在…之上"
+  },
+  {
+    "id": "18",
+    "word": "do",
+    "translation": "vi./vt.做 v.aux.助动词"
+  },
+  {
+    "id": "19",
+    "word": "say",
+    "translation": "v.说"
+  },
+  {
+    "id": "20",
+    "word": "this",
+    "translation": "pron./adj.这个；这"
+  },
+  {
+    "id": "21",
+    "word": "they",
+    "translation": "pron.他(她、它)们"
+  },
+  {
+    "id": "22",
+    "word": "at",
+    "translation": "在"
+  },
+  {
+    "id": "23",
+    "word": "but",
+    "translation": "conj.但是"
+  },
+  {
+    "id": "24",
+    "word": "we",
+    "translation": "pron．我们"
+  },
+  {
+    "id": "25",
+    "word": "his",
+    "translation": "pron.他的"
+  },
+  {
+    "id": "26",
+    "word": "from",
+    "translation": "prep.从；来自…"
+  },
+  {
+    "id": "27",
+    "word": "that",
+    "translation": "that a.&amp;pron.那个 , a.那 pron.那 ad.那样"
+  },
+  {
+    "id": "28",
+    "word": "not",
+    "translation": "ad.不"
+  },
+  {
+    "id": "29",
+    "word": "by",
+    "translation": "ad.在附近"
+  },
+  {
+    "id": "30",
+    "word": "she",
+    "translation": "pron.她"
+  },
+  {
+    "id": "31",
+    "word": "or",
+    "translation": "conj.或者"
+  },
+  {
+    "id": "32",
+    "word": "as",
+    "translation": "conj.当…时，像…一样，由于，虽然，尽管"
+  },
+  {
+    "id": "33",
+    "word": "what",
+    "translation": "a.&amp;pron.什么"
+  },
+  {
+    "id": "34",
+    "word": "go",
+    "translation": "vi.去"
+  },
+  {
+    "id": "35",
+    "word": "their",
+    "translation": "pron.他(她、它)们的"
+  },
+  {
+    "id": "36",
+    "word": "can",
+    "translation": "CAN 加拿大 , 能，能够"
+  },
+  {
+    "id": "37",
+    "word": "who",
+    "translation": "pron.谁"
+  },
+  {
+    "id": "38",
+    "word": "get",
+    "translation": "vt./vi.得到；获得"
+  },
+  {
+    "id": "39",
+    "word": "if",
+    "translation": "conj.如果"
+  },
+  {
+    "id": "40",
+    "word": "would",
+    "translation": "v.aux.将；愿意"
+  },
+  {
+    "id": "41",
+    "word": "her",
+    "translation": "pron.她的"
+  },
+  {
+    "id": "42",
+    "word": "all",
+    "translation": "ad.全部；都"
+  },
+  {
+    "id": "43",
+    "word": "my",
+    "translation": "my pron.我的 , 我的"
+  },
+  {
+    "id": "44",
+    "word": "",
+    "translation": "make"
+  },
+  {
+    "id": "45",
+    "word": "",
+    "translation": "45"
+  },
+  {
+    "id": "46",
+    "word": "关于",
+    "translation": "46"
+  },
+  {
+    "id": "47",
+    "word": "vi.知道",
+    "translation": "47"
+  },
+  {
+    "id": "48",
+    "word": "Will 威尔(男名) , aux .\tv ．将；会；愿意n ．意志；决心；愿望",
+    "translation": "48"
+  },
+  {
+    "id": "49",
+    "word": "conj.当…时，像…一样，由于，虽然，尽管",
+    "translation": "49"
+  },
+  {
+    "id": "50",
+    "word": "adv.向上",
+    "translation": "50"
+  },
+  {
+    "id": "51",
+    "word": "num.一；一个",
+    "translation": "51"
+  },
+  {
+    "id": "52",
+    "word": "n.时间；时刻",
+    "translation": "52"
+  },
+  {
+    "id": "53",
+    "word": "ad.在那里",
+    "translation": "53"
+  },
+  {
+    "id": "54",
+    "word": "n.年",
+    "translation": "54"
+  },
+  {
+    "id": "55",
+    "word": "ad.因此",
+    "translation": "55"
+  },
+  {
+    "id": "56",
+    "word": "vt./vi.想；认为",
+    "translation": "56"
+  },
+  {
+    "id": "57",
+    "word": "ad.&amp;pron.什么时候",
+    "translation": "57"
+  },
+  {
+    "id": "58",
+    "word": "pron./adj.哪一个；哪些",
+    "translation": "58"
+  },
+  {
+    "id": "59",
+    "word": "pron.他(她，它)们",
+    "translation": "59"
+  },
+  {
+    "id": "60",
+    "word": "a.&amp;pron.一些",
+    "translation": "60"
+  },
+  {
+    "id": "61",
+    "word": "ME n.德育=moral education , pron.我[I 的宾格]",
+    "translation": "61"
+  },
+  {
+    "id": "62",
+    "word": "n.人",
+    "translation": "62"
+  },
+  {
+    "id": "63",
+    "word": "vt.拿，取；拍(照片)",
+    "translation": "63"
+  },
+  {
+    "id": "64",
+    "word": "adj.(花)盛开的",
+    "translation": "64"
+  },
+  {
+    "id": "65",
+    "word": "prep.到…里",
+    "translation": "65"
+  },
+  {
+    "id": "66",
+    "word": "ad.刚才 a.公正的",
+    "translation": "66"
+  },
+  {
+    "id": "67",
+    "word": "v.看见",
+    "translation": "67"
+  },
+  {
+    "id": "68",
+    "word": "pron.他",
+    "translation": "68"
+  },
+  {
+    "id": "69",
+    "word": "pron.你的；你们的",
+    "translation": "69"
+  },
+  {
+    "id": "70",
+    "word": "vi.来",
+    "translation": "70"
+  },
+  {
+    "id": "71",
+    "word": "can 的过去式",
+    "translation": "71"
+  },
+  {
+    "id": "72",
+    "word": "adv.现在interj.语气词(以引起他人的注意)",
+    "translation": "72"
+  },
+  {
+    "id": "73",
+    "word": "conj.比",
+    "translation": "73"
+  },
+  {
+    "id": "74",
+    "word": "v.爱好；喜欢",
+    "translation": "74"
+  },
+  {
+    "id": "75",
+    "word": "a.其他的 pron.其他",
+    "translation": "75"
+  },
+  {
+    "id": "76",
+    "word": "ad.如何",
+    "translation": "76"
+  },
+  {
+    "id": "77",
+    "word": "ad.当时；然后",
+    "translation": "77"
+  },
+  {
+    "id": "78",
+    "word": "pron.它的",
+    "translation": "78"
+  },
+  {
+    "id": "79",
+    "word": "pron.我们的",
+    "translation": "79"
+  },
+  {
+    "id": "80",
+    "word": "num.二",
+    "translation": "80"
+  },
+  {
+    "id": "81",
+    "word": "adj.更多的",
+    "translation": "81"
+  },
+  {
+    "id": "82",
+    "word": "pron.&amp;a.这些",
+    "translation": "82"
+  },
+  {
+    "id": "83",
+    "word": "v.想要",
+    "translation": "83"
+  },
+  {
+    "id": "84",
+    "word": "n.路线 a.中途",
+    "translation": "84"
+  },
+  {
+    "id": "85",
+    "word": "vi.瞧；看上去",
+    "translation": "85"
+  },
+  {
+    "id": "86",
+    "word": "a./ad.第一",
+    "translation": "86"
+  },
+  {
+    "id": "87",
+    "word": "ad.也",
+    "translation": "87"
+  },
+  {
+    "id": "88",
+    "word": "adj.新的",
+    "translation": "88"
+  },
+  {
+    "id": "89",
+    "word": "because",
+    "translation": "conj.因为"
+  },
+  {
+    "id": "90",
+    "word": "89",
+    "translation": "day"
+  },
+  {
+    "id": "91",
+    "word": "90",
+    "translation": "more"
+  },
+  {
+    "id": "92",
+    "word": "91",
+    "translation": "use"
+  },
+  {
+    "id": "93",
+    "word": "92",
+    "translation": "no"
+  },
+  {
+    "id": "94",
+    "word": "93",
+    "translation": "man"
+  },
+  {
+    "id": "95",
+    "word": "94",
+    "translation": "find"
+  },
+  {
+    "id": "96",
+    "word": "95",
+    "translation": "here"
+  },
+  {
+    "id": "97",
+    "word": "96",
+    "translation": "thing"
+  },
+  {
+    "id": "98",
+    "word": "97",
+    "translation": "give"
+  },
+  {
+    "id": "99",
+    "word": "98",
+    "translation": "many"
+  },
+  {
+    "id": "100",
+    "word": "99",
+    "translation": "well"
+  },
+  {
+    "id": "101",
+    "word": "100",
+    "translation": "only"
+  },
+  {
+    "id": "102",
+    "word": "101",
+    "translation": "those"
+  },
+  {
+    "id": "103",
+    "word": "102",
+    "translation": "tell"
+  },
+  {
+    "id": "104",
+    "word": "103",
+    "translation": "one"
+  },
+  {
+    "id": "105",
+    "word": "104",
+    "translation": "very"
+  },
+  {
+    "id": "106",
+    "word": "105",
+    "translation": "her"
+  },
+  {
+    "id": "107",
+    "word": "106",
+    "translation": "even"
+  },
+  {
+    "id": "108",
+    "word": "107",
+    "translation": "back"
+  },
+  {
+    "id": "109",
+    "word": "108",
+    "translation": "any"
+  },
+  {
+    "id": "110",
+    "word": "109",
+    "translation": "good"
+  },
+  {
+    "id": "111",
+    "word": "110",
+    "translation": "woman"
+  },
+  {
+    "id": "112",
+    "word": "111",
+    "translation": "through"
+  },
+  {
+    "id": "113",
+    "word": "112",
+    "translation": "us"
+  },
+  {
+    "id": "114",
+    "word": "113",
+    "translation": "life"
+  },
+  {
+    "id": "115",
+    "word": "114",
+    "translation": "child"
+  },
+  {
+    "id": "116",
+    "word": "115",
+    "translation": "there"
+  },
+  {
+    "id": "117",
+    "word": "116",
+    "translation": "work"
+  },
+  {
+    "id": "118",
+    "word": "117",
+    "translation": "down"
+  },
+  {
+    "id": "119",
+    "word": "118",
+    "translation": "may"
+  },
+  {
+    "id": "120",
+    "word": "119",
+    "translation": "after"
+  },
+  {
+    "id": "121",
+    "word": "120",
+    "translation": "should"
+  },
+  {
+    "id": "122",
+    "word": "121",
+    "translation": "call"
+  },
+  {
+    "id": "123",
+    "word": "122",
+    "translation": "world"
+  },
+  {
+    "id": "124",
+    "word": "123",
+    "translation": "over"
+  },
+  {
+    "id": "125",
+    "word": "124",
+    "translation": "school"
+  },
+  {
+    "id": "126",
+    "word": "125",
+    "translation": "still"
+  },
+  {
+    "id": "127",
+    "word": "126",
+    "translation": "try"
+  },
+  {
+    "id": "128",
+    "word": "127",
+    "translation": "in"
+  },
+  {
+    "id": "129",
+    "word": "128",
+    "translation": "as"
+  },
+  {
+    "id": "130",
+    "word": "129",
+    "translation": "last"
+  },
+  {
+    "id": "131",
+    "word": "130",
+    "translation": "ask"
+  },
+  {
+    "id": "132",
+    "word": "131",
+    "translation": "need"
+  },
+  {
+    "id": "133",
+    "word": "132",
+    "translation": ""
+  },
+  {
+    "id": "134",
+    "word": "ad.也",
+    "translation": ""
+  },
+  {
+    "id": "135",
+    "word": "feel",
+    "translation": "v.感觉，感到"
+  },
+  {
+    "id": "136",
+    "word": "three",
+    "translation": "num.三"
+  },
+  {
+    "id": "137",
+    "word": "when",
+    "translation": "ad.&amp;pron.什么时候"
+  },
+  {
+    "id": "138",
+    "word": "state",
+    "translation": "a.国家的"
+  },
+  {
+    "id": "139",
+    "word": "never",
+    "translation": "ad.从未；决不"
+  },
+  {
+    "id": "140",
+    "word": "become",
+    "translation": "vi.成为"
+  },
+  {
+    "id": "141",
+    "word": "between",
+    "translation": "prep.在…之间"
+  },
+  {
+    "id": "142",
+    "word": "high",
+    "translation": "high a.&amp;ad.高，高度的，高级的，高尚的 , 中学；高中 (=High School)"
+  },
+  {
+    "id": "143",
+    "word": "really",
+    "translation": "ad.确实，实在，真正地"
+  },
+  {
+    "id": "144",
+    "word": "something",
+    "translation": "pron.某事(物)"
+  },
+  {
+    "id": "145",
+    "word": "most",
+    "translation": "adv.,adj./n.最；非常；多数的；大部分"
+  },
+  {
+    "id": "146",
+    "word": "another",
+    "translation": "a.另外的"
+  },
+  {
+    "id": "147",
+    "word": "much",
+    "translation": "a.许多"
+  },
+  {
+    "id": "148",
+    "word": "family",
+    "translation": "n.家庭"
+  },
+  {
+    "id": "149",
+    "word": "own",
+    "translation": "a.自己的 v.承认"
+  },
+  {
+    "id": "150",
+    "word": "out",
+    "translation": "adj.(花)盛开的"
+  },
+  {
+    "id": "151",
+    "word": "leave",
+    "translation": "v.遗忘；动身"
+  },
+  {
+    "id": "152",
+    "word": "put",
+    "translation": "v.放，置"
+  },
+  {
+    "id": "153",
+    "word": "old",
+    "translation": "a.老的"
+  },
+  {
+    "id": "154",
+    "word": "while",
+    "translation": "n.一会儿"
+  },
+  {
+    "id": "155",
+    "word": "mean",
+    "translation": "v.意指，意味着"
+  },
+  {
+    "id": "156",
+    "word": "on",
+    "translation": "prep.在…之上"
+  },
+  {
+    "id": "157",
+    "word": "keep",
+    "translation": "v.保持"
+  },
+  {
+    "id": "158",
+    "word": "student",
+    "translation": "n.学生"
+  },
+  {
+    "id": "159",
+    "word": "why",
+    "translation": "ad.为什么"
+  },
+  {
+    "id": "160",
+    "word": "let",
+    "translation": "v.让"
+  },
+  {
+    "id": "161",
+    "word": "great",
+    "translation": "a.伟大的"
+  },
+  {
+    "id": "162",
+    "word": "same",
+    "translation": "adj.同样地；一样的"
+  },
+  {
+    "id": "163",
+    "word": "big",
+    "translation": "a.大"
+  },
+  {
+    "id": "164",
+    "word": "group",
+    "translation": "n.群，小组"
+  },
+  {
+    "id": "165",
+    "word": "begin",
+    "translation": "v.开始"
+  },
+  {
+    "id": "166",
+    "word": "seem",
+    "translation": "vi.像是"
+  },
+  {
+    "id": "167",
+    "word": "country",
+    "translation": "n.国家；农村，乡间"
+  },
+  {
+    "id": "168",
+    "word": "help",
+    "translation": "Help 帮助 , 帮助"
+  },
+  {
+    "id": "169",
+    "word": "talk",
+    "translation": "n./vi.谈话"
+  },
+  {
+    "id": "170",
+    "word": "where",
+    "translation": "ad.在哪里"
+  },
+  {
+    "id": "171",
+    "word": "turn",
+    "translation": "n.(依次轮流时各自的)一次机会"
+  },
+  {
+    "id": "172",
+    "word": "problem",
+    "translation": "n.问题"
+  },
+  {
+    "id": "173",
+    "word": "every",
+    "translation": "a.每一个"
+  },
+  {
+    "id": "174",
+    "word": "start",
+    "translation": "v.&amp;n.开始；出发"
+  },
+  {
+    "id": "175",
+    "word": "hand",
+    "translation": "vt.交；递"
+  },
+  {
+    "id": "176",
+    "word": "might",
+    "translation": "n.力量"
+  },
+  {
+    "id": "177",
+    "word": "American",
+    "translation": "american n. 美国人 , a.美洲的 n.美国人"
+  },
+  {
+    "id": "178",
+    "word": "",
+    "translation": "show"
+  },
+  {
+    "id": "179",
+    "word": "",
+    "translation": "177"
+  },
+  {
+    "id": "180",
+    "word": "n.部分",
+    "translation": "178"
+  },
+  {
+    "id": "181",
+    "word": "关于",
+    "translation": "179"
+  },
+  {
+    "id": "182",
+    "word": "prep.逆；违反",
+    "translation": "180"
+  },
+  {
+    "id": "183",
+    "word": "n.地方",
+    "translation": "181"
+  },
+  {
+    "id": "184",
+    "word": "a.结束的",
+    "translation": "182"
+  },
+  {
+    "id": "185",
+    "word": "a.这样的",
+    "translation": "183"
+  },
+  {
+    "id": "186",
+    "word": "ad.再",
+    "translation": "184"
+  },
+  {
+    "id": "187",
+    "word": "a.很少",
+    "translation": "185"
+  },
+  {
+    "id": "188",
+    "word": "n.情况，事实；病例；案件；箱，盒",
+    "translation": "186"
+  },
+  {
+    "id": "189",
+    "word": "adv.,adj./n.最；非常；多数的；大部分",
+    "translation": "187"
+  },
+  {
+    "id": "190",
+    "word": "n.星期",
+    "translation": "188"
+  },
+  {
+    "id": "191",
+    "word": "n.公司；同伴，陪伴",
+    "translation": "189"
+  },
+  {
+    "id": "192",
+    "word": "ad.在哪里",
+    "translation": "190"
+  },
+  {
+    "id": "193",
+    "word": "n.系统，体系；制度，体制",
+    "translation": "191"
+  },
+  {
+    "id": "194",
+    "word": "adj./pron.各自(的)；每(个)",
+    "translation": "192"
+  },
+  {
+    "id": "195",
+    "word": "Right a.好的，行 , adj.正确的，右的",
+    "translation": "193"
+  },
+  {
+    "id": "196",
+    "word": "n.=programme 计划；程序；节目 vt.编程序",
+    "translation": "194"
+  },
+  {
+    "id": "197",
+    "word": "vt.听说",
+    "translation": "195"
+  },
+  {
+    "id": "198",
+    "word": "ad.因此",
+    "translation": "196"
+  },
+  {
+    "id": "199",
+    "word": "n.问题 v.询问",
+    "translation": "197"
+  },
+  {
+    "id": "200",
+    "word": "prep.在…期间",
+    "translation": "198"
+  },
+  {
+    "id": "201",
+    "word": "vi./n.工作",
+    "translation": "199"
+  },
+  {
+    "id": "202",
+    "word": "v.&amp;n.玩，游玩；演奏",
+    "translation": "200"
+  },
+  {
+    "id": "203",
+    "word": "n.政府",
+    "translation": "201"
+  },
+  {
+    "id": "204",
+    "word": "v.奔，跑，逃跑；流，淌",
+    "translation": "202"
+  },
+  {
+    "id": "205",
+    "word": "a.小的",
+    "translation": "203"
+  },
+  {
+    "id": "206",
+    "word": "n.数字",
+    "translation": "204"
+  },
+  {
+    "id": "207",
+    "word": "ad.中断",
+    "translation": "205"
+  },
+  {
+    "id": "208",
+    "word": "ad.总是",
+    "translation": "206"
+  },
+  {
+    "id": "209",
+    "word": "v.移动",
+    "translation": "207"
+  },
+  {
+    "id": "210",
+    "word": "v.爱好；喜欢",
+    "translation": "208"
+  },
+  {
+    "id": "211",
+    "word": "n.夜，夜间",
+    "translation": "209"
+  },
+  {
+    "id": "212",
+    "word": "vi.居住；生活",
+    "translation": "210"
+  },
+  {
+    "id": "213",
+    "word": "n.先生(用于男子姓或姓名前的称呼)",
+    "translation": "211"
+  },
+  {
+    "id": "214",
+    "word": "n.点 v.指向；指出",
+    "translation": "212"
+  },
+  {
+    "id": "215",
+    "word": "v.相信",
+    "translation": "213"
+  },
+  {
+    "id": "216",
+    "word": "v.保持",
+    "translation": "214"
+  },
+  {
+    "id": "217",
+    "word": "adv./n.今天",
+    "translation": "215"
+  },
+  {
+    "id": "218",
+    "word": "vt.带来",
+    "translation": "216"
+  },
+  {
+    "id": "219",
+    "word": "v.发生",
+    "translation": "217"
+  },
+  {
+    "id": "220",
+    "word": "adv./adj.下一个；隔壁的",
+    "translation": "218"
+  },
+  {
+    "id": "221",
+    "word": "prep.没有",
+    "translation": "219"
+  },
+  {
+    "id": "222",
+    "word": "adv.以前，从前",
+    "translation": "220"
+  },
+  {
+    "id": "223",
+    "word": "large",
+    "translation": "a.大的"
+  },
+  {
+    "id": "224",
+    "word": "221",
+    "translation": "all"
+  },
+  {
+    "id": "225",
+    "word": "222",
+    "translation": "million"
+  },
+  {
+    "id": "226",
+    "word": "223",
+    "translation": "must"
+  },
+  {
+    "id": "227",
+    "word": "224",
+    "translation": "home"
+  },
+  {
+    "id": "228",
+    "word": "225",
+    "translation": "under"
+  },
+  {
+    "id": "229",
+    "word": "226",
+    "translation": "water"
+  },
+  {
+    "id": "230",
+    "word": "227",
+    "translation": "room"
+  },
+  {
+    "id": "231",
+    "word": "228",
+    "translation": "write"
+  },
+  {
+    "id": "232",
+    "word": "229",
+    "translation": "mother"
+  },
+  {
+    "id": "233",
+    "word": "230",
+    "translation": "area"
+  },
+  {
+    "id": "234",
+    "word": "231",
+    "translation": "national"
+  },
+  {
+    "id": "235",
+    "word": "232",
+    "translation": "money"
+  },
+  {
+    "id": "236",
+    "word": "233",
+    "translation": "story"
+  },
+  {
+    "id": "237",
+    "word": "234",
+    "translation": "young"
+  },
+  {
+    "id": "238",
+    "word": "235",
+    "translation": "fact"
+  },
+  {
+    "id": "239",
+    "word": "236",
+    "translation": "month"
+  },
+  {
+    "id": "240",
+    "word": "237",
+    "translation": "different"
+  },
+  {
+    "id": "241",
+    "word": "238",
+    "translation": "lot"
+  },
+  {
+    "id": "242",
+    "word": "239",
+    "translation": "right"
+  },
+  {
+    "id": "243",
+    "word": "240",
+    "translation": "study"
+  },
+  {
+    "id": "244",
+    "word": "241",
+    "translation": "book"
+  },
+  {
+    "id": "245",
+    "word": "242",
+    "translation": "eye"
+  },
+  {
+    "id": "246",
+    "word": "243",
+    "translation": "job"
+  },
+  {
+    "id": "247",
+    "word": "244",
+    "translation": "word"
+  },
+  {
+    "id": "248",
+    "word": "245",
+    "translation": "though"
+  },
+  {
+    "id": "249",
+    "word": "246",
+    "translation": "business"
+  },
+  {
+    "id": "250",
+    "word": "247",
+    "translation": "issue"
+  },
+  {
+    "id": "251",
+    "word": "248",
+    "translation": "side"
+  },
+  {
+    "id": "252",
+    "word": "249",
+    "translation": "kind"
+  },
+  {
+    "id": "253",
+    "word": "250",
+    "translation": "four"
+  },
+  {
+    "id": "254",
+    "word": "251",
+    "translation": "head"
+  },
+  {
+    "id": "255",
+    "word": "252",
+    "translation": "far"
+  },
+  {
+    "id": "256",
+    "word": "253",
+    "translation": "black"
+  },
+  {
+    "id": "257",
+    "word": "254",
+    "translation": "long"
+  },
+  {
+    "id": "258",
+    "word": "255",
+    "translation": "both"
+  },
+  {
+    "id": "259",
+    "word": "256",
+    "translation": "little"
+  },
+  {
+    "id": "260",
+    "word": "257",
+    "translation": "house"
+  },
+  {
+    "id": "261",
+    "word": "258",
+    "translation": "yes"
+  },
+  {
+    "id": "262",
+    "word": "259",
+    "translation": "after"
+  },
+  {
+    "id": "263",
+    "word": "260",
+    "translation": "since"
+  },
+  {
+    "id": "264",
+    "word": "261",
+    "translation": "long"
+  },
+  {
+    "id": "265",
+    "word": "262",
+    "translation": "provide"
+  },
+  {
+    "id": "266",
+    "word": "263",
+    "translation": "service"
+  },
+  {
+    "id": "267",
+    "word": "264",
+    "translation": ""
+  },
+  {
+    "id": "268",
+    "word": "prep.在…四周 adv.各处",
+    "translation": ""
+  },
+  {
+    "id": "269",
+    "word": "friend",
+    "translation": "friend n.朋友 , n.朋友"
+  },
+  {
+    "id": "270",
+    "word": "important",
+    "translation": "adj.重要的"
+  },
+  {
+    "id": "271",
+    "word": "father",
+    "translation": "n.父亲"
+  },
+  {
+    "id": "272",
+    "word": "sit",
+    "translation": "v.坐；就座"
+  },
+  {
+    "id": "273",
+    "word": "away",
+    "translation": "ad.在远处"
+  },
+  {
+    "id": "274",
+    "word": "until",
+    "translation": "conj.&amp;prep.到…为止"
+  },
+  {
+    "id": "275",
+    "word": "power",
+    "translation": "n.握有大权的人物；有影响的机构；强国"
+  },
+  {
+    "id": "276",
+    "word": "hour",
+    "translation": "n.小时；钟点，时刻；课时"
+  },
+  {
+    "id": "277",
+    "word": "game",
+    "translation": "n.游戏，玩耍；比"
+  },
+  {
+    "id": "278",
+    "word": "often",
+    "translation": "ad.经常"
+  },
+  {
+    "id": "279",
+    "word": "yet",
+    "translation": "adv.尚；已经 conj.然而"
+  },
+  {
+    "id": "280",
+    "word": "line",
+    "translation": "n.行业"
+  },
+  {
+    "id": "281",
+    "word": "political",
+    "translation": "a.政治的"
+  },
+  {
+    "id": "282",
+    "word": "end",
+    "translation": "n.&amp;v.端，尖，尾；终止，结束"
+  },
+  {
+    "id": "283",
+    "word": "among",
+    "translation": "prep.在…之中"
+  },
+  {
+    "id": "284",
+    "word": "ever",
+    "translation": "adv.曾经；究竟；在任何时候"
+  },
+  {
+    "id": "285",
+    "word": "stand",
+    "translation": "n.(货)架；(货)摊"
+  },
+  {
+    "id": "286",
+    "word": "bad",
+    "translation": "坏的"
+  },
+  {
+    "id": "287",
+    "word": "lose",
+    "translation": "v.丢，丧失；失败，输"
+  },
+  {
+    "id": "288",
+    "word": "however",
+    "translation": "ad.无论如何"
+  },
+  {
+    "id": "289",
+    "word": "member",
+    "translation": "n.成员，会员"
+  },
+  {
+    "id": "290",
+    "word": "pay",
+    "translation": "v.&amp;n.付款，交纳；工资，薪饷"
+  },
+  {
+    "id": "291",
+    "word": "law",
+    "translation": "n.法律"
+  },
+  {
+    "id": "292",
+    "word": "meet",
+    "translation": "n.会，集会"
+  },
+  {
+    "id": "293",
+    "word": "car",
+    "translation": "n.小轿车"
+  },
+  {
+    "id": "294",
+    "word": "city",
+    "translation": "n.城市"
+  },
+  {
+    "id": "295",
+    "word": "almost",
+    "translation": "ad.几乎"
+  },
+  {
+    "id": "296",
+    "word": "include",
+    "translation": "v.包含，包括，计入"
+  },
+  {
+    "id": "297",
+    "word": "continue",
+    "translation": "v.连续，继续"
+  },
+  {
+    "id": "298",
+    "word": "set",
+    "translation": "v.&amp;n.放，安置；(太阳)落山；接收机"
+  },
+  {
+    "id": "299",
+    "word": "later",
+    "translation": "ad.后来；以后"
+  },
+  {
+    "id": "300",
+    "word": "community",
+    "translation": "n.社区；共同体"
+  },
+  {
+    "id": "301",
+    "word": "much",
+    "translation": "a.许多"
+  },
+  {
+    "id": "302",
+    "word": "name",
+    "translation": "n.名字"
+  },
+  {
+    "id": "303",
+    "word": "five",
+    "translation": "num.五"
+  },
+  {
+    "id": "304",
+    "word": "once",
+    "translation": "adv.一次；曾经"
+  },
+  {
+    "id": "305",
+    "word": "white",
+    "translation": "a.白色的 n.白色"
+  },
+  {
+    "id": "306",
+    "word": "least",
+    "translation": "a.&amp;ad.最小的(地)，最少的(地)"
+  },
+  {
+    "id": "307",
+    "word": "president",
+    "translation": "n.主席，总统，校长，总经理"
+  },
+  {
+    "id": "308",
+    "word": "learn",
+    "translation": "v.学习"
+  },
+  {
+    "id": "309",
+    "word": "real",
+    "translation": "a. 真，真实；实际的，现实的"
+  },
+  {
+    "id": "310",
+    "word": "change",
+    "translation": "n.改变，找头 v.改变，换车"
+  },
+  {
+    "id": "311",
+    "word": "team",
+    "translation": "n.队"
+  },
+  {
+    "id": "312",
+    "word": "",
+    "translation": "minute"
+  },
+  {
+    "id": "313",
+    "word": "",
+    "translation": "309"
+  },
+  {
+    "id": "314",
+    "word": "a.最好的；最大的",
+    "translation": "310"
+  },
+  {
+    "id": "315",
+    "word": "a.几个",
+    "translation": "311"
+  },
+  {
+    "id": "316",
+    "word": "n.想法，念头；概念，观念",
+    "translation": "312"
+  },
+  {
+    "id": "317",
+    "word": "n.小孩，小伙子",
+    "translation": "313"
+  },
+  {
+    "id": "318",
+    "word": "n.天体",
+    "translation": "314"
+  },
+  {
+    "id": "319",
+    "word": "n.情报，信息",
+    "translation": "315"
+  },
+  {
+    "id": "320",
+    "word": "pron.没有任何东西",
+    "translation": "316"
+  },
+  {
+    "id": "321",
+    "word": "a.&amp;ad.以前",
+    "translation": "317"
+  },
+  {
+    "id": "322",
+    "word": "Right a.好的，行 , adj.正确的，右的",
+    "translation": "318"
+  },
+  {
+    "id": "323",
+    "word": "v.领导 n.领导，领先",
+    "translation": "319"
+  },
+  {
+    "id": "324",
+    "word": "a.社会的",
+    "translation": "320"
+  },
+  {
+    "id": "325",
+    "word": "v.懂，理解",
+    "translation": "321"
+  },
+  {
+    "id": "326",
+    "word": "conj.是否",
+    "translation": "322"
+  },
+  {
+    "id": "327",
+    "word": "adv.以前",
+    "translation": "323"
+  },
+  {
+    "id": "328",
+    "word": "vt.观看 n.手表",
+    "translation": "324"
+  },
+  {
+    "id": "329",
+    "word": "ad.一起",
+    "translation": "325"
+  },
+  {
+    "id": "330",
+    "word": "v.跟随，追逐，追求；听从",
+    "translation": "326"
+  },
+  {
+    "id": "331",
+    "word": "prep.在…四周 adv.各处",
+    "translation": "327"
+  },
+  {
+    "id": "332",
+    "word": "n.父，母",
+    "translation": "328"
+  },
+  {
+    "id": "333",
+    "word": "ad.仅仅；只",
+    "translation": "329"
+  },
+  {
+    "id": "334",
+    "word": "n.&amp;v.停车站；停止",
+    "translation": "330"
+  },
+  {
+    "id": "335",
+    "word": "n.&amp;v.脸，面，表面；面临，面向",
+    "translation": "331"
+  },
+  {
+    "id": "336",
+    "word": "pron.任何事",
+    "translation": "332"
+  },
+  {
+    "id": "337",
+    "word": "vt.创造",
+    "translation": "333"
+  },
+  {
+    "id": "338",
+    "word": "n.公众",
+    "translation": "334"
+  },
+  {
+    "id": "339",
+    "word": "ad.已经",
+    "translation": "335"
+  },
+  {
+    "id": "340",
+    "word": "v.说话，讲",
+    "translation": "336"
+  },
+  {
+    "id": "341",
+    "word": "prep.(pl.)另外的人",
+    "translation": "337"
+  },
+  {
+    "id": "342",
+    "word": "vt./vi.朗读；阅读",
+    "translation": "338"
+  },
+  {
+    "id": "343",
+    "word": "v.使平",
+    "translation": "339"
+  },
+  {
+    "id": "344",
+    "word": "vt.允许",
+    "translation": "340"
+  },
+  {
+    "id": "345",
+    "word": "v.添加；增加；加起；做加法",
+    "translation": "341"
+  },
+  {
+    "id": "346",
+    "word": "n.办公室；局",
+    "translation": "342"
+  },
+  {
+    "id": "347",
+    "word": "vt.度过",
+    "translation": "343"
+  },
+  {
+    "id": "348",
+    "word": "n.门",
+    "translation": "344"
+  },
+  {
+    "id": "349",
+    "word": "n.健康，卫生",
+    "translation": "345"
+  },
+  {
+    "id": "350",
+    "word": "n.人",
+    "translation": "346"
+  },
+  {
+    "id": "351",
+    "word": "art n.艺术 , 美术课",
+    "translation": "347"
+  },
+  {
+    "id": "352",
+    "word": "a.对…有把握",
+    "translation": "348"
+  },
+  {
+    "id": "353",
+    "word": "a.这样的",
+    "translation": "349"
+  },
+  {
+    "id": "354",
+    "word": "n.战争",
+    "translation": "350"
+  },
+  {
+    "id": "355",
+    "word": "History 历史课 , n.历史,历史学;来历,经历",
+    "translation": "351"
+  },
+  {
+    "id": "356",
+    "word": "party n.聚会 , n.共产党(小写指党)",
+    "translation": "352"
+  },
+  {
+    "id": "357",
+    "word": "within",
+    "translation": "ad.在内部 n.内部"
+  },
+  {
+    "id": "358",
+    "word": "353",
+    "translation": "grow"
+  },
+  {
+    "id": "359",
+    "word": "354",
+    "translation": "result"
+  },
+  {
+    "id": "360",
+    "word": "355",
+    "translation": "open"
+  },
+  {
+    "id": "361",
+    "word": "356",
+    "translation": "change"
+  },
+  {
+    "id": "362",
+    "word": "357",
+    "translation": "morning"
+  },
+  {
+    "id": "363",
+    "word": "358",
+    "translation": "walk"
+  },
+  {
+    "id": "364",
+    "word": "359",
+    "translation": "reason"
+  },
+  {
+    "id": "365",
+    "word": "360",
+    "translation": "low"
+  },
+  {
+    "id": "366",
+    "word": "361",
+    "translation": "win"
+  },
+  {
+    "id": "367",
+    "word": "362",
+    "translation": "research"
+  },
+  {
+    "id": "368",
+    "word": "363",
+    "translation": "girl"
+  },
+  {
+    "id": "369",
+    "word": "364",
+    "translation": "guy"
+  },
+  {
+    "id": "370",
+    "word": "365",
+    "translation": "early"
+  },
+  {
+    "id": "371",
+    "word": "366",
+    "translation": "food"
+  },
+  {
+    "id": "372",
+    "word": "367",
+    "translation": "before"
+  },
+  {
+    "id": "373",
+    "word": "368",
+    "translation": "moment"
+  },
+  {
+    "id": "374",
+    "word": "369",
+    "translation": "himself"
+  },
+  {
+    "id": "375",
+    "word": "370",
+    "translation": "air"
+  },
+  {
+    "id": "376",
+    "word": "371",
+    "translation": "teacher"
+  },
+  {
+    "id": "377",
+    "word": "372",
+    "translation": "force"
+  },
+  {
+    "id": "378",
+    "word": "373",
+    "translation": "offer"
+  },
+  {
+    "id": "379",
+    "word": "374",
+    "translation": "enough"
+  },
+  {
+    "id": "380",
+    "word": "375",
+    "translation": "both"
+  },
+  {
+    "id": "381",
+    "word": "376",
+    "translation": "education"
+  },
+  {
+    "id": "382",
+    "word": "377",
+    "translation": "across"
+  },
+  {
+    "id": "383",
+    "word": "378",
+    "translation": "although"
+  },
+  {
+    "id": "384",
+    "word": "379",
+    "translation": "remember"
+  },
+  {
+    "id": "385",
+    "word": "380",
+    "translation": "foot"
+  },
+  {
+    "id": "386",
+    "word": "381",
+    "translation": "second"
+  },
+  {
+    "id": "387",
+    "word": "382",
+    "translation": "boy"
+  },
+  {
+    "id": "388",
+    "word": "383",
+    "translation": "maybe"
+  },
+  {
+    "id": "389",
+    "word": "384",
+    "translation": "toward"
+  },
+  {
+    "id": "390",
+    "word": "385",
+    "translation": "able"
+  },
+  {
+    "id": "391",
+    "word": "386",
+    "translation": "age"
+  },
+  {
+    "id": "392",
+    "word": "387",
+    "translation": "off"
+  },
+  {
+    "id": "393",
+    "word": "388",
+    "translation": "policy"
+  },
+  {
+    "id": "394",
+    "word": "389",
+    "translation": "everything"
+  },
+  {
+    "id": "395",
+    "word": "390",
+    "translation": "love"
+  },
+  {
+    "id": "396",
+    "word": "391",
+    "translation": "process"
+  },
+  {
+    "id": "397",
+    "word": "392",
+    "translation": "music"
+  },
+  {
+    "id": "398",
+    "word": "393",
+    "translation": "including"
+  },
+  {
+    "id": "399",
+    "word": "394",
+    "translation": "consider"
+  },
+  {
+    "id": "400",
+    "word": "395",
+    "translation": "appear"
+  },
+  {
+    "id": "401",
+    "word": "396",
+    "translation": ""
+  },
+  {
+    "id": "402",
+    "word": "ad.真实地；实际地",
+    "translation": ""
+  },
+  {
+    "id": "403",
+    "word": "buy",
+    "translation": "vt.买"
+  },
+  {
+    "id": "404",
+    "word": "probably",
+    "translation": "ad.很可能，大概，或许"
+  },
+  {
+    "id": "405",
+    "word": "human",
+    "translation": "n.人类"
+  },
+  {
+    "id": "406",
+    "word": "wait",
+    "translation": "v.等待；侍候(on)"
+  },
+  {
+    "id": "407",
+    "word": "serve",
+    "translation": "v.服务，尽责；侍候，招持"
+  },
+  {
+    "id": "408",
+    "word": "market",
+    "translation": "n.市场"
+  },
+  {
+    "id": "409",
+    "word": "die",
+    "translation": "vi.死亡"
+  },
+  {
+    "id": "410",
+    "word": "send",
+    "translation": "vt.寄送"
+  },
+  {
+    "id": "411",
+    "word": "expect",
+    "translation": "v.期待，盼望"
+  },
+  {
+    "id": "412",
+    "word": "home",
+    "translation": "adv.回家；在家 n.家"
+  },
+  {
+    "id": "413",
+    "word": "sense",
+    "translation": "n.见识 vt.理解"
+  },
+  {
+    "id": "414",
+    "word": "build",
+    "translation": "vt./vi.建造；建设"
+  },
+  {
+    "id": "415",
+    "word": "stay",
+    "translation": "v.停留"
+  },
+  {
+    "id": "416",
+    "word": "fall",
+    "translation": "n.&amp;v.落下，跌落，降落"
+  },
+  {
+    "id": "417",
+    "word": "oh",
+    "translation": "Oh interj.哦;啊呀 , int.啊；噢；呀"
+  },
+  {
+    "id": "418",
+    "word": "nation",
+    "translation": "n.国家；民族"
+  },
+  {
+    "id": "419",
+    "word": "plan",
+    "translation": "v.&amp;n.计划，打算"
+  },
+  {
+    "id": "420",
+    "word": "cut",
+    "translation": "vt.割；切"
+  },
+  {
+    "id": "421",
+    "word": "college",
+    "translation": "n.学院，大学"
+  },
+  {
+    "id": "422",
+    "word": "interest",
+    "translation": "n.&amp;v.兴趣，关心，注意；使发生兴趣"
+  },
+  {
+    "id": "423",
+    "word": "death",
+    "translation": "n.死，死亡"
+  },
+  {
+    "id": "424",
+    "word": "course",
+    "translation": "n.进程，过程，课程"
+  },
+  {
+    "id": "425",
+    "word": "someone",
+    "translation": "pron.某人"
+  },
+  {
+    "id": "426",
+    "word": "experience",
+    "translation": "n.经验"
+  },
+  {
+    "id": "427",
+    "word": "behind",
+    "translation": "prep.在…之后"
+  },
+  {
+    "id": "428",
+    "word": "reach",
+    "translation": "v.&amp;n.伸手，够到，触到；到，到达"
+  },
+  {
+    "id": "429",
+    "word": "local",
+    "translation": "当地的；地方性的"
+  },
+  {
+    "id": "430",
+    "word": "kill",
+    "translation": "v.杀死，消灭"
+  },
+  {
+    "id": "431",
+    "word": "six",
+    "translation": "num.六"
+  },
+  {
+    "id": "432",
+    "word": "remain",
+    "translation": "v.剩下，余留；保持，仍是"
+  },
+  {
+    "id": "433",
+    "word": "effect",
+    "translation": "n.效果，作用，影响"
+  },
+  {
+    "id": "434",
+    "word": "use",
+    "translation": "v.&amp;n.使用"
+  },
+  {
+    "id": "435",
+    "word": "yeah",
+    "translation": "ad.是"
+  },
+  {
+    "id": "436",
+    "word": "suggest",
+    "translation": "v.建议，提出"
+  },
+  {
+    "id": "437",
+    "word": "class",
+    "translation": "n.班"
+  },
+  {
+    "id": "438",
+    "word": "control",
+    "translation": "vt./n.控制，支配；克制，抑制"
+  },
+  {
+    "id": "439",
+    "word": "raise",
+    "translation": "vt.上升"
+  },
+  {
+    "id": "440",
+    "word": "care",
+    "translation": "care n.照料 v.管理 , n.照料；保护；小心"
+  },
+  {
+    "id": "441",
+    "word": "perhaps",
+    "translation": "ad.也许，恐怕，大概"
+  },
+  {
+    "id": "442",
+    "word": "little",
+    "translation": "a.小的"
+  },
+  {
+    "id": "443",
+    "word": "late",
+    "translation": "a.晚的 ad.晚"
+  },
+  {
+    "id": "444",
+    "word": "hard",
+    "translation": "adv.努力地 adj.困难的"
+  },
+  {
+    "id": "445",
+    "word": "field",
+    "translation": "n.田野；原野；场地"
+  },
+  {
+    "id": "446",
+    "word": "",
+    "translation": "else"
+  },
+  {
+    "id": "447",
+    "word": "",
+    "translation": "441"
+  },
+  {
+    "id": "448",
+    "word": "v.经过；通过",
+    "translation": "442"
+  },
+  {
+    "id": "449",
+    "word": "a.在前的，以前的 n.前者",
+    "translation": "443"
+  },
+  {
+    "id": "450",
+    "word": "v.卖",
+    "translation": "444"
+  },
+  {
+    "id": "451",
+    "word": "a.主修的；成年的",
+    "translation": "445"
+  },
+  {
+    "id": "452",
+    "word": "ad.不时；有时",
+    "translation": "446"
+  },
+  {
+    "id": "453",
+    "word": "v.需要；要求",
+    "translation": "447"
+  },
+  {
+    "id": "454",
+    "word": "prep.沿着；往前",
+    "translation": "448"
+  },
+  {
+    "id": "455",
+    "word": "n.发展，进展，发达",
+    "translation": "449"
+  },
+  {
+    "id": "456",
+    "word": "pron.他(她、它)们自己",
+    "translation": "450"
+  },
+  {
+    "id": "457",
+    "word": "v.&amp;n.报告，汇报，报道",
+    "translation": "451"
+  },
+  {
+    "id": "458",
+    "word": "n.角色；作用",
+    "translation": "452"
+  },
+  {
+    "id": "459",
+    "word": "vt.改善",
+    "translation": "453"
+  },
+  {
+    "id": "460",
+    "word": "adj.经济的；经济学的",
+    "translation": "454"
+  },
+  {
+    "id": "461",
+    "word": "n.努力，尽力",
+    "translation": "455"
+  },
+  {
+    "id": "462",
+    "word": "adv.向上",
+    "translation": "456"
+  },
+  {
+    "id": "463",
+    "word": "v.决定，下决心",
+    "translation": "457"
+  },
+  {
+    "id": "464",
+    "word": "n.率",
+    "translation": "458"
+  },
+  {
+    "id": "465",
+    "word": "adj.强壮的；强大的；牢固的",
+    "translation": "459"
+  },
+  {
+    "id": "466",
+    "word": "a.可能的，做得到的",
+    "translation": "460"
+  },
+  {
+    "id": "467",
+    "word": "n.心，心脏；中心，要点；内心，心肠",
+    "translation": "461"
+  },
+  {
+    "id": "468",
+    "word": "n.麻药，麻醉药",
+    "translation": "462"
+  },
+  {
+    "id": "469",
+    "word": "show v.展示 n.外观 , 显示",
+    "translation": "463"
+  },
+  {
+    "id": "470",
+    "word": "n.领袖，领导人",
+    "translation": "464"
+  },
+  {
+    "id": "471",
+    "word": "n.灯光；灯",
+    "translation": "465"
+  },
+  {
+    "id": "472",
+    "word": "n.声音 v.表达",
+    "translation": "466"
+  },
+  {
+    "id": "473",
+    "word": "n.妻子",
+    "translation": "467"
+  },
+  {
+    "id": "474",
+    "word": "a.全部的 n.全部",
+    "translation": "468"
+  },
+  {
+    "id": "475",
+    "word": "n.警察 a.警察机关的",
+    "translation": "469"
+  },
+  {
+    "id": "476",
+    "word": "n.&amp;v.头脑，精神，理智；介意，留心",
+    "translation": "470"
+  },
+  {
+    "id": "477",
+    "word": "ad.最后；最终",
+    "translation": "471"
+  },
+  {
+    "id": "478",
+    "word": "v.&amp;n.拖；拉",
+    "translation": "472"
+  },
+  {
+    "id": "479",
+    "word": "v.&amp;n.回来；归还",
+    "translation": "473"
+  },
+  {
+    "id": "480",
+    "word": "adj.空闲的；自由的",
+    "translation": "474"
+  },
+  {
+    "id": "481",
+    "word": "a.军事的",
+    "translation": "475"
+  },
+  {
+    "id": "482",
+    "word": "n.价格",
+    "translation": "476"
+  },
+  {
+    "id": "483",
+    "word": "v.&amp;n.报告，汇报，报道",
+    "translation": "477"
+  },
+  {
+    "id": "484",
+    "word": "a.更少(或更小)的，较少(或较小)的",
+    "translation": "478"
+  },
+  {
+    "id": "485",
+    "word": "adj.依照(用于习语中)",
+    "translation": "479"
+  },
+  {
+    "id": "486",
+    "word": "n.决定，决心，果断",
+    "translation": "480"
+  },
+  {
+    "id": "487",
+    "word": "v.解释",
+    "translation": "481"
+  },
+  {
+    "id": "488",
+    "word": "n.儿子",
+    "translation": "482"
+  },
+  {
+    "id": "489",
+    "word": "vt.,vi./n.希望；期望",
+    "translation": "483"
+  },
+  {
+    "id": "490",
+    "word": "adv.更加；甚至",
+    "translation": "484"
+  },
+  {
+    "id": "491",
+    "word": "develop",
+    "translation": "v.发展，进展；发扬，开发"
+  },
+  {
+    "id": "492",
+    "word": "485",
+    "translation": "view"
+  },
+  {
+    "id": "493",
+    "word": "486",
+    "translation": "relationship"
+  },
+  {
+    "id": "494",
+    "word": "487",
+    "translation": "carry"
+  },
+  {
+    "id": "495",
+    "word": "488",
+    "translation": "town"
+  },
+  {
+    "id": "496",
+    "word": "489",
+    "translation": "road"
+  },
+  {
+    "id": "497",
+    "word": "490",
+    "translation": "drive"
+  },
+  {
+    "id": "498",
+    "word": "491",
+    "translation": "arm"
+  },
+  {
+    "id": "499",
+    "word": "492",
+    "translation": "federal"
+  },
+  {
+    "id": "500",
+    "word": "493",
+    "translation": "break"
+  },
+  {
+    "id": "501",
+    "word": "494",
+    "translation": "better"
+  },
+  {
+    "id": "502",
+    "word": "495",
+    "translation": "difference"
+  },
+  {
+    "id": "503",
+    "word": "496",
+    "translation": "thank"
+  },
+  {
+    "id": "504",
+    "word": "497",
+    "translation": "receive"
+  },
+  {
+    "id": "505",
+    "word": "498",
+    "translation": "value"
+  },
+  {
+    "id": "506",
+    "word": "499",
+    "translation": "international"
+  },
+  {
+    "id": "507",
+    "word": "500",
+    "translation": "building"
+  },
+  {
+    "id": "508",
+    "word": "501",
+    "translation": "action"
+  },
+  {
+    "id": "509",
+    "word": "502",
+    "translation": "full"
+  },
+  {
+    "id": "510",
+    "word": "503",
+    "translation": "model"
+  },
+  {
+    "id": "511",
+    "word": "504",
+    "translation": "join"
+  },
+  {
+    "id": "512",
+    "word": "505",
+    "translation": "season"
+  },
+  {
+    "id": "513",
+    "word": "506",
+    "translation": "society"
+  },
+  {
+    "id": "514",
+    "word": "507",
+    "translation": "because"
+  },
+  {
+    "id": "515",
+    "word": "508",
+    "translation": "tax"
+  },
+  {
+    "id": "516",
+    "word": "509",
+    "translation": "director"
+  },
+  {
+    "id": "517",
+    "word": "510",
+    "translation": "early"
+  },
+  {
+    "id": "518",
+    "word": "511",
+    "translation": "position"
+  },
+  {
+    "id": "519",
+    "word": "512",
+    "translation": "player"
+  },
+  {
+    "id": "520",
+    "word": "513",
+    "translation": "agree"
+  },
+  {
+    "id": "521",
+    "word": "514",
+    "translation": "especially"
+  },
+  {
+    "id": "522",
+    "word": "515",
+    "translation": "record"
+  },
+  {
+    "id": "523",
+    "word": "516",
+    "translation": "pick"
+  },
+  {
+    "id": "524",
+    "word": "517",
+    "translation": "wear"
+  },
+  {
+    "id": "525",
+    "word": "518",
+    "translation": "paper"
+  },
+  {
+    "id": "526",
+    "word": "519",
+    "translation": "special"
+  },
+  {
+    "id": "527",
+    "word": "520",
+    "translation": "space"
+  },
+  {
+    "id": "528",
+    "word": "521",
+    "translation": "ground"
+  },
+  {
+    "id": "529",
+    "word": "522",
+    "translation": "form"
+  },
+  {
+    "id": "530",
+    "word": "523",
+    "translation": "support"
+  },
+  {
+    "id": "531",
+    "word": "524",
+    "translation": "event"
+  },
+  {
+    "id": "532",
+    "word": "525",
+    "translation": "official"
+  },
+  {
+    "id": "533",
+    "word": "526",
+    "translation": "whose"
+  },
+  {
+    "id": "534",
+    "word": "527",
+    "translation": "matter"
+  },
+  {
+    "id": "535",
+    "word": "528",
+    "translation": ""
+  },
+  {
+    "id": "536",
+    "word": "pron.每人",
+    "translation": ""
+  },
+  {
+    "id": "537",
+    "word": "center",
+    "translation": "n.中心，中央"
+  },
+  {
+    "id": "538",
+    "word": "couple",
+    "translation": "n.对，双，夫妇"
+  },
+  {
+    "id": "539",
+    "word": "site",
+    "translation": "n.地点，地基；场所"
+  },
+  {
+    "id": "540",
+    "word": "end",
+    "translation": "n.&amp;v.端，尖，尾；终止，结束"
+  },
+  {
+    "id": "541",
+    "word": "project",
+    "translation": "n.项目；方案"
+  },
+  {
+    "id": "542",
+    "word": "hit",
+    "translation": "v.&amp;n.打击，击中，碰撞"
+  },
+  {
+    "id": "543",
+    "word": "base",
+    "translation": "n.底部；基数"
+  },
+  {
+    "id": "544",
+    "word": "activity",
+    "translation": "n.活动"
+  },
+  {
+    "id": "545",
+    "word": "star",
+    "translation": "n.星；(电影、戏剧的)明星"
+  },
+  {
+    "id": "546",
+    "word": "table",
+    "translation": "n.桌子"
+  },
+  {
+    "id": "547",
+    "word": "need",
+    "translation": "n.&amp;v.必要，需要；必须"
+  },
+  {
+    "id": "548",
+    "word": "court",
+    "translation": "n.法院 v.求爱"
+  },
+  {
+    "id": "549",
+    "word": "produce",
+    "translation": "vt.生产；制造 n.农产品"
+  },
+  {
+    "id": "550",
+    "word": "eat",
+    "translation": "vt.吃"
+  },
+  {
+    "id": "551",
+    "word": "American",
+    "translation": "american n. 美国人 , a.美洲的 n.美国人"
+  },
+  {
+    "id": "552",
+    "word": "teach",
+    "translation": "v.教授"
+  },
+  {
+    "id": "553",
+    "word": "oil",
+    "translation": "n.油"
+  },
+  {
+    "id": "554",
+    "word": "half",
+    "translation": "n.一半"
+  },
+  {
+    "id": "555",
+    "word": "situation",
+    "translation": "n.形势，局面"
+  },
+  {
+    "id": "556",
+    "word": "easy",
+    "translation": "adj.容易的；不费力的；轻松的；舒适的"
+  },
+  {
+    "id": "557",
+    "word": "cost",
+    "translation": "n.&amp;v.成本，费用，代价；值，花费"
+  },
+  {
+    "id": "558",
+    "word": "industry",
+    "translation": "n.工业，产业"
+  },
+  {
+    "id": "559",
+    "word": "figure",
+    "translation": "n.数字；人物；外形vt.(out)演算出；想出"
+  },
+  {
+    "id": "560",
+    "word": "face",
+    "translation": "n.&amp;v.脸，面，表面；面临，面向"
+  },
+  {
+    "id": "561",
+    "word": "street",
+    "translation": "n.街"
+  },
+  {
+    "id": "562",
+    "word": "image",
+    "translation": "n.雕像"
+  },
+  {
+    "id": "563",
+    "word": "itself",
+    "translation": "itself pron.它自己 , pron.它自己；自身"
+  },
+  {
+    "id": "564",
+    "word": "phone",
+    "translation": "n.电话(机)；受话器，耳机 v.打电话"
+  },
+  {
+    "id": "565",
+    "word": "either",
+    "translation": "pron.两者之一"
+  },
+  {
+    "id": "566",
+    "word": "data",
+    "translation": "n.资料，数据"
+  },
+  {
+    "id": "567",
+    "word": "cover",
+    "translation": "n.封面 vt.覆盖；包括；涵盖"
+  },
+  {
+    "id": "568",
+    "word": "quite",
+    "translation": "ad.十分；非常"
+  },
+  {
+    "id": "569",
+    "word": "picture",
+    "translation": "n.图画"
+  },
+  {
+    "id": "570",
+    "word": "clear",
+    "translation": "vt.跳过"
+  },
+  {
+    "id": "571",
+    "word": "practice",
+    "translation": "n.实践，实施；练习，实习"
+  },
+  {
+    "id": "572",
+    "word": "piece",
+    "translation": "n.片"
+  },
+  {
+    "id": "573",
+    "word": "land",
+    "translation": "n.陆地，土地；国土，国家"
+  },
+  {
+    "id": "574",
+    "word": "recent",
+    "translation": "a.新近的，近来的"
+  },
+  {
+    "id": "575",
+    "word": "describe",
+    "translation": "v.描述，形容，刻划，显示"
+  },
+  {
+    "id": "576",
+    "word": "product",
+    "translation": "n.产品，产物"
+  },
+  {
+    "id": "577",
+    "word": "doctor",
+    "translation": "n.医生，大夫"
+  },
+  {
+    "id": "578",
+    "word": "wall",
+    "translation": "n.墙壁"
+  },
+  {
+    "id": "579",
+    "word": "patient",
+    "translation": "a.&amp;n.有耐心的，能忍耐的；病人，患者"
+  },
+  {
+    "id": "580",
+    "word": "",
+    "translation": "worker"
+  },
+  {
+    "id": "581",
+    "word": "",
+    "translation": "573"
+  },
+  {
+    "id": "582",
+    "word": "n.新闻",
+    "translation": "574"
+  },
+  {
+    "id": "583",
+    "word": "v.&amp;n.测验，试验，检验",
+    "translation": "575"
+  },
+  {
+    "id": "584",
+    "word": "n.电影",
+    "translation": "576"
+  },
+  {
+    "id": "585",
+    "word": "a.确定的",
+    "translation": "577"
+  },
+  {
+    "id": "586",
+    "word": "n.北方",
+    "translation": "578"
+  },
+  {
+    "id": "587",
+    "word": "vt.爱；热爱",
+    "translation": "579"
+  },
+  {
+    "id": "588",
+    "word": "a.私人的，个人的",
+    "translation": "580"
+  },
+  {
+    "id": "589",
+    "word": "v.&amp;a.打开，开始；开张；开",
+    "translation": "581"
+  },
+  {
+    "id": "590",
+    "word": "n.&amp;v.支持；支撑",
+    "translation": "582"
+  },
+  {
+    "id": "591",
+    "word": "ad.仅，只；完全地；朴素地",
+    "translation": "583"
+  },
+  {
+    "id": "592",
+    "word": "num.第三",
+    "translation": "584"
+  },
+  {
+    "id": "593",
+    "word": "n.工艺，技术",
+    "translation": "585"
+  },
+  {
+    "id": "594",
+    "word": "vt.捕捉",
+    "translation": "586"
+  },
+  {
+    "id": "595",
+    "word": "n.脚步",
+    "translation": "587"
+  },
+  {
+    "id": "596",
+    "word": "n.婴儿",
+    "translation": "588"
+  },
+  {
+    "id": "597",
+    "word": "n.电脑，计算机",
+    "translation": "589"
+  },
+  {
+    "id": "598",
+    "word": "vt.打字",
+    "translation": "590"
+  },
+  {
+    "id": "599",
+    "word": "n.注意，留心",
+    "translation": "591"
+  },
+  {
+    "id": "600",
+    "word": "vt./vi.画；绘制",
+    "translation": "592"
+  },
+  {
+    "id": "601",
+    "word": "n.电影，胶卷",
+    "translation": "593"
+  },
+  {
+    "id": "602",
+    "word": "Republican a.&amp;n.共和党的;共和党人 , a.共和国的；共和党的 n.共和",
+    "translation": "党党员"
+  },
+  {
+    "id": "603",
+    "word": "tree",
+    "translation": "n.树"
+  },
+  {
+    "id": "604",
+    "word": "source",
+    "translation": "n.(来)源；源头"
+  },
+  {
+    "id": "605",
+    "word": "red",
+    "translation": "adj.红色的 n.红色"
+  },
+  {
+    "id": "606",
+    "word": "nearly",
+    "translation": "adv.几乎；将近"
+  },
+  {
+    "id": "607",
+    "word": "organization",
+    "translation": "n.组织，机构"
+  },
+  {
+    "id": "608",
+    "word": "choose",
+    "translation": "vt.选择"
+  },
+  {
+    "id": "609",
+    "word": "cause",
+    "translation": "n.&amp;v.原因，理由，缘故；引起，起因"
+  },
+  {
+    "id": "610",
+    "word": "hair",
+    "translation": "n.毛发，头发，汗毛"
+  },
+  {
+    "id": "611",
+    "word": "look",
+    "translation": "vi.瞧；看上去"
+  },
+  {
+    "id": "612",
+    "word": "point",
+    "translation": "n.点 v.指向；指出"
+  },
+  {
+    "id": "613",
+    "word": "century",
+    "translation": "n.世纪，一百年"
+  },
+  {
+    "id": "614",
+    "word": "evidence",
+    "translation": "n.根据，证据"
+  },
+  {
+    "id": "615",
+    "word": "window",
+    "translation": "n.窗"
+  },
+  {
+    "id": "616",
+    "word": "difficult",
+    "translation": "a.困难的"
+  },
+  {
+    "id": "617",
+    "word": "listen",
+    "translation": "v.听"
+  },
+  {
+    "id": "618",
+    "word": "soon",
+    "translation": "adv.不久"
+  },
+  {
+    "id": "619",
+    "word": "culture",
+    "translation": "n.文化；文明"
+  },
+  {
+    "id": "620",
+    "word": "billion",
+    "translation": "n.十亿"
+  },
+  {
+    "id": "621",
+    "word": "chance",
+    "translation": "n.机会"
+  },
+  {
+    "id": "622",
+    "word": "brother",
+    "translation": "n.兄；弟"
+  },
+  {
+    "id": "623",
+    "word": "energy",
+    "translation": "n.能量"
+  },
+  {
+    "id": "624",
+    "word": "",
+    "translation": "period"
+  },
+  {
+    "id": "625",
+    "word": "",
+    "translation": "616"
+  },
+  {
+    "id": "626",
+    "word": "n.进程，过程，课程",
+    "translation": "617"
+  },
+  {
+    "id": "627",
+    "word": "n.夏天",
+    "translation": "618"
+  },
+  {
+    "id": "628",
+    "word": "a.更少(或更小)的，较少(或较小)的",
+    "translation": "619"
+  },
+  {
+    "id": "629",
+    "word": "v.认识到，体会到，实现",
+    "translation": "620"
+  },
+  {
+    "id": "630",
+    "word": "num.百",
+    "translation": "621"
+  },
+  {
+    "id": "631",
+    "word": "a.可利用的，可获得的",
+    "translation": "622"
+  },
+  {
+    "id": "632",
+    "word": "n.植物",
+    "translation": "623"
+  },
+  {
+    "id": "633",
+    "word": "a.可能的，有希望的 ad.很可能",
+    "translation": "624"
+  },
+  {
+    "id": "634",
+    "word": "n.机会，时机",
+    "translation": "625"
+  },
+  {
+    "id": "635",
+    "word": "n.学期；期，期限；词，措词",
+    "translation": "626"
+  },
+  {
+    "id": "636",
+    "word": "adj.短的",
+    "translation": "627"
+  },
+  {
+    "id": "637",
+    "word": "n.信；文字",
+    "translation": "628"
+  },
+  {
+    "id": "638",
+    "word": "n.水管；导管；渠道",
+    "translation": "629"
+  },
+  {
+    "id": "639",
+    "word": "n.选择，选择机会",
+    "translation": "630"
+  },
+  {
+    "id": "640",
+    "word": "n.地方",
+    "translation": "631"
+  },
+  {
+    "id": "641",
+    "word": "a.单一的",
+    "translation": "632"
+  },
+  {
+    "id": "642",
+    "word": "n.规则；惯例",
+    "translation": "633"
+  },
+  {
+    "id": "643",
+    "word": "n.女儿",
+    "translation": "634"
+  },
+  {
+    "id": "644",
+    "word": "n.行政；管理，经营；行政机关；政府",
+    "translation": "635"
+  },
+  {
+    "id": "645",
+    "word": "south n.南，南部 , 南达科他州(美国)",
+    "translation": "636"
+  },
+  {
+    "id": "646",
+    "word": "n.丈夫",
+    "translation": "637"
+  },
+  {
+    "id": "647",
+    "word": "Congress n.美国国会 , n.立法机关",
+    "translation": "638"
+  },
+  {
+    "id": "648",
+    "word": "n.楼层；地板；室内地面",
+    "translation": "639"
+  },
+  {
+    "id": "649",
+    "word": "n.运动",
+    "translation": "640"
+  },
+  {
+    "id": "650",
+    "word": "n.材料，原料，资料",
+    "translation": "641"
+  },
+  {
+    "id": "651",
+    "word": "n.人口",
+    "translation": "642"
+  },
+  {
+    "id": "652",
+    "word": "n.井，水井",
+    "translation": "643"
+  },
+  {
+    "id": "653",
+    "word": "v.呼叫",
+    "translation": "644"
+  },
+  {
+    "id": "654",
+    "word": "n.经济",
+    "translation": "645"
+  },
+  {
+    "id": "655",
+    "word": "a.医学的；医疗的",
+    "translation": "646"
+  },
+  {
+    "id": "656",
+    "word": "n.医院",
+    "translation": "647"
+  },
+  {
+    "id": "657",
+    "word": "church n.教堂 , n.教会",
+    "translation": "648"
+  },
+  {
+    "id": "658",
+    "word": "Close 关闭 , vt.关，闭",
+    "translation": "649"
+  },
+  {
+    "id": "659",
+    "word": "num.千",
+    "translation": "650"
+  },
+  {
+    "id": "660",
+    "word": "n.风险，危险 vt.冒…的风险；使遭受危险",
+    "translation": "651"
+  },
+  {
+    "id": "661",
+    "word": "n.潮流；涌流，电流 a.当前的，通行的",
+    "translation": "652"
+  },
+  {
+    "id": "662",
+    "word": "vt.解雇",
+    "translation": "653"
+  },
+  {
+    "id": "663",
+    "word": "n.未来",
+    "translation": "654"
+  },
+  {
+    "id": "664",
+    "word": "a.&amp;ad.错误的，有毛病的；错，不对",
+    "translation": "655"
+  },
+  {
+    "id": "665",
+    "word": "vt.(必须)包括",
+    "translation": "656"
+  },
+  {
+    "id": "666",
+    "word": "n.防御；保卫，防卫",
+    "translation": "657"
+  },
+  {
+    "id": "667",
+    "word": "pron.任何一个",
+    "translation": "658"
+  },
+  {
+    "id": "668",
+    "word": "v.&amp;n.增加",
+    "translation": "659"
+  },
+  {
+    "id": "669",
+    "word": "security",
+    "translation": "n.安全"
+  },
+  {
+    "id": "670",
+    "word": "660",
+    "translation": "bank"
+  },
+  {
+    "id": "671",
+    "word": "661",
+    "translation": "myself"
+  },
+  {
+    "id": "672",
+    "word": "662",
+    "translation": "certainly"
+  },
+  {
+    "id": "673",
+    "word": "663",
+    "translation": "west"
+  },
+  {
+    "id": "674",
+    "word": "664",
+    "translation": "sport"
+  },
+  {
+    "id": "675",
+    "word": "665",
+    "translation": "board"
+  },
+  {
+    "id": "676",
+    "word": "666",
+    "translation": "seek"
+  },
+  {
+    "id": "677",
+    "word": "667",
+    "translation": "per"
+  },
+  {
+    "id": "678",
+    "word": "668",
+    "translation": "subject"
+  },
+  {
+    "id": "679",
+    "word": "669",
+    "translation": "officer"
+  },
+  {
+    "id": "680",
+    "word": "670",
+    "translation": "private"
+  },
+  {
+    "id": "681",
+    "word": "671",
+    "translation": "rest"
+  },
+  {
+    "id": "682",
+    "word": "672",
+    "translation": "behavior"
+  },
+  {
+    "id": "683",
+    "word": "673",
+    "translation": "deal"
+  },
+  {
+    "id": "684",
+    "word": "674",
+    "translation": "performance"
+  },
+  {
+    "id": "685",
+    "word": "675",
+    "translation": "fight"
+  },
+  {
+    "id": "686",
+    "word": "676",
+    "translation": "throw"
+  },
+  {
+    "id": "687",
+    "word": "677",
+    "translation": "top"
+  },
+  {
+    "id": "688",
+    "word": "678",
+    "translation": "quickly"
+  },
+  {
+    "id": "689",
+    "word": "679",
+    "translation": "past"
+  },
+  {
+    "id": "690",
+    "word": "680",
+    "translation": "goal"
+  },
+  {
+    "id": "691",
+    "word": "681",
+    "translation": "second"
+  },
+  {
+    "id": "692",
+    "word": "682",
+    "translation": "bed"
+  },
+  {
+    "id": "693",
+    "word": "683",
+    "translation": "order"
+  },
+  {
+    "id": "694",
+    "word": "684",
+    "translation": "author"
+  },
+  {
+    "id": "695",
+    "word": "685",
+    "translation": "fill"
+  },
+  {
+    "id": "696",
+    "word": "686",
+    "translation": "represent"
+  },
+  {
+    "id": "697",
+    "word": "687",
+    "translation": "focus"
+  },
+  {
+    "id": "698",
+    "word": "688",
+    "translation": "foreign"
+  },
+  {
+    "id": "699",
+    "word": "689",
+    "translation": "drop"
+  },
+  {
+    "id": "700",
+    "word": "690",
+    "translation": "plan"
+  },
+  {
+    "id": "701",
+    "word": "691",
+    "translation": "blood"
+  },
+  {
+    "id": "702",
+    "word": "692",
+    "translation": "upon"
+  },
+  {
+    "id": "703",
+    "word": "693",
+    "translation": "agency"
+  },
+  {
+    "id": "704",
+    "word": "694",
+    "translation": "push"
+  },
+  {
+    "id": "705",
+    "word": "695",
+    "translation": "nature"
+  },
+  {
+    "id": "706",
+    "word": "696",
+    "translation": "color"
+  },
+  {
+    "id": "707",
+    "word": "697",
+    "translation": "no"
+  },
+  {
+    "id": "708",
+    "word": "698",
+    "translation": "recently"
+  },
+  {
+    "id": "709",
+    "word": "699",
+    "translation": "store"
+  },
+  {
+    "id": "710",
+    "word": "700",
+    "translation": "reduce"
+  },
+  {
+    "id": "711",
+    "word": "701",
+    "translation": "sound"
+  },
+  {
+    "id": "712",
+    "word": "702",
+    "translation": "note"
+  },
+  {
+    "id": "713",
+    "word": "703",
+    "translation": ""
+  },
+  {
+    "id": "714",
+    "word": "a.美好的",
+    "translation": ""
+  },
+  {
+    "id": "715",
+    "word": "before",
+    "translation": "adv.以前，从前"
+  },
+  {
+    "id": "716",
+    "word": "near",
+    "translation": "a.不远；亲近的"
+  },
+  {
+    "id": "717",
+    "word": "movement",
+    "translation": "n.运动"
+  },
+  {
+    "id": "718",
+    "word": "page",
+    "translation": "n.页；记录"
+  },
+  {
+    "id": "719",
+    "word": "enter",
+    "translation": "v.走进，进入"
+  },
+  {
+    "id": "720",
+    "word": "share",
+    "translation": "vt./vi.共同使用；分享"
+  },
+  {
+    "id": "721",
+    "word": "than",
+    "translation": "conj.比"
+  },
+  {
+    "id": "722",
+    "word": "common",
+    "translation": "a.共同的，共有的，共用的"
+  },
+  {
+    "id": "723",
+    "word": "poor",
+    "translation": "a.穷；可怜的；低劣的，不好的"
+  },
+  {
+    "id": "724",
+    "word": "other",
+    "translation": "a.其他的 pron.其他"
+  },
+  {
+    "id": "725",
+    "word": "natural",
+    "translation": "a.自然的"
+  },
+  {
+    "id": "726",
+    "word": "race",
+    "translation": "n.属；人种"
+  },
+  {
+    "id": "727",
+    "word": "concern",
+    "translation": "vt.涉及，关系到"
+  },
+  {
+    "id": "728",
+    "word": "series",
+    "translation": "n.一系列，连续；丛书，套；［电］串联"
+  },
+  {
+    "id": "729",
+    "word": "significant",
+    "translation": "a.重大的"
+  },
+  {
+    "id": "730",
+    "word": "similar",
+    "translation": "a.类似的"
+  },
+  {
+    "id": "731",
+    "word": "hot",
+    "translation": "adj.热的"
+  },
+  {
+    "id": "732",
+    "word": "language",
+    "translation": "n.语言"
+  },
+  {
+    "id": "733",
+    "word": "each",
+    "translation": "adj./pron.各自(的)；每(个)"
+  },
+  {
+    "id": "734",
+    "word": "usually",
+    "translation": "ad.通常"
+  },
+  {
+    "id": "735",
+    "word": "response",
+    "translation": "n.作答，回答；响应，反应"
+  },
+  {
+    "id": "736",
+    "word": "dead",
+    "translation": "a.死的"
+  },
+  {
+    "id": "737",
+    "word": "rise",
+    "translation": "vi.升起；发源；起立"
+  },
+  {
+    "id": "738",
+    "word": "animal",
+    "translation": "n.动物 a.动物的"
+  },
+  {
+    "id": "739",
+    "word": "factor",
+    "translation": "n.因素，要素"
+  },
+  {
+    "id": "740",
+    "word": "decade",
+    "translation": "n.十年，十年期"
+  },
+  {
+    "id": "741",
+    "word": "article",
+    "translation": "n.文章，论文；条款，条文；物件；冠词"
+  },
+  {
+    "id": "742",
+    "word": "shoot",
+    "translation": "v.射击"
+  },
+  {
+    "id": "743",
+    "word": "east",
+    "translation": "n.&amp;a.&amp;ad.东，东方，在东方"
+  },
+  {
+    "id": "744",
+    "word": "save",
+    "translation": "vt.救助，搭救；储蓄，积攒；节省"
+  },
+  {
+    "id": "745",
+    "word": "seven",
+    "translation": "num.七"
+  },
+  {
+    "id": "746",
+    "word": "artist",
+    "translation": "n.画家，艺术家"
+  },
+  {
+    "id": "747",
+    "word": "away",
+    "translation": "ad.在远处"
+  },
+  {
+    "id": "748",
+    "word": "scene",
+    "translation": "n.景色，景象"
+  },
+  {
+    "id": "749",
+    "word": "stock",
+    "translation": "n.牲畜"
+  },
+  {
+    "id": "750",
+    "word": "career",
+    "translation": "n.职业；生涯"
+  },
+  {
+    "id": "751",
+    "word": "despite",
+    "translation": "prep.不管，尽管"
+  },
+  {
+    "id": "752",
+    "word": "central",
+    "translation": "a.中心的"
+  },
+  {
+    "id": "753",
+    "word": "eight",
+    "translation": "num.八"
+  },
+  {
+    "id": "754",
+    "word": "thus",
+    "translation": "ad.因而"
+  },
+  {
+    "id": "755",
+    "word": "treatment",
+    "translation": "n.治疗；疗法"
+  },
+  {
+    "id": "756",
+    "word": "beyond",
+    "translation": "prep.在/到…较远的一边，超出，超过"
+  },
+  {
+    "id": "757",
+    "word": "happy",
+    "translation": "a.幸福的"
+  },
+  {
+    "id": "758",
+    "word": "",
+    "translation": "exactly"
+  },
+  {
+    "id": "759",
+    "word": "",
+    "translation": "748"
+  },
+  {
+    "id": "760",
+    "word": "vt.保护",
+    "translation": "749"
+  },
+  {
+    "id": "761",
+    "word": "n.方式，方法",
+    "translation": "750"
+  },
+  {
+    "id": "762",
+    "word": "vi.平放",
+    "translation": "751"
+  },
+  {
+    "id": "763",
+    "word": "n.大小，尺寸；号码 v.按大小排列或分类",
+    "translation": "752"
+  },
+  {
+    "id": "764",
+    "word": "n.狗",
+    "translation": "753"
+  },
+  {
+    "id": "765",
+    "word": "n.基金，专款；储备，贮存 vt.提供资金",
+    "translation": "754"
+  },
+  {
+    "id": "766",
+    "word": "a.严肃的",
+    "translation": "755"
+  },
+  {
+    "id": "767",
+    "word": "vi.发生",
+    "translation": "756"
+  },
+  {
+    "id": "768",
+    "word": "n.新闻媒体",
+    "translation": "757"
+  },
+  {
+    "id": "769",
+    "word": "a.有准备的",
+    "translation": "758"
+  },
+  {
+    "id": "770",
+    "word": "n.符号，标记，招牌",
+    "translation": "759"
+  },
+  {
+    "id": "771",
+    "word": "n.思考；想法",
+    "translation": "760"
+  },
+  {
+    "id": "772",
+    "word": "n.目录",
+    "translation": "761"
+  },
+  {
+    "id": "773",
+    "word": "a.个别的，单独的 n.个人，个体",
+    "translation": "762"
+  },
+  {
+    "id": "774",
+    "word": "a.简单的",
+    "translation": "763"
+  },
+  {
+    "id": "775",
+    "word": "n.质量；品质",
+    "translation": "764"
+  },
+  {
+    "id": "776",
+    "word": "n.压力，压强",
+    "translation": "765"
+  },
+  {
+    "id": "777",
+    "word": "v.接受",
+    "translation": "766"
+  },
+  {
+    "id": "778",
+    "word": "vt.回答",
+    "translation": "767"
+  },
+  {
+    "id": "779",
+    "word": "adv.努力地 adj.困难的",
+    "translation": "768"
+  },
+  {
+    "id": "780",
+    "word": "n.资源",
+    "translation": "769"
+  },
+  {
+    "id": "781",
+    "word": "vt.鉴别，识别",
+    "translation": "770"
+  },
+  {
+    "id": "782",
+    "word": "n.&amp;a.左，左面，左边",
+    "translation": "771"
+  },
+  {
+    "id": "783",
+    "word": "n.会议",
+    "translation": "772"
+  },
+  {
+    "id": "784",
+    "word": "vt.确定",
+    "translation": "773"
+  },
+  {
+    "id": "785",
+    "word": "v.准备，预备",
+    "translation": "774"
+  },
+  {
+    "id": "786",
+    "word": "n.疾病",
+    "translation": "775"
+  },
+  {
+    "id": "787",
+    "word": "a.无论怎样",
+    "translation": "776"
+  },
+  {
+    "id": "788",
+    "word": "n.成功；成就",
+    "translation": "777"
+  },
+  {
+    "id": "789",
+    "word": "vt.争辩",
+    "translation": "778"
+  },
+  {
+    "id": "790",
+    "word": "n.杯子",
+    "translation": "779"
+  },
+  {
+    "id": "791",
+    "word": "ad.especially 特别地，尤其",
+    "translation": "780"
+  },
+  {
+    "id": "792",
+    "word": "n.数量",
+    "translation": "781"
+  },
+  {
+    "id": "793",
+    "word": "n.(办事)能力；才干",
+    "translation": "782"
+  },
+  {
+    "id": "794",
+    "word": "n.全体职工；参谋部 vt.为…配备工作人员",
+    "translation": "783"
+  },
+  {
+    "id": "795",
+    "word": "v.认出，识别，承认",
+    "translation": "784"
+  },
+  {
+    "id": "796",
+    "word": "vt.显示，象征，指出",
+    "translation": "785"
+  },
+  {
+    "id": "797",
+    "word": "n.性格，品质；特性；人物；符号，(汉)字",
+    "translation": "786"
+  },
+  {
+    "id": "798",
+    "word": "n.增长，增加；生长，发展",
+    "translation": "787"
+  },
+  {
+    "id": "799",
+    "word": "n.遗失，丧失；损失，亏损；失败",
+    "translation": "788"
+  },
+  {
+    "id": "800",
+    "word": "n.程度",
+    "translation": "789"
+  },
+  {
+    "id": "801",
+    "word": "n.惊奇；奇迹",
+    "translation": "790"
+  },
+  {
+    "id": "802",
+    "word": "v.攻击",
+    "translation": "791"
+  },
+  {
+    "id": "803",
+    "word": "herself",
+    "translation": "pron.她自己"
+  },
+  {
+    "id": "804",
+    "word": "792",
+    "translation": "region"
+  },
+  {
+    "id": "805",
+    "word": "793",
+    "translation": "television"
+  },
+  {
+    "id": "806",
+    "word": "794",
+    "translation": "box"
+  },
+  {
+    "id": "807",
+    "word": "795",
+    "translation": "TV"
+  },
+  {
+    "id": "808",
+    "word": "796",
+    "translation": "training"
+  },
+  {
+    "id": "809",
+    "word": "797",
+    "translation": "pretty"
+  },
+  {
+    "id": "810",
+    "word": "798",
+    "translation": "trade"
+  },
+  {
+    "id": "811",
+    "word": "799",
+    "translation": "deal"
+  },
+  {
+    "id": "812",
+    "word": "800",
+    "translation": "election"
+  },
+  {
+    "id": "813",
+    "word": "801",
+    "translation": "everybody"
+  },
+  {
+    "id": "814",
+    "word": "802",
+    "translation": "physical"
+  },
+  {
+    "id": "815",
+    "word": "803",
+    "translation": "lay"
+  },
+  {
+    "id": "816",
+    "word": "804",
+    "translation": "general"
+  },
+  {
+    "id": "817",
+    "word": "805",
+    "translation": "feeling"
+  },
+  {
+    "id": "818",
+    "word": "806",
+    "translation": "standard"
+  },
+  {
+    "id": "819",
+    "word": "807",
+    "translation": "bill"
+  },
+  {
+    "id": "820",
+    "word": "808",
+    "translation": "message"
+  },
+  {
+    "id": "821",
+    "word": "809",
+    "translation": "fail"
+  },
+  {
+    "id": "822",
+    "word": "810",
+    "translation": "outside"
+  },
+  {
+    "id": "823",
+    "word": "811",
+    "translation": "arrive"
+  },
+  {
+    "id": "824",
+    "word": "812",
+    "translation": "analysis"
+  },
+  {
+    "id": "825",
+    "word": "813",
+    "translation": "benefit"
+  },
+  {
+    "id": "826",
+    "word": "814",
+    "translation": "name"
+  },
+  {
+    "id": "827",
+    "word": "815",
+    "translation": "sex"
+  },
+  {
+    "id": "828",
+    "word": "816",
+    "translation": "forward"
+  },
+  {
+    "id": "829",
+    "word": "817",
+    "translation": "lawyer"
+  },
+  {
+    "id": "830",
+    "word": "818",
+    "translation": "present"
+  },
+  {
+    "id": "831",
+    "word": "819",
+    "translation": "section"
+  },
+  {
+    "id": "832",
+    "word": "820",
+    "translation": "environmental"
+  },
+  {
+    "id": "833",
+    "word": "821",
+    "translation": "glass"
+  },
+  {
+    "id": "834",
+    "word": "822",
+    "translation": "answer"
+  },
+  {
+    "id": "835",
+    "word": "823",
+    "translation": "skill"
+  },
+  {
+    "id": "836",
+    "word": "824",
+    "translation": "sister"
+  },
+  {
+    "id": "837",
+    "word": "825",
+    "translation": "PM"
+  },
+  {
+    "id": "838",
+    "word": "826",
+    "translation": "professor"
+  },
+  {
+    "id": "839",
+    "word": "827",
+    "translation": "operation"
+  },
+  {
+    "id": "840",
+    "word": "828",
+    "translation": "financial"
+  },
+  {
+    "id": "841",
+    "word": "829",
+    "translation": "crime"
+  },
+  {
+    "id": "842",
+    "word": "830",
+    "translation": "stage"
+  },
+  {
+    "id": "843",
+    "word": "831",
+    "translation": "ok"
+  },
+  {
+    "id": "844",
+    "word": "832",
+    "translation": "compare"
+  },
+  {
+    "id": "845",
+    "word": "833",
+    "translation": "authority"
+  },
+  {
+    "id": "846",
+    "word": "834",
+    "translation": "miss"
+  },
+  {
+    "id": "847",
+    "word": "835",
+    "translation": ""
+  },
+  {
+    "id": "848",
+    "word": "vt./vi.设计；预定，指定 n.设计；图案",
+    "translation": ""
+  },
+  {
+    "id": "849",
+    "word": "sort",
+    "translation": "n.种类 vt.分类"
+  },
+  {
+    "id": "850",
+    "word": "one",
+    "translation": "num.一；一个"
+  },
+  {
+    "id": "851",
+    "word": "act",
+    "translation": "v.行为…；行动 n.行为；举动"
+  },
+  {
+    "id": "852",
+    "word": "ten",
+    "translation": "num.十"
+  },
+  {
+    "id": "853",
+    "word": "knowledge",
+    "translation": "n.知识"
+  },
+  {
+    "id": "854",
+    "word": "gun",
+    "translation": "n.枪"
+  },
+  {
+    "id": "855",
+    "word": "station",
+    "translation": "n.车站"
+  },
+  {
+    "id": "856",
+    "word": "blue",
+    "translation": "a.&amp;n.蓝色的，青色的；蓝色，青色"
+  },
+  {
+    "id": "857",
+    "word": "state",
+    "translation": "a.国家的"
+  },
+  {
+    "id": "858",
+    "word": "strategy",
+    "translation": "n.战略；策略"
+  },
+  {
+    "id": "859",
+    "word": "little",
+    "translation": "a.小的"
+  },
+  {
+    "id": "860",
+    "word": "clearly",
+    "translation": "ad.清楚地，明白地"
+  },
+  {
+    "id": "861",
+    "word": "discuss",
+    "translation": "vt.讨论"
+  },
+  {
+    "id": "862",
+    "word": "indeed",
+    "translation": "ad.的确，确实"
+  },
+  {
+    "id": "863",
+    "word": "force",
+    "translation": "n.力量"
+  },
+  {
+    "id": "864",
+    "word": "truth",
+    "translation": "n.真理"
+  },
+  {
+    "id": "865",
+    "word": "song",
+    "translation": "n.歌曲"
+  },
+  {
+    "id": "866",
+    "word": "example",
+    "translation": "n.例，实例；范例，榜样"
+  },
+  {
+    "id": "867",
+    "word": "democratic",
+    "translation": "a.民主的"
+  },
+  {
+    "id": "868",
+    "word": "check",
+    "translation": "v.&amp;n.检查"
+  },
+  {
+    "id": "869",
+    "word": "environment",
+    "translation": "n.环境"
+  },
+  {
+    "id": "870",
+    "word": "leg",
+    "translation": "n.腿"
+  },
+  {
+    "id": "871",
+    "word": "dark",
+    "translation": "a.黑暗的 n.黑暗"
+  },
+  {
+    "id": "872",
+    "word": "public",
+    "translation": "n.公众"
+  },
+  {
+    "id": "873",
+    "word": "various",
+    "translation": "a.不同的"
+  },
+  {
+    "id": "874",
+    "word": "rather",
+    "translation": "ad.有些，相当；宁可，宁愿"
+  },
+  {
+    "id": "875",
+    "word": "laugh",
+    "translation": "v.&amp;n.笑"
+  },
+  {
+    "id": "876",
+    "word": "guess",
+    "translation": "v.&amp;n.推测，猜测"
+  },
+  {
+    "id": "877",
+    "word": "executive",
+    "translation": "a.&amp;n.实行的，执行的；执行者"
+  },
+  {
+    "id": "878",
+    "word": "set",
+    "translation": "v.&amp;n.放，安置；(太阳)落山；接收机"
+  },
+  {
+    "id": "879",
+    "word": "study",
+    "translation": "v.&amp;n.学习；研究"
+  },
+  {
+    "id": "880",
+    "word": "prove",
+    "translation": "v.证明；原来"
+  },
+  {
+    "id": "881",
+    "word": "hang",
+    "translation": "n.吊，悬挂；吊死，绞死"
+  },
+  {
+    "id": "882",
+    "word": "entire",
+    "translation": "a.全部的"
+  },
+  {
+    "id": "883",
+    "word": "rock",
+    "translation": "n.岩石 v.摇摆"
+  },
+  {
+    "id": "884",
+    "word": "design",
+    "translation": "vt./vi.设计；预定，指定 n.设计；图案"
+  },
+  {
+    "id": "885",
+    "word": "enough",
+    "translation": "a.&amp;n.&amp;ad.足够，充足"
+  },
+  {
+    "id": "886",
+    "word": "forget",
+    "translation": "vt.忘记"
+  },
+  {
+    "id": "887",
+    "word": "since",
+    "translation": "conj.从…以后"
+  },
+  {
+    "id": "888",
+    "word": "claim",
+    "translation": "vt.对...提出要求；声称；主张 n.要求"
+  },
+  {
+    "id": "889",
+    "word": "note",
+    "translation": "vt.记；注意"
+  },
+  {
+    "id": "890",
+    "word": "remove",
+    "translation": "v.排除，消除，去掉；摘掉"
+  },
+  {
+    "id": "891",
+    "word": "manager",
+    "translation": "n.经理"
+  },
+  {
+    "id": "892",
+    "word": "",
+    "translation": "help"
+  },
+  {
+    "id": "893",
+    "word": "",
+    "translation": "880"
+  },
+  {
+    "id": "894",
+    "word": "Close 关闭 , vt.关，闭",
+    "translation": "881"
+  },
+  {
+    "id": "895",
+    "word": "n.&amp;v.声音，声响；发声",
+    "translation": "882"
+  },
+  {
+    "id": "896",
+    "word": "vt.享受",
+    "translation": "883"
+  },
+  {
+    "id": "897",
+    "word": "n.网状系统；广播网，电视网；广播联播公司",
+    "translation": "884"
+  },
+  {
+    "id": "898",
+    "word": "a.法律(上)的",
+    "translation": "885"
+  },
+  {
+    "id": "899",
+    "word": "a.宗教的",
+    "translation": "886"
+  },
+  {
+    "id": "900",
+    "word": "a.&amp;n.冷，冷淡；寒冷；感冒",
+    "translation": "887"
+  },
+  {
+    "id": "901",
+    "word": "v.建立",
+    "translation": "888"
+  },
+  {
+    "id": "902",
+    "word": "a.最后的，最终的，决定性的",
+    "translation": "889"
+  },
+  {
+    "id": "903",
+    "word": "n.主要部分",
+    "translation": "890"
+  },
+  {
+    "id": "904",
+    "word": "Science 科技课 , n ．科学；学科",
+    "translation": "891"
+  },
+  {
+    "id": "905",
+    "word": "green a.绿，幼稚的 n.绿色 , n.(姓)",
+    "translation": "892"
+  },
+  {
+    "id": "906",
+    "word": "n.记忆；内存",
+    "translation": "893"
+  },
+  {
+    "id": "907",
+    "word": "n.卡",
+    "translation": "894"
+  },
+  {
+    "id": "908",
+    "word": "prep.在…之上",
+    "translation": "895"
+  },
+  {
+    "id": "909",
+    "word": "n.座位",
+    "translation": "896"
+  },
+  {
+    "id": "910",
+    "word": "n.细胞",
+    "translation": "897"
+  },
+  {
+    "id": "911",
+    "word": "vt.确立，证实",
+    "translation": "898"
+  },
+  {
+    "id": "912",
+    "word": "a.美好的",
+    "translation": "899"
+  },
+  {
+    "id": "913",
+    "word": "n.审判",
+    "translation": "900"
+  },
+  {
+    "id": "914",
+    "word": "n.专家，能手",
+    "translation": "901"
+  },
+  {
+    "id": "915",
+    "word": "that a.&amp;pron.那个 , a.那 pron.那 ad.那样",
+    "translation": "902"
+  },
+  {
+    "id": "916",
+    "word": "n.泉水；喷泉；春天，春季",
+    "translation": "903"
+  },
+  {
+    "id": "917",
+    "word": "a.稳固的 n.公司",
+    "translation": "904"
+  },
+  {
+    "id": "918",
+    "word": "Democrat n.（美）民主党党员 , n.(美国)民主党人",
+    "translation": "905"
+  },
+  {
+    "id": "919",
+    "word": "n.收音机",
+    "translation": "906"
+  },
+  {
+    "id": "920",
+    "word": "v.&amp;n.访问，参观，作客",
+    "translation": "907"
+  },
+  {
+    "id": "921",
+    "word": "n.资方；管理(部门)",
+    "translation": "908"
+  },
+  {
+    "id": "922",
+    "word": "care n.照料 v.管理 , n.照料；保护；小心",
+    "translation": "909"
+  },
+  {
+    "id": "923",
+    "word": "vt.避免",
+    "translation": "910"
+  },
+  {
+    "id": "924",
+    "word": "vt.设想；想象",
+    "translation": "911"
+  },
+  {
+    "id": "925",
+    "word": "n.今晚",
+    "translation": "912"
+  },
+  {
+    "id": "926",
+    "word": "a.巨大的，庞大的",
+    "translation": "913"
+  },
+  {
+    "id": "927",
+    "word": "ball n.球；圆珠 , n.鲍尔(姓)",
+    "translation": "914"
+  },
+  {
+    "id": "928",
+    "word": "adv./adj.不；不是",
+    "translation": "915"
+  },
+  {
+    "id": "929",
+    "word": "Close 关闭 , vt.关，闭",
+    "translation": "916"
+  },
+  {
+    "id": "930",
+    "word": "v.&amp;n.完毕，结束，完成",
+    "translation": "917"
+  },
+  {
+    "id": "931",
+    "word": "pron.你自己",
+    "translation": "918"
+  },
+  {
+    "id": "932",
+    "word": "n./vi.谈话",
+    "translation": "919"
+  },
+  {
+    "id": "933",
+    "word": "n.理论，学说",
+    "translation": "920"
+  },
+  {
+    "id": "934",
+    "word": "n.冲击，碰撞；影响 vt.装紧，压紧",
+    "translation": "921"
+  },
+  {
+    "id": "935",
+    "word": "vi.回答，答复；响应，有反应(to)",
+    "translation": "922"
+  },
+  {
+    "id": "936",
+    "word": "n.陈述；声明",
+    "translation": "923"
+  },
+  {
+    "id": "937",
+    "word": "maintain",
+    "translation": "vt.维持；维修；供养"
+  },
+  {
+    "id": "938",
+    "word": "924",
+    "translation": "charge"
+  },
+  {
+    "id": "939",
+    "word": "925",
+    "translation": "popular"
+  },
+  {
+    "id": "940",
+    "word": "926",
+    "translation": "traditional"
+  },
+  {
+    "id": "941",
+    "word": "927",
+    "translation": "onto"
+  },
+  {
+    "id": "942",
+    "word": "928",
+    "translation": "reveal"
+  },
+  {
+    "id": "943",
+    "word": "929",
+    "translation": "direction"
+  },
+  {
+    "id": "944",
+    "word": "930",
+    "translation": "weapon"
+  },
+  {
+    "id": "945",
+    "word": "931",
+    "translation": "employee"
+  },
+  {
+    "id": "946",
+    "word": "932",
+    "translation": "cultural"
+  },
+  {
+    "id": "947",
+    "word": "933",
+    "translation": "contain"
+  },
+  {
+    "id": "948",
+    "word": "934",
+    "translation": "peace"
+  },
+  {
+    "id": "949",
+    "word": "935",
+    "translation": "head"
+  },
+  {
+    "id": "950",
+    "word": "936",
+    "translation": "control"
+  },
+  {
+    "id": "951",
+    "word": "937",
+    "translation": "base"
+  },
+  {
+    "id": "952",
+    "word": "938",
+    "translation": "pain"
+  },
+  {
+    "id": "953",
+    "word": "939",
+    "translation": "apply"
+  },
+  {
+    "id": "954",
+    "word": "940",
+    "translation": "play"
+  },
+  {
+    "id": "955",
+    "word": "941",
+    "translation": "measure"
+  },
+  {
+    "id": "956",
+    "word": "942",
+    "translation": "wide"
+  },
+  {
+    "id": "957",
+    "word": "943",
+    "translation": "shake"
+  },
+  {
+    "id": "958",
+    "word": "944",
+    "translation": "fly"
+  },
+  {
+    "id": "959",
+    "word": "945",
+    "translation": "interview"
+  },
+  {
+    "id": "960",
+    "word": "946",
+    "translation": "manage"
+  },
+  {
+    "id": "961",
+    "word": "947",
+    "translation": "chair"
+  },
+  {
+    "id": "962",
+    "word": "948",
+    "translation": "fish"
+  },
+  {
+    "id": "963",
+    "word": "949",
+    "translation": "particular"
+  },
+  {
+    "id": "964",
+    "word": "950",
+    "translation": "camera"
+  },
+  {
+    "id": "965",
+    "word": "951",
+    "translation": "structure"
+  },
+  {
+    "id": "966",
+    "word": "952",
+    "translation": "politics"
+  },
+  {
+    "id": "967",
+    "word": "953",
+    "translation": "perform"
+  },
+  {
+    "id": "968",
+    "word": "954",
+    "translation": "bit"
+  },
+  {
+    "id": "969",
+    "word": "955",
+    "translation": "weight"
+  },
+  {
+    "id": "970",
+    "word": "956",
+    "translation": "suddenly"
+  },
+  {
+    "id": "971",
+    "word": "957",
+    "translation": "discover"
+  },
+  {
+    "id": "972",
+    "word": "958",
+    "translation": "candidate"
+  },
+  {
+    "id": "973",
+    "word": "959",
+    "translation": "top"
+  },
+  {
+    "id": "974",
+    "word": "960",
+    "translation": "production"
+  },
+  {
+    "id": "975",
+    "word": "961",
+    "translation": "treat"
+  },
+  {
+    "id": "976",
+    "word": "962",
+    "translation": "trip"
+  },
+  {
+    "id": "977",
+    "word": "963",
+    "translation": "evening"
+  },
+  {
+    "id": "978",
+    "word": "964",
+    "translation": "affect"
+  },
+  {
+    "id": "979",
+    "word": "965",
+    "translation": "inside"
+  },
+  {
+    "id": "980",
+    "word": "966",
+    "translation": "conference"
+  },
+  {
+    "id": "981",
+    "word": "967",
+    "translation": ""
+  },
+  {
+    "id": "982",
+    "word": "n.单元",
+    "translation": ""
+  },
+  {
+    "id": "983",
+    "word": "best",
+    "translation": "a.最好的；最大的"
+  },
+  {
+    "id": "984",
+    "word": "style",
+    "translation": "n.风格；文体；式样"
+  },
+  {
+    "id": "985",
+    "word": "adult",
+    "translation": "n.&amp;a.成人(的)"
+  },
+  {
+    "id": "986",
+    "word": "worry",
+    "translation": "vi.担心"
+  },
+  {
+    "id": "987",
+    "word": "range",
+    "translation": "n.范围 vt.(在一定范围内)变动 vi.论及"
+  },
+  {
+    "id": "988",
+    "word": "mention",
+    "translation": "vt.提及"
+  },
+  {
+    "id": "989",
+    "word": "rather",
+    "translation": "ad.有些，相当；宁可，宁愿"
+  },
+  {
+    "id": "990",
+    "word": "far",
+    "translation": "a.&amp;ad.远，遥远，久远"
+  },
+  {
+    "id": "991",
+    "word": "deep",
+    "translation": "a.深的"
+  },
+  {
+    "id": "992",
+    "word": "past",
+    "translation": "a.&amp;n.&amp;prep.过去的；过去；过，经过"
+  },
+  {
+    "id": "993",
+    "word": "edge",
+    "translation": "n.刀口"
+  },
+  {
+    "id": "994",
+    "word": "individual",
+    "translation": "a.个别的，单独的 n.个人，个体"
+  },
+  {
+    "id": "995",
+    "word": "specific",
+    "translation": "a.特有的，特定的；具体的，明确的"
+  },
+  {
+    "id": "996",
+    "word": "writer",
+    "translation": "n.作家"
+  },
+  {
+    "id": "997",
+    "word": "trouble",
+    "translation": "n.&amp;v.麻烦"
+  },
+  {
+    "id": "998",
+    "word": "necessary",
+    "translation": "a.必须的，必要的，必然的"
+  },
+  {
+    "id": "999",
+    "word": "throughout",
+    "translation": "prep.遍及 ad.到处"
+  },
+  {
+    "id": "1000",
+    "word": "challenge",
+    "translation": "n.挑战"
+  }
+]

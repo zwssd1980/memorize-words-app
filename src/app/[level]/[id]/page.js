@@ -16,7 +16,7 @@ export default function WordDetail() {
   const [touchMove, setTouchMove] = useState(null);
   const [isAnimating, setIsAnimating] = useState(false);
   const [swipeDirection, setSwipeDirection] = useState(null);
-  const wordsData = require(`../../../data/${params.level}-words.json`);
+  const wordsData = require(`../../../data/${params.level}.json`);
   const words = wordsData.list || [];
   const currentPage = Math.ceil((words.findIndex(w => w.id === params.id) + 1) / 100);
 
@@ -115,9 +115,6 @@ export default function WordDetail() {
             <ArrowBack /> 返回
           </button>
           <h1 className={styles.title}>单词详情</h1>
-          <button onClick={() => router.push('/gojuon')} className={styles.gojuonButton}>
-            五十音
-          </button>
         </div>
         <Card 
           className={`${styles.wordCard} ${isAnimating ? (swipeDirection === 'left' ? styles.slideLeft : swipeDirection === 'right' ? styles.slideRight : styles.slideReset) : ''}`}
@@ -133,7 +130,7 @@ export default function WordDetail() {
                 <span className={styles.wordText} 
                     onClick={() => {
                       const apiKey = 'bf6accdc7c8a46c7b2707c0f36fa5792';
-                      const url = `https://api.voicerss.org/?key=${apiKey}&hl=ja-jp&src=${encodeURIComponent(word.kana)}&r=-3`;
+                      const url = `https://api.voicerss.org/?key=${apiKey}&hl=en-us&src=${encodeURIComponent(word.kana)}`;
                       const audio = new Audio(url);
                       audio.play();
                     }}>
@@ -148,31 +145,7 @@ export default function WordDetail() {
                 </span>
               </div>
               <div className={styles.wordItem}>
-                <span>{word.kana}[{word.pos}]</span>
-              </div>
-              <div className={styles.wordItem}>
-                <span>{word.romaji}</span>
-              </div>
-              <div className={styles.wordItem}>
                 <span>{word.translation}</span>
-              </div>
-              <div className={styles.wordItem}
-                onClick={() => {
-                  const apiKey = 'bf6accdc7c8a46c7b2707c0f36fa5792';
-                  const url = `https://api.voicerss.org/?key=${apiKey}&hl=en-us&src=${encodeURIComponent(word.english)}&r=-3`;
-                  const audio = new Audio(url);
-                  audio.play();
-                }}
-                >
-                <span>{word.english}
-                <IconButton
-                    size="small"
-                    color="primary"
-                    sx={{ ml: 1 }}
-                  >
-                    <VolumeUp />
-                  </IconButton>
-                  </span>
               </div>
             </div>
             <div className={styles.navigation}>

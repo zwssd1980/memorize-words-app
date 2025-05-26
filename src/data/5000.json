@@ -1,4 +1,6 @@
-[
+{
+  "totalCount": 1000,
+  "list": [
   {
     "id": "4001",
     "word": "hostage",
@@ -4884,4 +4886,4 @@
     "word": "till",
     "translation": "conj.&amp;pron.直到…为止，直到 vt.耕种"
   }
-]
+]}

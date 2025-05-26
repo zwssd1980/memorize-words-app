@@ -1,4 +1,6 @@
-[
+{
+  "totalCount": 1000,
+  "list": [
   {
     "id": "1",
     "word": "the",
@@ -5000,3 +5002,4 @@
     "translation": "n.符号，标记，招牌"
   }
 ]
+}

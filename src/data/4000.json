@@ -1,4 +1,6 @@
-[
+{
+  "totalCount": 1000,
+  "list": [
   {
     "id": "3001",
     "word": "slight",
@@ -4999,4 +5001,4 @@
     "word": "steep",
     "translation": "a.陡峭的"
   }
-]
+]}

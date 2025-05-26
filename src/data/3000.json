@@ -1,4 +1,6 @@
-[
+{
+  "totalCount": 1000,
+  "list": [
   {
     "id": "2001",
     "word": "merely",
@@ -4999,4 +5001,4 @@
     "word": "athletic",
     "translation": "a.运动的；运动员的"
   }
-]
+]}

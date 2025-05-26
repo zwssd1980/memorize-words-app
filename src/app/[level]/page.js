@@ -27,7 +27,9 @@ export default function WordList() {
   const pathname = usePathname();
   const searchParams = useSearchParams();
   const level = pathname.split("/")[1];
-  const wordsData = require(`../../data/${level}-words.json`);
+  // console.log(level)
+  const wordsData = require(`../../data/${level}.json`);
+  // console.log(wordsData)
   const initialPage = parseInt(searchParams.get("page")) || 1;
   const [page, setPage] = React.useState(initialPage);
   const [wordsPerPage, setWordsPerPage] = React.useState(
@@ -112,7 +114,7 @@ export default function WordList() {
                               wordBreak: "break-word"
                             }}
                           >
-                        <strong>{word.word}({word.kana})</strong>
+                        <strong>{word.word}</strong>
                         </Typography>
                         </Tooltip>
                       </TableCell>

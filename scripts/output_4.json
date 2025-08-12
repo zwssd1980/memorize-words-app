@@ -1,0 +1,5002 @@
+[
+  {
+    "id": "3001",
+    "word": "a.微小的，轻微的",
+    "translation": "3001"
+  },
+  {
+    "id": "3002",
+    "word": "n.数学",
+    "translation": "3002"
+  },
+  {
+    "id": "3003",
+    "word": "n.荫，阴影 vt.遮蔽，遮光",
+    "translation": "3003"
+  },
+  {
+    "id": "3004",
+    "word": "n.尾巴",
+    "translation": "3004"
+  },
+  {
+    "id": "3005",
+    "word": "vt.支撑，承受住；供养，维持",
+    "translation": "3005"
+  },
+  {
+    "id": "3006",
+    "word": "mount v.登上，爬上，骑上 , n.(用于山名前)山，峰",
+    "translation": "3006"
+  },
+  {
+    "id": "3007",
+    "word": "n.义务，责任",
+    "translation": "3007"
+  },
+  {
+    "id": "3008",
+    "word": "angle v.(用暗示等方法)取得，谋取 n.角，角度 , n.盎格鲁人",
+    "translation": "3008"
+  },
+  {
+    "id": "3009",
+    "word": "n.手掌",
+    "translation": "3009"
+  },
+  {
+    "id": "3010",
+    "word": "vi.不一致，不同",
+    "translation": "3010"
+  },
+  {
+    "id": "3011",
+    "word": "n.习俗，风俗，(个人)习惯",
+    "translation": "3011"
+  },
+  {
+    "id": "3012",
+    "word": "n.&amp;v.储藏",
+    "translation": "3012"
+  },
+  {
+    "id": "3013",
+    "word": "n.经济学家，经济专家；节俭的人",
+    "translation": "3013"
+  },
+  {
+    "id": "3014",
+    "word": "num.十五",
+    "translation": "3014"
+  },
+  {
+    "id": "3015",
+    "word": "n.汤",
+    "translation": "3015"
+  },
+  {
+    "id": "3016",
+    "word": "n.庆祝",
+    "translation": "3016"
+  },
+  {
+    "id": "3017",
+    "word": "a.效率高的",
+    "translation": "3017"
+  },
+  {
+    "id": "3018",
+    "word": "vt.损坏 n.损坏",
+    "translation": "3018"
+  },
+  {
+    "id": "3019",
+    "word": "n.作文；写作",
+    "translation": "3019"
+  },
+  {
+    "id": "3020",
+    "word": "v.满足，使满意",
+    "translation": "3020"
+  },
+  {
+    "id": "3021",
+    "word": "n.堆",
+    "translation": "3021"
+  },
+  {
+    "id": "3022",
+    "word": "adv.简短地",
+    "translation": "3022"
+  },
+  {
+    "id": "3023",
+    "word": "n.碳",
+    "translation": "3023"
+  },
+  {
+    "id": "3024",
+    "word": "vt.消耗；消费",
+    "translation": "3024"
+  },
+  {
+    "id": "3025",
+    "word": "n.计划；方案 vt./vi.计划，策划",
+    "translation": "3025"
+  },
+  {
+    "id": "3026",
+    "word": "n.裂缝，裂口 vi.爆裂，破裂",
+    "translation": "3026"
+  },
+  {
+    "id": "3027",
+    "word": "n.频率",
+    "translation": "3027"
+  },
+  {
+    "id": "3028",
+    "word": "n.烟草",
+    "translation": "3028"
+  },
+  {
+    "id": "3029",
+    "word": "n.幸存者；生还者；残存物",
+    "translation": "3029"
+  },
+  {
+    "id": "3030",
+    "word": "ad.此外",
+    "translation": "3030"
+  },
+  {
+    "id": "3031",
+    "word": "prep.在…里",
+    "translation": "3031"
+  },
+  {
+    "id": "3032",
+    "word": "n.心理学家",
+    "translation": "3032"
+  },
+  {
+    "id": "3033",
+    "word": "a.rich,abundant 富裕的，富庶的",
+    "translation": "3033"
+  },
+  {
+    "id": "3034",
+    "word": "n.星系",
+    "translation": "3034"
+  },
+  {
+    "id": "3035",
+    "word": "a.specified, fixed 特定的,一定的",
+    "translation": "3035"
+  },
+  {
+    "id": "3036",
+    "word": "n.基金，专款；储备，贮存 vt.提供资金",
+    "translation": "3036"
+  },
+  {
+    "id": "3037",
+    "word": "n.滑橇 a.滑雪（用）的",
+    "translation": "3037"
+  },
+  {
+    "id": "3038",
+    "word": "n.限制；限度，局限",
+    "translation": "3038"
+  },
+  {
+    "id": "3039",
+    "word": "OK interj.好；行；对的 , adv. (口语)好；对；可以",
+    "translation": "3039"
+  },
+  {
+    "id": "3040",
+    "word": "n.痕迹，踪迹；微量，少许 vt.跟踪，查找",
+    "translation": "3040"
+  },
+  {
+    "id": "3041",
+    "word": "n.任命；约定",
+    "translation": "3041"
+  },
+  {
+    "id": "3042",
+    "word": "n.(for，to)偏爱；优先(权)",
+    "translation": "3042"
+  },
+  {
+    "id": "3043",
+    "word": "n.米；公尺",
+    "translation": "3043"
+  },
+  {
+    "id": "3044",
+    "word": "n.爆炸，爆发",
+    "translation": "3044"
+  },
+  {
+    "id": "3045",
+    "word": "vt.逮捕",
+    "translation": "3045"
+  },
+  {
+    "id": "3046",
+    "word": "ad.公开地",
+    "translation": "3046"
+  },
+  {
+    "id": "3047",
+    "word": "a.难以置信的",
+    "translation": "3047"
+  },
+  {
+    "id": "3048",
+    "word": "n.战士",
+    "translation": "3048"
+  },
+  {
+    "id": "3049",
+    "word": "a.迅速的",
+    "translation": "3049"
+  },
+  {
+    "id": "3050",
+    "word": "n.准许进入；准许加入；入场费",
+    "translation": "3050"
+  },
+  {
+    "id": "3051",
+    "word": "hunter n.猎人 , (姓)亨特",
+    "translation": "3051"
+  },
+  {
+    "id": "3052",
+    "word": "vt.教育",
+    "translation": "3052"
+  },
+  {
+    "id": "3053",
+    "word": "a.痛苦的；费力的",
+    "translation": "3053"
+  },
+  {
+    "id": "3054",
+    "word": "n.友谊",
+    "translation": "3054"
+  },
+  {
+    "id": "3055",
+    "word": "n.助手，副官",
+    "translation": "3055"
+  },
+  {
+    "id": "3056",
+    "word": "n.婴儿，幼儿 a.婴儿的，幼儿的",
+    "translation": "3056"
+  },
+  {
+    "id": "3057",
+    "word": "vt.计算；估计；计划",
+    "translation": "3057"
+  },
+  {
+    "id": "3058",
+    "word": "num.五十",
+    "translation": "3058"
+  },
+  {
+    "id": "3059",
+    "word": "vt.使摆脱，使去掉",
+    "translation": "3059"
+  },
+  {
+    "id": "3060",
+    "word": "n.门廊",
+    "translation": "3060"
+  },
+  {
+    "id": "3061",
+    "word": "n.趋势，倾向",
+    "translation": "3061"
+  },
+  {
+    "id": "3062",
+    "word": "n.制服 a.统一的",
+    "translation": "3062"
+  },
+  {
+    "id": "3063",
+    "word": "n.形成(物)",
+    "translation": "3063"
+  },
+  {
+    "id": "3064",
+    "word": "n.学识，学术成就；奖学金",
+    "translation": "3064"
+  },
+  {
+    "id": "3065",
+    "word": "n.保留；保留意见；预订的席位(或住处等)",
+    "translation": "3065"
+  },
+  {
+    "id": "3066",
+    "word": "n.效率",
+    "translation": "3066"
+  },
+  {
+    "id": "3067",
+    "word": "a.&amp;n.&amp;v.荒废的，没用的，废物；浪费",
+    "translation": "3067"
+  },
+  {
+    "id": "3068",
+    "word": "v.(使)取得资格",
+    "translation": "3068"
+  },
+  {
+    "id": "3069",
+    "word": "n.购物街",
+    "translation": "3069"
+  },
+  {
+    "id": "3070",
+    "word": "vi.来(自)，起源(于) vt.得到",
+    "translation": "3070"
+  },
+  {
+    "id": "3071",
+    "word": "n.丑行；丑事；丑闻",
+    "translation": "3071"
+  },
+  {
+    "id": "3072",
+    "word": "个人计算机",
+    "translation": "3072"
+  },
+  {
+    "id": "3073",
+    "word": "adj.乐于助人的；有帮助的",
+    "translation": "3073"
+  },
+  {
+    "id": "3074",
+    "word": "vt.给…深刻的印象，使铭记",
+    "translation": "3074"
+  },
+  {
+    "id": "3075",
+    "word": "n.脚跟，鞋跟",
+    "translation": "3075"
+  },
+  {
+    "id": "3076",
+    "word": "vt.类似于，象",
+    "translation": "3076"
+  },
+  {
+    "id": "3077",
+    "word": "n.私事，私生活；隐私；独处",
+    "translation": "3077"
+  },
+  {
+    "id": "3078",
+    "word": "n.结构，组织；织物，（纺）织品",
+    "translation": "3078"
+  },
+  {
+    "id": "3079",
+    "word": "n.惊奇",
+    "translation": "3079"
+  },
+  {
+    "id": "3080",
+    "word": "n.竞争，比；争夺，竞争；争论，争辩",
+    "translation": "3080"
+  },
+  {
+    "id": "3081",
+    "word": "n.比率，比例；大小",
+    "translation": "3081"
+  },
+  {
+    "id": "3082",
+    "word": "n.指导方针，指导原则，准则，标准",
+    "translation": "3082"
+  },
+  {
+    "id": "3083",
+    "word": "n.步枪",
+    "translation": "3083"
+  },
+  {
+    "id": "3084",
+    "word": "n.维持，保持；维修；坚持，维护",
+    "translation": "3084"
+  },
+  {
+    "id": "3085",
+    "word": "n.深信, 确信, 定罪, 宣告有罪",
+    "translation": "3085"
+  },
+  {
+    "id": "3086",
+    "word": "n.诡计；恶作剧",
+    "translation": "3086"
+  },
+  {
+    "id": "3087",
+    "word": "a.有机（物）的",
+    "translation": "3087"
+  },
+  {
+    "id": "3088",
+    "word": "n.帐篷",
+    "translation": "3088"
+  },
+  {
+    "id": "3089",
+    "word": "n.=exam 考试，测验",
+    "translation": "3089"
+  },
+  {
+    "id": "3090",
+    "word": "n.出版商，发行人",
+    "translation": "3090"
+  },
+  {
+    "id": "3091",
+    "word": "v.加强",
+    "translation": "3091"
+  },
+  {
+    "id": "3092",
+    "word": "french n. 法语 , a.法国的 n.法国人",
+    "translation": "3092"
+  },
+  {
+    "id": "3093",
+    "word": "被提议的",
+    "translation": "3093"
+  },
+  {
+    "id": "3094",
+    "word": "n.神话，神话故事",
+    "translation": "3094"
+  },
+  {
+    "id": "3095",
+    "word": "a.老于世故的，高级的，尖端的",
+    "translation": "3095"
+  },
+  {
+    "id": "3096",
+    "word": "n.母牛",
+    "translation": "3096"
+  },
+  {
+    "id": "3097",
+    "word": "=et cetera\t等等",
+    "translation": "3097"
+  },
+  {
+    "id": "3098",
+    "word": "a.永存的，常务的 n.持续，期间；地位",
+    "translation": "3098"
+  },
+  {
+    "id": "3099",
+    "word": "a.睡着的，睡熟",
+    "translation": "3099"
+  },
+  {
+    "id": "3100",
+    "word": "n.网球",
+    "translation": "3100"
+  },
+  {
+    "id": "3101",
+    "word": "神经，勇气",
+    "translation": "3101"
+  },
+  {
+    "id": "3102",
+    "word": "n.桶",
+    "translation": "3102"
+  },
+  {
+    "id": "3103",
+    "word": "n.轰炸",
+    "translation": "3103"
+  },
+  {
+    "id": "3104",
+    "word": "n.会员地位；全体会员",
+    "translation": "3104"
+  },
+  {
+    "id": "3105",
+    "word": "n.比(率)",
+    "translation": "3105"
+  },
+  {
+    "id": "3106",
+    "word": "n.菜单",
+    "translation": "3106"
+  },
+  {
+    "id": "3107",
+    "word": "vt.买，购买 n.购买，购买的物品",
+    "translation": "3107"
+  },
+  {
+    "id": "3108",
+    "word": "a.引起争议的",
+    "translation": "3108"
+  },
+  {
+    "id": "3109",
+    "word": "a.绝望的；没希望的；孤注一掷的",
+    "translation": "3109"
+  },
+  {
+    "id": "3110",
+    "word": "n.率",
+    "translation": "3110"
+  },
+  {
+    "id": "3111",
+    "word": "n.生活方式",
+    "translation": "3111"
+  },
+  {
+    "id": "3112",
+    "word": "n.幽默",
+    "translation": "3112"
+  },
+  {
+    "id": "3113",
+    "word": "a.高声的",
+    "translation": "3113"
+  },
+  {
+    "id": "3114",
+    "word": "n.手套",
+    "translation": "3114"
+  },
+  {
+    "id": "3115",
+    "word": "vt.怀疑(某人有罪)；怀疑；不信任",
+    "translation": "3115"
+  },
+  {
+    "id": "3116",
+    "word": "a.足够的，充分的",
+    "translation": "3116"
+  },
+  {
+    "id": "3117",
+    "word": "n.叙述文，故事；叙述，讲述",
+    "translation": "3117"
+  },
+  {
+    "id": "3118",
+    "word": "n.摄影师",
+    "translation": "3118"
+  },
+  {
+    "id": "3119",
+    "word": "n.直升飞机",
+    "translation": "3119"
+  },
+  {
+    "id": "3120",
+    "word": "catholic a.(兴趣等)广泛的，(人)宽厚的 , n.天主教教徒",
+    "translation": "3120"
+  },
+  {
+    "id": "3121",
+    "word": "a.谦虚的",
+    "translation": "3121"
+  },
+  {
+    "id": "3122",
+    "word": "n.供应者；提供者；养家糊口的人",
+    "translation": "3122"
+  },
+  {
+    "id": "3123",
+    "word": "v.&amp;n.延迟",
+    "translation": "3123"
+  },
+  {
+    "id": "3124",
+    "word": "a.农业的",
+    "translation": "3124"
+  },
+  {
+    "id": "3125",
+    "word": "vt.使爆炸 vi.爆炸；突发",
+    "translation": "3125"
+  },
+  {
+    "id": "3126",
+    "word": "n.钟鸣声",
+    "translation": "3126"
+  },
+  {
+    "id": "3127",
+    "word": "n.(活动，影响能力等的)范围",
+    "translation": "3127"
+  },
+  {
+    "id": "3128",
+    "word": "n.惩罚",
+    "translation": "3128"
+  },
+  {
+    "id": "3129",
+    "word": "n.一把，一小撮",
+    "translation": "3129"
+  },
+  {
+    "id": "3130",
+    "word": "adv.坏，恶劣的，严重地，非常",
+    "translation": "3130"
+  },
+  {
+    "id": "3131",
+    "word": "n.地平线；(喻)眼界，见识",
+    "translation": "3131"
+  },
+  {
+    "id": "3132",
+    "word": "a.奇怪的",
+    "translation": "3132"
+  },
+  {
+    "id": "3133",
+    "word": "adj.市中心区的",
+    "translation": "3133"
+  },
+  {
+    "id": "3134",
+    "word": "n.女朋友",
+    "translation": "3134"
+  },
+  {
+    "id": "3135",
+    "word": "vt.促进；激起",
+    "translation": "3135"
+  },
+  {
+    "id": "3136",
+    "word": "vt.请求",
+    "translation": "3136"
+  },
+  {
+    "id": "3137",
+    "word": "n.胆固醇",
+    "translation": "3137"
+  },
+  {
+    "id": "3138",
+    "word": "vt.吸收(水、热、光等)；吸引（注意）",
+    "translation": "3138"
+  },
+  {
+    "id": "3139",
+    "word": "n.调整",
+    "translation": "3139"
+  },
+  {
+    "id": "3140",
+    "word": "n.纳税人",
+    "translation": "3140"
+  },
+  {
+    "id": "3141",
+    "word": "a.热切的，渴望的",
+    "translation": "3141"
+  },
+  {
+    "id": "3142",
+    "word": "a.主要的",
+    "translation": "3142"
+  },
+  {
+    "id": "3143",
+    "word": "a.详细的，详尽的；极注意细节的；完全的",
+    "translation": "3143"
+  },
+  {
+    "id": "3144",
+    "word": "n.动因；动力",
+    "translation": "3144"
+  },
+  {
+    "id": "3145",
+    "word": "n.(布置的)作业",
+    "translation": "3145"
+  },
+  {
+    "id": "3146",
+    "word": "n.限制；约束",
+    "translation": "3146"
+  },
+  {
+    "id": "3147",
+    "word": "prep.&amp;ad.由这边到那边；在…对面；横过",
+    "translation": "3147"
+  },
+  {
+    "id": "3148",
+    "word": "a.巴勒斯坦的",
+    "translation": "3148"
+  },
+  {
+    "id": "3149",
+    "word": "n.实验室",
+    "translation": "3149"
+  },
+  {
+    "id": "3150",
+    "word": "n.车间；工场",
+    "translation": "3150"
+  },
+  {
+    "id": "3151",
+    "word": "adv.不同地",
+    "translation": "3151"
+  },
+  {
+    "id": "3152",
+    "word": "n.汽车",
+    "translation": "3152"
+  },
+  {
+    "id": "3153",
+    "word": "a.浪漫的；幻想的",
+    "translation": "3153"
+  },
+  {
+    "id": "3154",
+    "word": "n.棉花，棉纱，棉制品",
+    "translation": "3154"
+  },
+  {
+    "id": "3155",
+    "word": "n.发动机；电动机",
+    "translation": "3155"
+  },
+  {
+    "id": "3156",
+    "word": "Sue (女人名) , vt.控告",
+    "translation": "3156"
+  },
+  {
+    "id": "3157",
+    "word": "n.味，味道；风味，特色 vt.给…调味",
+    "translation": "3157"
+  },
+  {
+    "id": "3158",
+    "word": "vt.俯视；忽略",
+    "translation": "3158"
+  },
+  {
+    "id": "3159",
+    "word": "vi./vt.(使)漂浮",
+    "translation": "3159"
+  },
+  {
+    "id": "3160",
+    "word": "vt.经历，遭受，忍受",
+    "translation": "3160"
+  },
+  {
+    "id": "3161",
+    "word": "n.顺序；连续；一连串",
+    "translation": "3161"
+  },
+  {
+    "id": "3162",
+    "word": "n.(情绪的)显示，表露；示威游行",
+    "translation": "3162"
+  },
+  {
+    "id": "3163",
+    "word": "n.喷射；喷气式飞机",
+    "translation": "3163"
+  },
+  {
+    "id": "3164",
+    "word": "Orange 奥兰治(地名) , n.橘子",
+    "translation": "3164"
+  },
+  {
+    "id": "3165",
+    "word": "n.消费(量)",
+    "translation": "3165"
+  },
+  {
+    "id": "3166",
+    "word": "vt.宣称，断言",
+    "translation": "3166"
+  },
+  {
+    "id": "3167",
+    "word": "n. 刀刃，刀片；叶片",
+    "translation": "3167"
+  },
+  {
+    "id": "3168",
+    "word": "a.暂时的，临时的",
+    "translation": "3168"
+  },
+  {
+    "id": "3169",
+    "word": "n.药物治疗；药物",
+    "translation": "3169"
+  },
+  {
+    "id": "3170",
+    "word": "v.打印",
+    "translation": "3170"
+  },
+  {
+    "id": "3171",
+    "word": "n.小木屋；茅舍",
+    "translation": "3171"
+  },
+  {
+    "id": "3172",
+    "word": "vt./vi./n.咬，叮，蜇",
+    "translation": "3172"
+  },
+  {
+    "id": "3173",
+    "word": "a.有关系的，相对的，比较而言的",
+    "translation": "3173"
+  },
+  {
+    "id": "3174",
+    "word": "n.版，版本",
+    "translation": "3174"
+  },
+  {
+    "id": "3175",
+    "word": "n.山谷",
+    "translation": "3175"
+  },
+  {
+    "id": "3176",
+    "word": "pron.你(们)的",
+    "translation": "3176"
+  },
+  {
+    "id": "3177",
+    "word": "n.声音的高低，调子",
+    "translation": "3177"
+  },
+  {
+    "id": "3178",
+    "word": "n.松树；松木",
+    "translation": "3178"
+  },
+  {
+    "id": "3179",
+    "word": "a.辉煌的；卓越的",
+    "translation": "3179"
+  },
+  {
+    "id": "3180",
+    "word": "prep.与......相比; 与\t相对",
+    "translation": "3180"
+  },
+  {
+    "id": "3181",
+    "word": "制造",
+    "translation": "3181"
+  },
+  {
+    "id": "3182",
+    "word": "n.风险，危险 vt.冒…的风险；使遭受危险",
+    "translation": "3182"
+  },
+  {
+    "id": "3183",
+    "word": "Christian a.基督教的 , a./n.基督教的；基督教徒",
+    "translation": "3183"
+  },
+  {
+    "id": "3184",
+    "word": "a.复杂的，组合的 n.综合体",
+    "translation": "3184"
+  },
+  {
+    "id": "3185",
+    "word": "a.绝对的，完全的；十足的，确实的",
+    "translation": "3185"
+  },
+  {
+    "id": "3186",
+    "word": "n.(餐馆等的)厨师长，厨师",
+    "translation": "3186"
+  },
+  {
+    "id": "3187",
+    "word": "n.歧视",
+    "translation": "3187"
+  },
+  {
+    "id": "3188",
+    "word": "a.讨厌的；冒犯的，攻击的",
+    "translation": "3188"
+  },
+  {
+    "id": "3189",
+    "word": "german adj. 德国的；n. 德国人 , adj.德国的 n.德国人",
+    "translation": "3189"
+  },
+  {
+    "id": "3190",
+    "word": "v.合适",
+    "translation": "3190"
+  },
+  {
+    "id": "3191",
+    "word": "vi.迅速发展，兴盛",
+    "translation": "3191"
+  },
+  {
+    "id": "3192",
+    "word": "vt.取得，登记",
+    "translation": "3192"
+  },
+  {
+    "id": "3193",
+    "word": "vt.任命，委任(as)；约定，指定",
+    "translation": "3193"
+  },
+  {
+    "id": "3194",
+    "word": "n.传统；遗产；继承物",
+    "translation": "3194"
+  },
+  {
+    "id": "3195",
+    "word": "God n.上帝，神 , n.上帝；造物主；偶像",
+    "translation": "3195"
+  },
+  {
+    "id": "3196",
+    "word": "n.恐怖分子；暴徒",
+    "translation": "3196"
+  },
+  {
+    "id": "3197",
+    "word": "a.占优势的；支配的",
+    "translation": "3197"
+  },
+  {
+    "id": "3198",
+    "word": "ad.成功地",
+    "translation": "3198"
+  },
+  {
+    "id": "3199",
+    "word": "n.讨厌的家伙；粪便 int.胡说",
+    "translation": "3199"
+  },
+  {
+    "id": "3200",
+    "word": "n.柠檬",
+    "translation": "3200"
+  },
+  {
+    "id": "3201",
+    "word": "a.饥饿的",
+    "translation": "3201"
+  },
+  {
+    "id": "3202",
+    "word": "n.见识 vt.理解",
+    "translation": "3202"
+  },
+  {
+    "id": "3203",
+    "word": "a.&amp;v.干的，干旱的；使干燥；枯萎",
+    "translation": "3203"
+  },
+  {
+    "id": "3204",
+    "word": "v.徘徊，漫步；迷路，迷失",
+    "translation": "3204"
+  },
+  {
+    "id": "3205",
+    "word": "vt.提交，呈递",
+    "translation": "3205"
+  },
+  {
+    "id": "3206",
+    "word": "n.经济学；经济",
+    "translation": "3206"
+  },
+  {
+    "id": "3207",
+    "word": "a.裸体的",
+    "translation": "3207"
+  },
+  {
+    "id": "3208",
+    "word": "vt.预期",
+    "translation": "3208"
+  },
+  {
+    "id": "3209",
+    "word": "n.坚果；螺母",
+    "translation": "3209"
+  },
+  {
+    "id": "3210",
+    "word": "n.遗产",
+    "translation": "3210"
+  },
+  {
+    "id": "3211",
+    "word": "n.伸张，伸展，扩大；电话分机",
+    "translation": "3211"
+  },
+  {
+    "id": "3212",
+    "word": "v.耸肩",
+    "translation": "3212"
+  },
+  {
+    "id": "3213",
+    "word": "vi.飞翔",
+    "translation": "3213"
+  },
+  {
+    "id": "3214",
+    "word": "n.电池(组)；一组，一系列",
+    "translation": "3214"
+  },
+  {
+    "id": "3215",
+    "word": "n.到达",
+    "translation": "3215"
+  },
+  {
+    "id": "3216",
+    "word": "a.合法的；合理的",
+    "translation": "3216"
+  },
+  {
+    "id": "3217",
+    "word": "n.方位；定位；取向",
+    "translation": "3217"
+  },
+  {
+    "id": "3218",
+    "word": "n.通货膨胀",
+    "translation": "3218"
+  },
+  {
+    "id": "3219",
+    "word": "vi.(妥善地)应付或处理",
+    "translation": "3219"
+  },
+  {
+    "id": "3220",
+    "word": "n.火焰",
+    "translation": "3220"
+  },
+  {
+    "id": "3221",
+    "word": "n.串，簇；群，组vi.群集，丛生vt.集中",
+    "translation": "3221"
+  },
+  {
+    "id": "3222",
+    "word": "n.主人",
+    "translation": "3222"
+  },
+  {
+    "id": "3223",
+    "word": "n.&amp;v.创伤，伤口；受伤，伤害",
+    "translation": "3223"
+  },
+  {
+    "id": "3224",
+    "word": "a.依赖(他人)的，依靠的",
+    "translation": "3224"
+  },
+  {
+    "id": "3225",
+    "word": "n.阵雨，暴雨",
+    "translation": "3225"
+  },
+  {
+    "id": "3226",
+    "word": "a.惯例的，制度上的",
+    "translation": "3226"
+  },
+  {
+    "id": "3227",
+    "word": "vt.描画，描绘；描写，描述",
+    "translation": "3227"
+  },
+  {
+    "id": "3228",
+    "word": "操作",
+    "translation": "3228"
+  },
+  {
+    "id": "3229",
+    "word": "n.肉，肉体",
+    "translation": "3229"
+  },
+  {
+    "id": "3230",
+    "word": "n.汽车库",
+    "translation": "3230"
+  },
+  {
+    "id": "3231",
+    "word": "n.操作人员",
+    "translation": "3231"
+  },
+  {
+    "id": "3232",
+    "word": "n.（美）大学讲师",
+    "translation": "3232"
+  },
+  {
+    "id": "3233",
+    "word": "vt./vi./n.(使)倒塌，(使)崩溃；瓦解",
+    "translation": "3233"
+  },
+  {
+    "id": "3234",
+    "word": "v.借",
+    "translation": "3234"
+  },
+  {
+    "id": "3235",
+    "word": "ad.而且；此外",
+    "translation": "3235"
+  },
+  {
+    "id": "3236",
+    "word": "n.喜剧；喜剧性事件",
+    "translation": "3236"
+  },
+  {
+    "id": "3237",
+    "word": "n.抵押",
+    "translation": "3237"
+  },
+  {
+    "id": "3238",
+    "word": "vt.同意，批准，认可",
+    "translation": "3238"
+  },
+  {
+    "id": "3239",
+    "word": "a.&amp;n.平民(的)",
+    "translation": "3239"
+  },
+  {
+    "id": "3240",
+    "word": "num.十二",
+    "translation": "3240"
+  },
+  {
+    "id": "3241",
+    "word": "weekly adj.每周的 , adj.每星期的,一周的",
+    "translation": "3241"
+  },
+  {
+    "id": "3242",
+    "word": "n.产地；栖息地",
+    "translation": "3242"
+  },
+  {
+    "id": "3243",
+    "word": "n.谷物",
+    "translation": "3243"
+  },
+  {
+    "id": "3244",
+    "word": "n.矮灌木丛；断落的树枝",
+    "translation": "3244"
+  },
+  {
+    "id": "3245",
+    "word": "n.awareness 意识，觉悟；知觉",
+    "translation": "3245"
+  },
+  {
+    "id": "3246",
+    "word": "v.奉献，献身，致力",
+    "translation": "3246"
+  },
+  {
+    "id": "3247",
+    "word": "n.裂缝，裂口 vi.爆裂，破裂",
+    "translation": "3247"
+  },
+  {
+    "id": "3248",
+    "word": "n.测量",
+    "translation": "3248"
+  },
+  {
+    "id": "3249",
+    "word": "n.省",
+    "translation": "3249"
+  },
+  {
+    "id": "3250",
+    "word": "n.悠闲；舒适；自在；安心",
+    "translation": "3250"
+  },
+  {
+    "id": "3251",
+    "word": "v.抓住",
+    "translation": "3251"
+  },
+  {
+    "id": "3252",
+    "word": "n.伦理学；伦理观，道德标准",
+    "translation": "3252"
+  },
+  {
+    "id": "3253",
+    "word": "n.提名；任命",
+    "translation": "3253"
+  },
+  {
+    "id": "3254",
+    "word": "n.允许，许可，同意",
+    "translation": "3254"
+  },
+  {
+    "id": "3255",
+    "word": "a.英明的 n.方法",
+    "translation": "3255"
+  },
+  {
+    "id": "3256",
+    "word": "n.女演员",
+    "translation": "3256"
+  },
+  {
+    "id": "3257",
+    "word": "n.最高级会议；最高点，顶点",
+    "translation": "3257"
+  },
+  {
+    "id": "3258",
+    "word": "n.酸",
+    "translation": "3258"
+  },
+  {
+    "id": "3259",
+    "word": "n.可能性；机会",
+    "translation": "3259"
+  },
+  {
+    "id": "3260",
+    "word": "a.有天才的, 有才华的",
+    "translation": "3260"
+  },
+  {
+    "id": "3261",
+    "word": "n.挫败，挫折",
+    "translation": "3261"
+  },
+  {
+    "id": "3262",
+    "word": "n.媒介物，传导体 a.中等的，适中的",
+    "translation": "3262"
+  },
+  {
+    "id": "3263",
+    "word": "n.操作",
+    "translation": "3263"
+  },
+  {
+    "id": "3264",
+    "word": "ad.身体上；实际上；按自然规律",
+    "translation": "3264"
+  },
+  {
+    "id": "3265",
+    "word": "vt.同意；准予 n.同意，授予；拨款",
+    "translation": "3265"
+  },
+  {
+    "id": "3266",
+    "word": "vt.使出众；辨别；区分",
+    "translation": "3266"
+  },
+  {
+    "id": "3267",
+    "word": "n.岸；海滨",
+    "translation": "3267"
+  },
+  {
+    "id": "3268",
+    "word": "ad.反复地",
+    "translation": "3268"
+  },
+  {
+    "id": "3269",
+    "word": "n.肺",
+    "translation": "3269"
+  },
+  {
+    "id": "3270",
+    "word": "a.稳固的 n.公司",
+    "translation": "3270"
+  },
+  {
+    "id": "3271",
+    "word": "n.跑，跑；竞选",
+    "translation": "3271"
+  },
+  {
+    "id": "3272",
+    "word": "a.正确的",
+    "translation": "3272"
+  },
+  {
+    "id": "3273",
+    "word": "a.与其他不同的，独特的；明显的",
+    "translation": "3273"
+  },
+  {
+    "id": "3274",
+    "word": "a.艺术的；艺术家的；富有艺术性的",
+    "translation": "3274"
+  },
+  {
+    "id": "3275",
+    "word": "n.论文，演说；谈话；话语vi.讲述，著述",
+    "translation": "3275"
+  },
+  {
+    "id": "3276",
+    "word": "n.篮子",
+    "translation": "3276"
+  },
+  {
+    "id": "3277",
+    "word": "int.[表痛苦，惊奇]",
+    "translation": "3277"
+  },
+  {
+    "id": "3278",
+    "word": "n．战斗；打仗",
+    "translation": "3278"
+  },
+  {
+    "id": "3279",
+    "word": "a.给人印象深刻的，感人的",
+    "translation": "3279"
+  },
+  {
+    "id": "3280",
+    "word": "n.竞争者；对手",
+    "translation": "3280"
+  },
+  {
+    "id": "3281",
+    "word": "a.难看的",
+    "translation": "3281"
+  },
+  {
+    "id": "3282",
+    "word": "a.担忧的，担心的，发愁的",
+    "translation": "3282"
+  },
+  {
+    "id": "3283",
+    "word": "vt.描绘；描写；描述",
+    "translation": "3283"
+  },
+  {
+    "id": "3284",
+    "word": "n.粉末，药粉；香粉，爽身粉；火药，炸药",
+    "translation": "3284"
+  },
+  {
+    "id": "3285",
+    "word": "n.鬼魂",
+    "translation": "3285"
+  },
+  {
+    "id": "3286",
+    "word": "vt.说服，劝服；使相信 a.空闲的；有闲的",
+    "translation": "3286"
+  },
+  {
+    "id": "3287",
+    "word": "a.中等的；稳健的，有节制的 v.(使)和缓",
+    "translation": "3287"
+  },
+  {
+    "id": "3288",
+    "word": "a.随后的，接下去的",
+    "translation": "3288"
+  },
+  {
+    "id": "3289",
+    "word": "a.继续的，连续的",
+    "translation": "3289"
+  },
+  {
+    "id": "3290",
+    "word": "n.a sweet cookie 曲奇饼",
+    "translation": "3290"
+  },
+  {
+    "id": "3291",
+    "word": "n.带菌者",
+    "translation": "3291"
+  },
+  {
+    "id": "3292",
+    "word": "n.烹饪",
+    "translation": "3292"
+  },
+  {
+    "id": "3293",
+    "word": "a.频繁的",
+    "translation": "3293"
+  },
+  {
+    "id": "3294",
+    "word": "vt.禁止，取缔 n.禁止；禁令",
+    "translation": "3294"
+  },
+  {
+    "id": "3295",
+    "word": "v.(使)摆动；(使)转向 n.摆动；秋千",
+    "translation": "3295"
+  },
+  {
+    "id": "3296",
+    "word": "Orange 奥兰治(地名) , n.橘子",
+    "translation": "3296"
+  },
+  {
+    "id": "3297",
+    "word": "adj.极坏的，糟糕的，威严的，可怕的",
+    "translation": "3297"
+  },
+  {
+    "id": "3298",
+    "word": "v.钦佩；佩服；赞赏",
+    "translation": "3298"
+  },
+  {
+    "id": "3299",
+    "word": "n.爱畜；宠物；受宠爱的人",
+    "translation": "3299"
+  },
+  {
+    "id": "3300",
+    "word": "n.sth.that is amazing and unusual 奇迹",
+    "translation": "3300"
+  },
+  {
+    "id": "3301",
+    "word": "vt.超过",
+    "translation": "3301"
+  },
+  {
+    "id": "3302",
+    "word": "n.节奏",
+    "translation": "3302"
+  },
+  {
+    "id": "3303",
+    "word": "a.分布(或散布)广的，普遍的",
+    "translation": "3303"
+  },
+  {
+    "id": "3304",
+    "word": "n.杀害，杀人",
+    "translation": "3304"
+  },
+  {
+    "id": "3305",
+    "word": "a.可爱的",
+    "translation": "3305"
+  },
+  {
+    "id": "3306",
+    "word": "n.(违背宗教等)罪(孽)，罪恶；过失，过错",
+    "translation": "3306"
+  },
+  {
+    "id": "3307",
+    "word": "n.慈善",
+    "translation": "3307"
+  },
+  {
+    "id": "3308",
+    "word": "n.手迹；手稿",
+    "translation": "3308"
+  },
+  {
+    "id": "3309",
+    "word": "n.方法，策略",
+    "translation": "3309"
+  },
+  {
+    "id": "3310",
+    "word": "n.鉴别",
+    "translation": "3310"
+  },
+  {
+    "id": "3311",
+    "word": "n.变化，转化；改造，改革",
+    "translation": "3311"
+  },
+  {
+    "id": "3312",
+    "word": "a.每一天",
+    "translation": "3312"
+  },
+  {
+    "id": "3313",
+    "word": "n.大字标题；新闻提要",
+    "translation": "3313"
+  },
+  {
+    "id": "3314",
+    "word": "v.(使)哗啦一声坠落(或倒下，破碎) n.坠落",
+    "translation": "3314"
+  },
+  {
+    "id": "3315",
+    "word": "vt.大胆说，不揣冒昧说出",
+    "translation": "3315"
+  },
+  {
+    "id": "3316",
+    "word": "n.侵入；侵略；侵犯",
+    "translation": "3316"
+  },
+  {
+    "id": "3317",
+    "word": "a.军事的",
+    "translation": "3317"
+  },
+  {
+    "id": "3318",
+    "word": "ad.仍然，不过",
+    "translation": "3318"
+  },
+  {
+    "id": "3319",
+    "word": "a.足够的",
+    "translation": "3319"
+  },
+  {
+    "id": "3320",
+    "word": "n.钢琴",
+    "translation": "3320"
+  },
+  {
+    "id": "3321",
+    "word": "n.食品杂货店",
+    "translation": "3321"
+  },
+  {
+    "id": "3322",
+    "word": "n.强烈，剧烈",
+    "translation": "3322"
+  },
+  {
+    "id": "3323",
+    "word": "vt.展出,显示",
+    "translation": "3323"
+  },
+  {
+    "id": "3324",
+    "word": "high a.&amp;ad.高，高度的，高级的，高尚的 , 中学；高中 (=High School)",
+    "translation": "3324"
+  },
+  {
+    "id": "3325",
+    "word": "n.毛毯",
+    "translation": "3325"
+  },
+  {
+    "id": "3326",
+    "word": "n.页边的空白",
+    "translation": "3326"
+  },
+  {
+    "id": "3327",
+    "word": "a.主要的",
+    "translation": "3327"
+  },
+  {
+    "id": "3328",
+    "word": "n.(橄榄球比中的)四分卫",
+    "translation": "3328"
+  },
+  {
+    "id": "3329",
+    "word": "n.鼠",
+    "translation": "3329"
+  },
+  {
+    "id": "3330",
+    "word": "n.绳，索",
+    "translation": "3330"
+  },
+  {
+    "id": "3331",
+    "word": "n.混凝土",
+    "translation": "3331"
+  },
+  {
+    "id": "3332",
+    "word": "n.处方的药；处方，药方",
+    "translation": "3332"
+  },
+  {
+    "id": "3333",
+    "word": "n.非洲裔美国人(指美国黑人)",
+    "translation": "3333"
+  },
+  {
+    "id": "3334",
+    "word": "v.追逐，追赶",
+    "translation": "3334"
+  },
+  {
+    "id": "3335",
+    "word": "vt.用文件证明",
+    "translation": "3335"
+  },
+  {
+    "id": "3336",
+    "word": "n.砖",
+    "translation": "3336"
+  },
+  {
+    "id": "3337",
+    "word": "vt./vi.征募(新兵)，吸收；补充 n.新成员",
+    "translation": "3337"
+  },
+  {
+    "id": "3338",
+    "word": "n.补片，补丁，斑 vt.修补(衣服等的洞等)",
+    "translation": "3338"
+  },
+  {
+    "id": "3339",
+    "word": "n.合意；(意见等的)一致",
+    "translation": "3339"
+  },
+  {
+    "id": "3340",
+    "word": "a.(电影等)意在引起恐怖的 n.恐惧；震惊",
+    "translation": "3340"
+  },
+  {
+    "id": "3341",
+    "word": "n.录制(尤指广播，电视等)节目",
+    "translation": "3341"
+  },
+  {
+    "id": "3342",
+    "word": "n.漆工；画家",
+    "translation": "3342"
+  },
+  {
+    "id": "3343",
+    "word": "a.殖民地的",
+    "translation": "3343"
+  },
+  {
+    "id": "3344",
+    "word": "n.馅饼",
+    "translation": "3344"
+  },
+  {
+    "id": "3345",
+    "word": "n.理由；目的；缘故；利益",
+    "translation": "3345"
+  },
+  {
+    "id": "3346",
+    "word": "vi./n.凝视，注视",
+    "translation": "3346"
+  },
+  {
+    "id": "3347",
+    "word": "n.勇气",
+    "translation": "3347"
+  },
+  {
+    "id": "3348",
+    "word": "n.怀孕，怀孕期",
+    "translation": "3348"
+  },
+  {
+    "id": "3349",
+    "word": "vt./vi.诅咒，咒骂；宣誓n.誓言；骂人话",
+    "translation": "3349"
+  },
+  {
+    "id": "3350",
+    "word": "vt.&amp;n.击败",
+    "translation": "3350"
+  },
+  {
+    "id": "3351",
+    "word": "n.线索，提示",
+    "translation": "3351"
+  },
+  {
+    "id": "3352",
+    "word": "vt.加强",
+    "translation": "3352"
+  },
+  {
+    "id": "3353",
+    "word": "n.胜利",
+    "translation": "3353"
+  },
+  {
+    "id": "3354",
+    "word": "n.混乱，慌乱；混淆",
+    "translation": "3354"
+  },
+  {
+    "id": "3355",
+    "word": "n.薄片 v.切，割",
+    "translation": "3355"
+  },
+  {
+    "id": "3356",
+    "word": "n.占有；占有期间",
+    "translation": "3356"
+  },
+  {
+    "id": "3357",
+    "word": "a.亲爱的",
+    "translation": "3357"
+  },
+  {
+    "id": "3358",
+    "word": "n.煤",
+    "translation": "3358"
+  },
+  {
+    "id": "3359",
+    "word": "a.神圣的",
+    "translation": "3359"
+  },
+  {
+    "id": "3360",
+    "word": "a.犯罪的，违法的 n.罪犯，犯人",
+    "translation": "3360"
+  },
+  {
+    "id": "3361",
+    "word": "n.(formulas 或formulae)公式",
+    "translation": "3361"
+  },
+  {
+    "id": "3362",
+    "word": "a.认知的",
+    "translation": "3362"
+  },
+  {
+    "id": "3363",
+    "word": "adj.集体的",
+    "translation": "3363"
+  },
+  {
+    "id": "3364",
+    "word": "a.精确的，正确的",
+    "translation": "3364"
+  },
+  {
+    "id": "3365",
+    "word": "n.叔叔",
+    "translation": "3365"
+  },
+  {
+    "id": "3366",
+    "word": "n.广场",
+    "translation": "3366"
+  },
+  {
+    "id": "3367",
+    "word": "n.船长，机长",
+    "translation": "3367"
+  },
+  {
+    "id": "3368",
+    "word": "vi.叹气",
+    "translation": "3368"
+  },
+  {
+    "id": "3369",
+    "word": "vt.把…归因于",
+    "translation": "3369"
+  },
+  {
+    "id": "3370",
+    "word": "vt.挑战",
+    "translation": "3370"
+  },
+  {
+    "id": "3371",
+    "word": "Okay (=OK)adv.&lt;表示同意或允许&gt;好的，可以，行 , a.行，可以",
+    "translation": "3371"
+  },
+  {
+    "id": "3372",
+    "word": "adj.无家可归的",
+    "translation": "3372"
+  },
+  {
+    "id": "3373",
+    "word": "a.凉爽",
+    "translation": "3373"
+  },
+  {
+    "id": "3374",
+    "word": "n.画廊，美术馆；长廊；走廊",
+    "translation": "3374"
+  },
+  {
+    "id": "3375",
+    "word": "n.(美)英式足球",
+    "translation": "3375"
+  },
+  {
+    "id": "3376",
+    "word": "n.被告",
+    "translation": "3376"
+  },
+  {
+    "id": "3377",
+    "word": "n.地道，隧道",
+    "translation": "3377"
+  },
+  {
+    "id": "3378",
+    "word": "n.健康",
+    "translation": "3378"
+  },
+  {
+    "id": "3379",
+    "word": "n.膝部；(跑道的)一圈",
+    "translation": "3379"
+  },
+  {
+    "id": "3380",
+    "word": "a.严重的；严肃的",
+    "translation": "3380"
+  },
+  {
+    "id": "3381",
+    "word": "n.脚趾；足尖",
+    "translation": "3381"
+  },
+  {
+    "id": "3382",
+    "word": "n.容器",
+    "translation": "3382"
+  },
+  {
+    "id": "3383",
+    "word": "vt.美德；优点",
+    "translation": "3383"
+  },
+  {
+    "id": "3384",
+    "word": "ad.海外；到处；广泛",
+    "translation": "3384"
+  },
+  {
+    "id": "3385",
+    "word": "n.建筑师",
+    "translation": "3385"
+  },
+  {
+    "id": "3386",
+    "word": "ad.显著地",
+    "translation": "3386"
+  },
+  {
+    "id": "3387",
+    "word": "n.性格，气质",
+    "translation": "3387"
+  },
+  {
+    "id": "3388",
+    "word": "n.询问",
+    "translation": "3388"
+  },
+  {
+    "id": "3389",
+    "word": "n.玫瑰",
+    "translation": "3389"
+  },
+  {
+    "id": "3390",
+    "word": "ad.惊人地；出乎意料地",
+    "translation": "3390"
+  },
+  {
+    "id": "3391",
+    "word": "vt.强调，使显著",
+    "translation": "3391"
+  },
+  {
+    "id": "3392",
+    "word": "v.&amp;n.减少",
+    "translation": "3392"
+  },
+  {
+    "id": "3393",
+    "word": "n.迹象",
+    "translation": "3393"
+  },
+  {
+    "id": "3394",
+    "word": "n.栏杆",
+    "translation": "3394"
+  },
+  {
+    "id": "3395",
+    "word": "n.周年纪念日",
+    "translation": "3395"
+  },
+  {
+    "id": "3396",
+    "word": "n.长沙发椅",
+    "translation": "3396"
+  },
+  {
+    "id": "3397",
+    "word": "n.同盟，联盟",
+    "translation": "3397"
+  },
+  {
+    "id": "3398",
+    "word": "n.假设；前提",
+    "translation": "3398"
+  },
+  {
+    "id": "3399",
+    "word": "n.男朋友",
+    "translation": "3399"
+  },
+  {
+    "id": "3400",
+    "word": "vt.创作(乐曲)",
+    "translation": "3400"
+  },
+  {
+    "id": "3401",
+    "word": "n.同等的人, 贵族",
+    "translation": "3401"
+  },
+  {
+    "id": "3402",
+    "word": "n.混乱，肮脏",
+    "translation": "3402"
+  },
+  {
+    "id": "3403",
+    "word": "n.排，行列；等级，地位",
+    "translation": "3403"
+  },
+  {
+    "id": "3404",
+    "word": "n.传说；传奇",
+    "translation": "3404"
+  },
+  {
+    "id": "3405",
+    "word": "vt./n.管理；调节",
+    "translation": "3405"
+  },
+  {
+    "id": "3406",
+    "word": "n.青少年；青春期的",
+    "translation": "3406"
+  },
+  {
+    "id": "3407",
+    "word": "v.发光，照耀；使发光，擦亮",
+    "translation": "3407"
+  },
+  {
+    "id": "3408",
+    "word": "n.准则，规范；平均数；通常情况",
+    "translation": "3408"
+  },
+  {
+    "id": "3409",
+    "word": "vt.打翻；使苦恼 a.心烦意乱的，不安的",
+    "translation": "3409"
+  },
+  {
+    "id": "3410",
+    "word": "vt./vi.说，评论，议论 n.评论，看法",
+    "translation": "3410"
+  },
+  {
+    "id": "3411",
+    "word": "v.辞去",
+    "translation": "3411"
+  },
+  {
+    "id": "3412",
+    "word": "n./vt.酬劳，奖赏；报答",
+    "translation": "3412"
+  },
+  {
+    "id": "3413",
+    "word": "a.温和的",
+    "translation": "3413"
+  },
+  {
+    "id": "3414",
+    "word": "a.有关的，相关的(to)；有亲戚关系的",
+    "translation": "3414"
+  },
+  {
+    "id": "3415",
+    "word": "n.器官；风琴；机构",
+    "translation": "3415"
+  },
+  {
+    "id": "3416",
+    "word": "adv.轻轻地",
+    "translation": "3416"
+  },
+  {
+    "id": "3417",
+    "word": "prep.关于，有关",
+    "translation": "3417"
+  },
+  {
+    "id": "3418",
+    "word": "vt.发明",
+    "translation": "3418"
+  },
+  {
+    "id": "3419",
+    "word": "n.笑声",
+    "translation": "3419"
+  },
+  {
+    "id": "3420",
+    "word": "v.适合",
+    "translation": "3420"
+  },
+  {
+    "id": "3421",
+    "word": "n.西北；西北部 a.朝西北部的 ad.在西北",
+    "translation": "3421"
+  },
+  {
+    "id": "3422",
+    "word": "n.顾问服务",
+    "translation": "3422"
+  },
+  {
+    "id": "3423",
+    "word": "a.紧的，牢的 ad.坚定地，稳固地",
+    "translation": "3423"
+  },
+  {
+    "id": "3424",
+    "word": "n.电视或收音机的接收器；电话听筒",
+    "translation": "3424"
+  },
+  {
+    "id": "3425",
+    "word": "n.仪式，典礼 a.仪式的，典礼的",
+    "translation": "3425"
+  },
+  {
+    "id": "3426",
+    "word": "n.虫，昆虫",
+    "translation": "3426"
+  },
+  {
+    "id": "3427",
+    "word": "vt.打断，打扰；阻碍 vi.打断，打扰",
+    "translation": "3427"
+  },
+  {
+    "id": "3428",
+    "word": "n.鲑鱼",
+    "translation": "3428"
+  },
+  {
+    "id": "3429",
+    "word": "n.好感，喜爱",
+    "translation": "3429"
+  },
+  {
+    "id": "3430",
+    "word": "n.商业，买卖，贸易",
+    "translation": "3430"
+  },
+  {
+    "id": "3431",
+    "word": "vt.涉及，关系到",
+    "translation": "3431"
+  },
+  {
+    "id": "3432",
+    "word": "n.魔法，魔术 a.有魔力的",
+    "translation": "3432"
+  },
+  {
+    "id": "3433",
+    "word": "a.较好的，优的；上级的 n.上级，长官",
+    "translation": "3433"
+  },
+  {
+    "id": "3434",
+    "word": "v.与…战斗，与...斗争",
+    "translation": "3434"
+  },
+  {
+    "id": "3435",
+    "word": "vi.起源（于）",
+    "translation": "3435"
+  },
+  {
+    "id": "3436",
+    "word": "n.外科医生",
+    "translation": "3436"
+  },
+  {
+    "id": "3437",
+    "word": "a.值得接受的",
+    "translation": "3437"
+  },
+  {
+    "id": "3438",
+    "word": "n.物理学",
+    "translation": "3438"
+  },
+  {
+    "id": "3439",
+    "word": "vt.／n.强奸",
+    "translation": "3439"
+  },
+  {
+    "id": "3440",
+    "word": "vt.提出建议(或劝告)",
+    "translation": "3440"
+  },
+  {
+    "id": "3441",
+    "word": "n.矮灌木丛；断落的树枝",
+    "translation": "3441"
+  },
+  {
+    "id": "3442",
+    "word": "n.牛仔裤",
+    "translation": "3442"
+  },
+  {
+    "id": "3443",
+    "word": "v.&amp;n.打猎，狩猎；寻找，搜索",
+    "translation": "3443"
+  },
+  {
+    "id": "3444",
+    "word": "a.连续的",
+    "translation": "3444"
+  },
+  {
+    "id": "3445",
+    "word": "n.原木",
+    "translation": "3445"
+  },
+  {
+    "id": "3446",
+    "word": "vt.附和；重复",
+    "translation": "3446"
+  },
+  {
+    "id": "3447",
+    "word": "n.药丸",
+    "translation": "3447"
+  },
+  {
+    "id": "3448",
+    "word": "a.激动的，兴奋的",
+    "translation": "3448"
+  },
+  {
+    "id": "3449",
+    "word": "n.雕塑",
+    "translation": "3449"
+  },
+  {
+    "id": "3450",
+    "word": "a.复合的",
+    "translation": "3450"
+  },
+  {
+    "id": "3451",
+    "word": "v.使结合，使成一体",
+    "translation": "3451"
+  },
+  {
+    "id": "3452",
+    "word": "n.面粉,粉",
+    "translation": "3452"
+  },
+  {
+    "id": "3453",
+    "word": "a.苦的，痛苦的",
+    "translation": "3453"
+  },
+  {
+    "id": "3454",
+    "word": "a.不铺地毯的；赤裸的；光秃的",
+    "translation": "3454"
+  },
+  {
+    "id": "3455",
+    "word": "n.倾斜；斜面",
+    "translation": "3455"
+  },
+  {
+    "id": "3456",
+    "word": "n.租金 vt.租用；出租",
+    "translation": "3456"
+  },
+  {
+    "id": "3457",
+    "word": "n.总统(或校长)职务(职权，任期)；管辖",
+    "translation": "3457"
+  },
+  {
+    "id": "3458",
+    "word": "a.精巧的，精妙的；微妙的，难以捉摸的",
+    "translation": "3458"
+  },
+  {
+    "id": "3459",
+    "word": "adv.极大地",
+    "translation": "3459"
+  },
+  {
+    "id": "3460",
+    "word": "n.主教",
+    "translation": "3460"
+  },
+  {
+    "id": "3461",
+    "word": "v.&amp;n.延迟",
+    "translation": "3461"
+  },
+  {
+    "id": "3462",
+    "word": "v.&amp;n.叫，喊；哭泣",
+    "translation": "3462"
+  },
+  {
+    "id": "3463",
+    "word": "n.接受，认同",
+    "translation": "3463"
+  },
+  {
+    "id": "3464",
+    "word": "vt./vi./n.(使)倒塌，(使)崩溃；瓦解",
+    "translation": "3464"
+  },
+  {
+    "id": "3465",
+    "word": "n.&amp;v.商店，店铺；购物",
+    "translation": "3465"
+  },
+  {
+    "id": "3466",
+    "word": "vt.(用泵)抽水 n.泵",
+    "translation": "3466"
+  },
+  {
+    "id": "3467",
+    "word": "n.糖果",
+    "translation": "3467"
+  },
+  {
+    "id": "3468",
+    "word": "a.坏的，邪恶的",
+    "translation": "3468"
+  },
+  {
+    "id": "3469",
+    "word": "a.最后的，最终的，决定性的",
+    "translation": "3469"
+  },
+  {
+    "id": "3470",
+    "word": "n.财政，金融；经费，资金",
+    "translation": "3470"
+  },
+  {
+    "id": "3471",
+    "word": "adj.满意的；高兴的",
+    "translation": "3471"
+  },
+  {
+    "id": "3472",
+    "word": "n.奖章",
+    "translation": "3472"
+  },
+  {
+    "id": "3473",
+    "word": "v.乞讨；请求，恳求",
+    "translation": "3473"
+  },
+  {
+    "id": "3474",
+    "word": "vt.发起，主办；资助 n.发起者，资助人",
+    "translation": "3474"
+  },
+  {
+    "id": "3475",
+    "word": "morally good",
+    "translation": "3475"
+  },
+  {
+    "id": "3476",
+    "word": "a.第二位的，次要的；中等的",
+    "translation": "3476"
+  },
+  {
+    "id": "3477",
+    "word": "vt.砰地关上",
+    "translation": "3477"
+  },
+  {
+    "id": "3478",
+    "word": "vt.输出，出口 n.输出品，输出，出口",
+    "translation": "3478"
+  },
+  {
+    "id": "3479",
+    "word": "a.实验的；经验的",
+    "translation": "3479"
+  },
+  {
+    "id": "3480",
+    "word": "v.(使)融化；(使)熔化",
+    "translation": "3480"
+  },
+  {
+    "id": "3481",
+    "word": "n.午夜",
+    "translation": "3481"
+  },
+  {
+    "id": "3482",
+    "word": "vt.用网捕, 净赚, 得到",
+    "translation": "3482"
+  },
+  {
+    "id": "3483",
+    "word": "n.曲线，弯曲 vt./vi.(使)弯曲，(使)成曲线",
+    "translation": "3483"
+  },
+  {
+    "id": "3484",
+    "word": "n.诚实，正直；完整",
+    "translation": "3484"
+  },
+  {
+    "id": "3485",
+    "word": "vt.给…以权利",
+    "translation": "3485"
+  },
+  {
+    "id": "3486",
+    "word": "a.明显的，明白的",
+    "translation": "3486"
+  },
+  {
+    "id": "3487",
+    "word": "n.逻辑(学)；推理(法)",
+    "translation": "3487"
+  },
+  {
+    "id": "3488",
+    "word": "n.本质，实质；要素",
+    "translation": "3488"
+  },
+  {
+    "id": "3489",
+    "word": "n.公园",
+    "translation": "3489"
+  },
+  {
+    "id": "3490",
+    "word": "v.阻止...进入；把...排除在外",
+    "translation": "3490"
+  },
+  {
+    "id": "3491",
+    "word": "a.粗糙的；(声音)刺耳的；严厉的，苛刻的",
+    "translation": "3491"
+  },
+  {
+    "id": "3492",
+    "word": "n.壁橱，橱柜",
+    "translation": "3492"
+  },
+  {
+    "id": "3493",
+    "word": "a.郊区的",
+    "translation": "3493"
+  },
+  {
+    "id": "3494",
+    "word": "v.问候",
+    "translation": "3494"
+  },
+  {
+    "id": "3495",
+    "word": "n.好感，喜爱",
+    "translation": "3495"
+  },
+  {
+    "id": "3496",
+    "word": "n.内部",
+    "translation": "3496"
+  },
+  {
+    "id": "3497",
+    "word": "n.走廊，回廊，通路",
+    "translation": "3497"
+  },
+  {
+    "id": "3498",
+    "word": "n.&amp;vt.谋杀",
+    "translation": "3498"
+  },
+  {
+    "id": "3499",
+    "word": "n.零售；零卖",
+    "translation": "3499"
+  },
+  {
+    "id": "3500",
+    "word": "n.有柄水罐",
+    "translation": "3500"
+  },
+  {
+    "id": "3501",
+    "word": "march v.前进 , n.三月",
+    "translation": "3501"
+  },
+  {
+    "id": "3502",
+    "word": "vt.用长铁丝通条疏通(管道)",
+    "translation": "3502"
+  },
+  {
+    "id": "3503",
+    "word": "n.声音的高低，调子",
+    "translation": "3503"
+  },
+  {
+    "id": "3504",
+    "word": "excuse vt.原谅 , 原谅",
+    "translation": "3504"
+  },
+  {
+    "id": "3505",
+    "word": "n.&amp;v.十字形，十字架；越过，穿过",
+    "translation": "3505"
+  },
+  {
+    "id": "3506",
+    "word": "n.软弱，虚弱；弱点，缺点",
+    "translation": "3506"
+  },
+  {
+    "id": "3507",
+    "word": "n.猪，猪肉；猪一般的人(指肮脏，贪吃的人)",
+    "translation": "3507"
+  },
+  {
+    "id": "3508",
+    "word": "a.&amp;n.冷，冷淡；寒冷；感冒",
+    "translation": "3508"
+  },
+  {
+    "id": "3509",
+    "word": "a.古典的，经典的",
+    "translation": "3509"
+  },
+  {
+    "id": "3510",
+    "word": "a.估计的",
+    "translation": "3510"
+  },
+  {
+    "id": "3511",
+    "word": "T-shirt n.T 恤衫 , n. t 恤衫",
+    "translation": "3511"
+  },
+  {
+    "id": "3512",
+    "word": "adj．& adv．在线；上网",
+    "translation": "3512"
+  },
+  {
+    "id": "3513",
+    "word": "n.失业",
+    "translation": "3513"
+  },
+  {
+    "id": "3514",
+    "word": "n.文明",
+    "translation": "3514"
+  },
+  {
+    "id": "3515",
+    "word": "vt.折叠",
+    "translation": "3515"
+  },
+  {
+    "id": "3516",
+    "word": "a.&amp;n.有耐心的，能忍耐的；病人，患者",
+    "translation": "3516"
+  },
+  {
+    "id": "3517",
+    "word": "n.现代流行风格（尤指音乐的）",
+    "translation": "3517"
+  },
+  {
+    "id": "3518",
+    "word": "a.每日的",
+    "translation": "3518"
+  },
+  {
+    "id": "3519",
+    "word": "n.相反，背面",
+    "translation": "3519"
+  },
+  {
+    "id": "3520",
+    "word": "a.失去的；缺少的",
+    "translation": "3520"
+  },
+  {
+    "id": "3521",
+    "word": "n.相互关系，关联",
+    "translation": "3521"
+  },
+  {
+    "id": "3522",
+    "word": "n.人性；仁慈；人类",
+    "translation": "3522"
+  },
+  {
+    "id": "3523",
+    "word": "n.(火焰等)一闪,闪亮",
+    "translation": "3523"
+  },
+  {
+    "id": "3524",
+    "word": "n.(房地产)开发商；开发者",
+    "translation": "3524"
+  },
+  {
+    "id": "3525",
+    "word": "a.可靠的，可信赖的",
+    "translation": "3525"
+  },
+  {
+    "id": "3526",
+    "word": "n.刺激，兴奋，激动",
+    "translation": "3526"
+  },
+  {
+    "id": "3527",
+    "word": "n.牛肉",
+    "translation": "3527"
+  },
+  {
+    "id": "3528",
+    "word": "n.伊斯兰教，回教；伊斯兰教信徒",
+    "translation": "3528"
+  },
+  {
+    "id": "3529",
+    "word": "Roman n.罗马人 a.罗马的；罗马人的；拉丁的 , n.古罗马人 a.罗马的",
+    "translation": "3529"
+  },
+  {
+    "id": "3530",
+    "word": "v.伸延",
+    "translation": "3530"
+  },
+  {
+    "id": "3531",
+    "word": "n.建筑术；建筑学",
+    "translation": "3531"
+  },
+  {
+    "id": "3532",
+    "word": "a.偶尔的，非经常的",
+    "translation": "3532"
+  },
+  {
+    "id": "3533",
+    "word": "a.管理的, 行政的",
+    "translation": "3533"
+  },
+  {
+    "id": "3534",
+    "word": "n.肘部",
+    "translation": "3534"
+  },
+  {
+    "id": "3535",
+    "word": "a.致命的，致死的",
+    "translation": "3535"
+  },
+  {
+    "id": "3536",
+    "word": "n.伊斯兰教徒",
+    "translation": "3536"
+  },
+  {
+    "id": "3537",
+    "word": "a.拉丁美洲的",
+    "translation": "3537"
+  },
+  {
+    "id": "3538",
+    "word": "n.(有待证实的)指控",
+    "translation": "3538"
+  },
+  {
+    "id": "3539",
+    "word": "n.尖端；顶，小费 vt.使倾斜；给小费",
+    "translation": "3539"
+  },
+  {
+    "id": "3540",
+    "word": "vt.搞乱，使糊涂",
+    "translation": "3540"
+  },
+  {
+    "id": "3541",
+    "word": "n.飞机",
+    "translation": "3541"
+  },
+  {
+    "id": "3542",
+    "word": "a.每月的；每月一次的",
+    "translation": "3542"
+  },
+  {
+    "id": "3543",
+    "word": "vt.猛按…入水, 躲避",
+    "translation": "3543"
+  },
+  {
+    "id": "3544",
+    "word": "n.(一次)剂量",
+    "translation": "3544"
+  },
+  {
+    "id": "3545",
+    "word": "n. ＆ adj.朝鲜的；朝鲜人的；朝鲜语的",
+    "translation": "3545"
+  },
+  {
+    "id": "3546",
+    "word": "vi.恳求",
+    "translation": "3546"
+  },
+  {
+    "id": "3547",
+    "word": "v.创始；发起；开始实施",
+    "translation": "3547"
+  },
+  {
+    "id": "3548",
+    "word": "n.演讲",
+    "translation": "3548"
+  },
+  {
+    "id": "3549",
+    "word": "VAN (value-added net)增值网络 , n.运货车，(载客的)面包车",
+    "translation": "3549"
+  },
+  {
+    "id": "3550",
+    "word": "num.第六",
+    "translation": "3550"
+  },
+  {
+    "id": "3551",
+    "word": "n.海湾，口岸，湾",
+    "translation": "3551"
+  },
+  {
+    "id": "3552",
+    "word": "n.(思想或行为的)主流 a.主流的",
+    "translation": "3552"
+  },
+  {
+    "id": "3553",
+    "word": "n.郊区",
+    "translation": "3553"
+  },
+  {
+    "id": "3554",
+    "word": "n.三明治",
+    "translation": "3554"
+  },
+  {
+    "id": "3555",
+    "word": "prep.不像，和…不同",
+    "translation": "3555"
+  },
+  {
+    "id": "3556",
+    "word": "n.树干",
+    "translation": "3556"
+  },
+  {
+    "id": "3557",
+    "word": "n.谣言；传闻",
+    "translation": "3557"
+  },
+  {
+    "id": "3558",
+    "word": "n.实施，贯彻",
+    "translation": "3558"
+  },
+  {
+    "id": "3559",
+    "word": "vt.吞咽 n.燕子",
+    "translation": "3559"
+  },
+  {
+    "id": "3560",
+    "word": "vt.促动；激励，激发",
+    "translation": "3560"
+  },
+  {
+    "id": "3561",
+    "word": "vt.致使，使成",
+    "translation": "3561"
+  },
+  {
+    "id": "3562",
+    "word": "n.陷阱，圈套 vt.设陷阱捕捉；使中圈套",
+    "translation": "3562"
+  },
+  {
+    "id": "3563",
+    "word": "vt.限制，约束",
+    "translation": "3563"
+  },
+  {
+    "id": "3564",
+    "word": "n.衣料",
+    "translation": "3564"
+  },
+  {
+    "id": "3565",
+    "word": "ad.表面地；近乎真实地",
+    "translation": "3565"
+  },
+  {
+    "id": "3566",
+    "word": "a.立法的；有立法权的",
+    "translation": "3566"
+  },
+  {
+    "id": "3567",
+    "word": "n.效果，有效性",
+    "translation": "3567"
+  },
+  {
+    "id": "3568",
+    "word": "vt.实施，执行；强制",
+    "translation": "3568"
+  },
+  {
+    "id": "3569",
+    "word": "n.透镜；眼睛水晶体",
+    "translation": "3569"
+  },
+  {
+    "id": "3570",
+    "word": "v.&amp;n.伸手，够到，触到；到，到达",
+    "translation": "3570"
+  },
+  {
+    "id": "3571",
+    "word": "n.检查员，视察员；(警队)督察",
+    "translation": "3571"
+  },
+  {
+    "id": "3572",
+    "word": "v.借给",
+    "translation": "3572"
+  },
+  {
+    "id": "3573",
+    "word": "n.简朴的",
+    "translation": "3573"
+  },
+  {
+    "id": "3574",
+    "word": "n.欺骗(行为)；骗局，诡计",
+    "translation": "3574"
+  },
+  {
+    "id": "3575",
+    "word": "n.同伴，同事；［天］伴星(=～star)",
+    "translation": "3575"
+  },
+  {
+    "id": "3576",
+    "word": "v.竞争；争论；坚决主张",
+    "translation": "3576"
+  },
+  {
+    "id": "3577",
+    "word": "n.钉；指甲，爪",
+    "translation": "3577"
+  },
+  {
+    "id": "3578",
+    "word": "n.列阵",
+    "translation": "3578"
+  },
+  {
+    "id": "3579",
+    "word": "a.严格的，严厉的；严谨的，精确的；完全的",
+    "translation": "3579"
+  },
+  {
+    "id": "3580",
+    "word": "vt.集合",
+    "translation": "3580"
+  },
+  {
+    "id": "3581",
+    "word": "ad.直率地; 慷慨地",
+    "translation": "3581"
+  },
+  {
+    "id": "3582",
+    "word": "n.鼠",
+    "translation": "3582"
+  },
+  {
+    "id": "3583",
+    "word": "n.&amp;v.破裂，爆炸",
+    "translation": "3583"
+  },
+  {
+    "id": "3584",
+    "word": "n.门厅；过道",
+    "translation": "3584"
+  },
+  {
+    "id": "3585",
+    "word": "n.山洞，窑洞；地窑",
+    "translation": "3585"
+  },
+  {
+    "id": "3586",
+    "word": "a.不可避免的，必然(发生)的",
+    "translation": "3586"
+  },
+  {
+    "id": "3587",
+    "word": "n.西南 ad.在西南 a.向西南的；位于西南的",
+    "translation": "3587"
+  },
+  {
+    "id": "3588",
+    "word": "monster n.怪物；巨大的东西 , 妖怪",
+    "translation": "3588"
+  },
+  {
+    "id": "3589",
+    "word": "Speed 《生死时速》(电影名) , n.速度,快 v.迅速,前进,急行;加速,使加速",
+    "translation": "3589"
+  },
+  {
+    "id": "3590",
+    "word": "vt./vi.抗议，反对",
+    "translation": "3590"
+  },
+  {
+    "id": "3591",
+    "word": "a.意外的",
+    "translation": "3591"
+  },
+  {
+    "id": "3592",
+    "word": "n.障碍，障碍物",
+    "translation": "3592"
+  },
+  {
+    "id": "3593",
+    "word": "vt.使便利",
+    "translation": "3593"
+  },
+  {
+    "id": "3594",
+    "word": "v.遭遇(困难、危险)；偶遇，邂逅",
+    "translation": "3594"
+  },
+  {
+    "id": "3595",
+    "word": "v.撕裂或拉破",
+    "translation": "3595"
+  },
+  {
+    "id": "3596",
+    "word": "n.药草，(调味用的)香草，草本植物",
+    "translation": "3596"
+  },
+  {
+    "id": "3597",
+    "word": "a.势不可挡的；压倒之势的",
+    "translation": "3597"
+  },
+  {
+    "id": "3598",
+    "word": "n.综合",
+    "translation": "3598"
+  },
+  {
+    "id": "3599",
+    "word": "n.水晶；晶粒 a.清澈透明的，晶体的",
+    "translation": "3599"
+  },
+  {
+    "id": "3600",
+    "word": "n.(工商业的)衷退(期)，萧条(期)",
+    "translation": "3600"
+  },
+  {
+    "id": "3601",
+    "word": "v.&amp;n.祝，祝愿；希望，想要",
+    "translation": "3601"
+  },
+  {
+    "id": "3602",
+    "word": "n.&amp;v.顶，顶部；高于，超过",
+    "translation": "3602"
+  },
+  {
+    "id": "3603",
+    "word": "a.书面的",
+    "translation": "3603"
+  },
+  {
+    "id": "3604",
+    "word": "n.动机，目的",
+    "translation": "3604"
+  },
+  {
+    "id": "3605",
+    "word": "n.标签 v.把...称为；用标签于；用标签标明",
+    "translation": "3605"
+  },
+  {
+    "id": "3606",
+    "word": "n.洪水 v.淹没",
+    "translation": "3606"
+  },
+  {
+    "id": "3607",
+    "word": "n.笔；钢笔",
+    "translation": "3607"
+  },
+  {
+    "id": "3608",
+    "word": "n.拥有；所有权，所有制",
+    "translation": "3608"
+  },
+  {
+    "id": "3609",
+    "word": "n.恶梦",
+    "translation": "3609"
+  },
+  {
+    "id": "3610",
+    "word": "v.&amp;n.注意，认识；通知，通告",
+    "translation": "3610"
+  },
+  {
+    "id": "3611",
+    "word": "n.检查",
+    "translation": "3611"
+  },
+  {
+    "id": "3612",
+    "word": "n.指导者；（研究生的）导师；监督人",
+    "translation": "3612"
+  },
+  {
+    "id": "3613",
+    "word": "v.商量，参考",
+    "translation": "3613"
+  },
+  {
+    "id": "3614",
+    "word": "n.(供竞技、表演等用的)场地",
+    "translation": "3614"
+  },
+  {
+    "id": "3615",
+    "word": "v.&amp;n.笑",
+    "translation": "3615"
+  },
+  {
+    "id": "3616",
+    "word": "n.诊断",
+    "translation": "3616"
+  },
+  {
+    "id": "3617",
+    "word": "n.有，拥有；［常pl.］占有物；财产",
+    "translation": "3617"
+  },
+  {
+    "id": "3618",
+    "word": "vt.原谅",
+    "translation": "3618"
+  },
+  {
+    "id": "3619",
+    "word": "a.温暖的",
+    "translation": "3619"
+  },
+  {
+    "id": "3620",
+    "word": "ad.始终如一地；一贯地",
+    "translation": "3620"
+  },
+  {
+    "id": "3621",
+    "word": "n.地下室",
+    "translation": "3621"
+  },
+  {
+    "id": "3622",
+    "word": "n.项目；方案",
+    "translation": "3622"
+  },
+  {
+    "id": "3623",
+    "word": "n.漂流；趋势，倾向 vi./vt.(使)漂流；漂泊",
+    "translation": "3623"
+  },
+  {
+    "id": "3624",
+    "word": "vt.排(水等)",
+    "translation": "3624"
+  },
+  {
+    "id": "3625",
+    "word": "a.最后的 ad.最后 n.最后",
+    "translation": "3625"
+  },
+  {
+    "id": "3626",
+    "word": "n.控方，代表原告的律师",
+    "translation": "3626"
+  },
+  {
+    "id": "3627",
+    "word": "n.最大限度，最大量 a.最高的，最大的",
+    "translation": "3627"
+  },
+  {
+    "id": "3628",
+    "word": "n.通告，布告，告示",
+    "translation": "3628"
+  },
+  {
+    "id": "3629",
+    "word": "n.斗士，勇士；(老)战士",
+    "translation": "3629"
+  },
+  {
+    "id": "3630",
+    "word": "n.预言，预计；预报",
+    "translation": "3630"
+  },
+  {
+    "id": "3631",
+    "word": "n.细菌",
+    "translation": "3631"
+  },
+  {
+    "id": "3632",
+    "word": "n.问题单，调查表",
+    "translation": "3632"
+  },
+  {
+    "id": "3633",
+    "word": "n.泥，泥浆",
+    "translation": "3633"
+  },
+  {
+    "id": "3634",
+    "word": "n.基础；基础结构",
+    "translation": "3634"
+  },
+  {
+    "id": "3635",
+    "word": "v.&amp;n.赶忙，匆忙，慌忙",
+    "translation": "3635"
+  },
+  {
+    "id": "3636",
+    "word": "n.特权",
+    "translation": "3636"
+  },
+  {
+    "id": "3637",
+    "word": "Temple (姓) , n.圣堂；庙宇",
+    "translation": "3637"
+  },
+  {
+    "id": "3638",
+    "word": "n.媒介物，传导体 a.中等的，适中的",
+    "translation": "3638"
+  },
+  {
+    "id": "3639",
+    "word": "a./ad.户外的，野外的；户外，野外",
+    "translation": "3639"
+  },
+  {
+    "id": "3640",
+    "word": "v.吸，吸收",
+    "translation": "3640"
+  },
+  {
+    "id": "3641",
+    "word": "n./vt./vi.广播，播音",
+    "translation": "3641"
+  },
+  {
+    "id": "3642",
+    "word": "prep.关于",
+    "translation": "3642"
+  },
+  {
+    "id": "3643",
+    "word": "v./n.(leapt 或leaped)跳跃；飞跃",
+    "translation": "3643"
+  },
+  {
+    "id": "3644",
+    "word": "a./ad.胡乱的，任意的，随便的 n.无目标",
+    "translation": "3644"
+  },
+  {
+    "id": "3645",
+    "word": "a.&amp;n.&amp;prep.过去的；过去；过，经过",
+    "translation": "3645"
+  },
+  {
+    "id": "3646",
+    "word": "n.手腕",
+    "translation": "3646"
+  },
+  {
+    "id": "3647",
+    "word": "n.窗帘",
+    "translation": "3647"
+  },
+  {
+    "id": "3648",
+    "word": "n.监控器；班长 vt./vi.监视，监控",
+    "translation": "3648"
+  },
+  {
+    "id": "3649",
+    "word": "n.池塘; 鱼塘",
+    "translation": "3649"
+  },
+  {
+    "id": "3650",
+    "word": "n.(活动等)领域，范围；领地，势力范围",
+    "translation": "3650"
+  },
+  {
+    "id": "3651",
+    "word": "n.有罪；内疚",
+    "translation": "3651"
+  },
+  {
+    "id": "3652",
+    "word": "n.牛",
+    "translation": "3652"
+  },
+  {
+    "id": "3653",
+    "word": "n.科目",
+    "translation": "3653"
+  },
+  {
+    "id": "3654",
+    "word": "v.步行",
+    "translation": "3654"
+  },
+  {
+    "id": "3655",
+    "word": "n.季后",
+    "translation": "3655"
+  },
+  {
+    "id": "3656",
+    "word": "n.最小量；最低限度 a.最小的；最低的",
+    "translation": "3656"
+  },
+  {
+    "id": "3657",
+    "word": "a.国库的，(政府)财政的",
+    "translation": "3657"
+  },
+  {
+    "id": "3658",
+    "word": "n.裙子",
+    "translation": "3658"
+  },
+  {
+    "id": "3659",
+    "word": "vt.倾倒",
+    "translation": "3659"
+  },
+  {
+    "id": "3660",
+    "word": "ad.因此，由此",
+    "translation": "3660"
+  },
+  {
+    "id": "3661",
+    "word": "n.数据库",
+    "translation": "3661"
+  },
+  {
+    "id": "3662",
+    "word": "a.不自在的",
+    "translation": "3662"
+  },
+  {
+    "id": "3663",
+    "word": "v.瞄准 n.瞄准；目的",
+    "translation": "3663"
+  },
+  {
+    "id": "3664",
+    "word": "vt.实行，执行，完成，贯彻；将…处死",
+    "translation": "3664"
+  },
+  {
+    "id": "3665",
+    "word": "n.肢，翼",
+    "translation": "3665"
+  },
+  {
+    "id": "3666",
+    "word": "n.思想（体系）",
+    "translation": "3666"
+  },
+  {
+    "id": "3667",
+    "word": "adj.平均的，平常的",
+    "translation": "3667"
+  },
+  {
+    "id": "3668",
+    "word": "int.欢迎 n.&amp;vt.欢迎",
+    "translation": "3668"
+  },
+  {
+    "id": "3669",
+    "word": "n.曲调；和谐，协调 vt.调音；使合谐，调节",
+    "translation": "3669"
+  },
+  {
+    "id": "3670",
+    "word": "n.伤害 vt.伤害，损害",
+    "translation": "3670"
+  },
+  {
+    "id": "3671",
+    "word": "n.铁路",
+    "translation": "3671"
+  },
+  {
+    "id": "3672",
+    "word": "vt.忍受，忍耐",
+    "translation": "3672"
+  },
+  {
+    "id": "3673",
+    "word": "n.放射，辐射；放射物",
+    "translation": "3673"
+  },
+  {
+    "id": "3674",
+    "word": "n.（牛、羊、鹿等动物的）角",
+    "translation": "3674"
+  },
+  {
+    "id": "3675",
+    "word": "adj.长期的；经常的；慢性的",
+    "translation": "3675"
+  },
+  {
+    "id": "3676",
+    "word": "a.平静的，安宁的；和平的，和平方式的",
+    "translation": "3676"
+  },
+  {
+    "id": "3677",
+    "word": "n.革新；新方法",
+    "translation": "3677"
+  },
+  {
+    "id": "3678",
+    "word": "vi.尽力，使劲",
+    "translation": "3678"
+  },
+  {
+    "id": "3679",
+    "word": "n.六弦琴，吉他",
+    "translation": "3679"
+  },
+  {
+    "id": "3680",
+    "word": "n.复位，复职；替换，代替",
+    "translation": "3680"
+  },
+  {
+    "id": "3681",
+    "word": "vi.举动，举止；表现",
+    "translation": "3681"
+  },
+  {
+    "id": "3682",
+    "word": "vt.掌管,料理；施行；给予",
+    "translation": "3682"
+  },
+  {
+    "id": "3683",
+    "word": "ad.同时地",
+    "translation": "3683"
+  },
+  {
+    "id": "3684",
+    "word": "n.跳舞的人，舞蹈者",
+    "translation": "3684"
+  },
+  {
+    "id": "3685",
+    "word": "n.对文件等所作的次要的修改或增添",
+    "translation": "3685"
+  },
+  {
+    "id": "3686",
+    "word": "v.守卫",
+    "translation": "3686"
+  },
+  {
+    "id": "3687",
+    "word": "n.便笺薄",
+    "translation": "3687"
+  },
+  {
+    "id": "3688",
+    "word": "n.传送，传递；播送，发射",
+    "translation": "3688"
+  },
+  {
+    "id": "3689",
+    "word": "vt.等待",
+    "translation": "3689"
+  },
+  {
+    "id": "3690",
+    "word": "adj.退休的",
+    "translation": "3690"
+  },
+  {
+    "id": "3691",
+    "word": "n.扳机",
+    "translation": "3691"
+  },
+  {
+    "id": "3692",
+    "word": "vt./vi.使溢出，使散落；溢出",
+    "translation": "3692"
+  },
+  {
+    "id": "3693",
+    "word": "a.感激的；感谢的",
+    "translation": "3693"
+  },
+  {
+    "id": "3694",
+    "word": "n.优美的",
+    "translation": "3694"
+  },
+  {
+    "id": "3695",
+    "word": "a.实际上(但并非正式的)，实质上",
+    "translation": "3695"
+  },
+  {
+    "id": "3696",
+    "word": "n.作答，回答；响应，反应",
+    "translation": "3696"
+  },
+  {
+    "id": "3697",
+    "word": "n.殖民地",
+    "translation": "3697"
+  },
+  {
+    "id": "3698",
+    "word": "n.采取，采纳，采用",
+    "translation": "3698"
+  },
+  {
+    "id": "3699",
+    "word": "v.(使)滑动",
+    "translation": "3699"
+  },
+  {
+    "id": "3700",
+    "word": "a.土生土长的，本土的",
+    "translation": "3700"
+  },
+  {
+    "id": "3701",
+    "word": "adj.关着的",
+    "translation": "3701"
+  },
+  {
+    "id": "3702",
+    "word": "vt.证明…有罪(of)；宣判 n.罪犯",
+    "translation": "3702"
+  },
+  {
+    "id": "3703",
+    "word": "a.&amp;n.平民(的)",
+    "translation": "3703"
+  },
+  {
+    "id": "3704",
+    "word": "n.毛巾",
+    "translation": "3704"
+  },
+  {
+    "id": "3705",
+    "word": "vt.修改；变更",
+    "translation": "3705"
+  },
+  {
+    "id": "3706",
+    "word": "n.粒子；微粒",
+    "translation": "3706"
+  },
+  {
+    "id": "3707",
+    "word": "vt.判给；授予",
+    "translation": "3707"
+  },
+  {
+    "id": "3708",
+    "word": "v.&amp;n.看一眼；一看，一瞥",
+    "translation": "3708"
+  },
+  {
+    "id": "3709",
+    "word": "n.奖；奖品；奖金",
+    "translation": "3709"
+  },
+  {
+    "id": "3710",
+    "word": "n.楼梯过渡的平台",
+    "translation": "3710"
+  },
+  {
+    "id": "3711",
+    "word": "n.行为；管理",
+    "translation": "3711"
+  },
+  {
+    "id": "3712",
+    "word": "a.&amp;n.蓝色的，青色的；蓝色，青色",
+    "translation": "3712"
+  },
+  {
+    "id": "3713",
+    "word": "n.促进，激励；一抬；一推 vt.推动，增强",
+    "translation": "3713"
+  },
+  {
+    "id": "3714",
+    "word": "n.球棒，球拍",
+    "translation": "3714"
+  },
+  {
+    "id": "3715",
+    "word": "n.惊慌；惊恐；警报；警号",
+    "translation": "3715"
+  },
+  {
+    "id": "3716",
+    "word": "n.节日，(定期在某地举行的)音乐、戏剧节等",
+    "translation": "3716"
+  },
+  {
+    "id": "3717",
+    "word": "vt./n.紧握，紧夹；掌握，控制",
+    "translation": "3717"
+  },
+  {
+    "id": "3718",
+    "word": "a.怪异的；离奇的",
+    "translation": "3718"
+  },
+  {
+    "id": "3719",
+    "word": "vt.在…下挖；侵蚀…的基础；逐渐损害",
+    "translation": "3719"
+  },
+  {
+    "id": "3720",
+    "word": "n.大(中)学一年级学生",
+    "translation": "3720"
+  },
+  {
+    "id": "3721",
+    "word": "n.汗 vi.流汗",
+    "translation": "3721"
+  },
+  {
+    "id": "3722",
+    "word": "adj.外部的",
+    "translation": "3722"
+  },
+  {
+    "id": "3723",
+    "word": "european adj. 欧洲的；n. 欧洲人 , a.欧洲的 n.欧洲人",
+    "translation": "3723"
+  },
+  {
+    "id": "3724",
+    "word": "a.(酒)醉的",
+    "translation": "3724"
+  },
+  {
+    "id": "3725",
+    "word": "vt.俯瞰;环视;调查",
+    "translation": "3725"
+  },
+  {
+    "id": "3726",
+    "word": "n.研究，调查 vi.调查，研究",
+    "translation": "3726"
+  },
+  {
+    "id": "3727",
+    "word": "n.分开，分类；分隔",
+    "translation": "3727"
+  },
+  {
+    "id": "3728",
+    "word": "ad.传统上",
+    "translation": "3728"
+  },
+  {
+    "id": "3729",
+    "word": "vt.把…塞满",
+    "translation": "3729"
+  },
+  {
+    "id": "3730",
+    "word": "vt.[常被动]决定；统治；治理；支配；影响",
+    "translation": "3730"
+  },
+  {
+    "id": "3731",
+    "word": "n.东南(部) ad.朝东南方向 a.(朝)东南方的",
+    "translation": "3731"
+  },
+  {
+    "id": "3732",
+    "word": "a.聪明的；明智的",
+    "translation": "3732"
+  },
+  {
+    "id": "3733",
+    "word": "conj.无论哪里 ad.无论什么地方",
+    "translation": "3733"
+  },
+  {
+    "id": "3734",
+    "word": "n.投票；投票总数；选票 v.投票表决",
+    "translation": "3734"
+  },
+  {
+    "id": "3735",
+    "word": "n.修辞(艺术)；修辞学",
+    "translation": "3735"
+  },
+  {
+    "id": "3736",
+    "word": "adj.被说服的",
+    "translation": "3736"
+  },
+  {
+    "id": "3737",
+    "word": "驾驶",
+    "translation": "3737"
+  },
+  {
+    "id": "3738",
+    "word": "n.维生素",
+    "translation": "3738"
+  },
+  {
+    "id": "3739",
+    "word": "n.热情，热心",
+    "translation": "3739"
+  },
+  {
+    "id": "3740",
+    "word": "vt.向…提供住处；对...予以照顾性考虑",
+    "translation": "3740"
+  },
+  {
+    "id": "3741",
+    "word": "n.表扬，称赞 v.表扬，赞扬",
+    "translation": "3741"
+  },
+  {
+    "id": "3742",
+    "word": "vt.伤害",
+    "translation": "3742"
+  },
+  {
+    "id": "3743",
+    "word": "n.荒野",
+    "translation": "3743"
+  },
+  {
+    "id": "3744",
+    "word": "ad.在附近",
+    "translation": "3744"
+  },
+  {
+    "id": "3745",
+    "word": "a.无止境的，没完没了的",
+    "translation": "3745"
+  },
+  {
+    "id": "3746",
+    "word": "v.托管",
+    "translation": "3746"
+  },
+  {
+    "id": "3747",
+    "word": "vi./n.暂停，中止",
+    "translation": "3747"
+  },
+  {
+    "id": "3748",
+    "word": "excuse vt.原谅 , 原谅",
+    "translation": "3748"
+  },
+  {
+    "id": "3749",
+    "word": "ad.各自地，分别地",
+    "translation": "3749"
+  },
+  {
+    "id": "3750",
+    "word": "n.不确定，不可靠，半信半疑",
+    "translation": "3750"
+  },
+  {
+    "id": "3751",
+    "word": "n.混乱(状态)",
+    "translation": "3751"
+  },
+  {
+    "id": "3752",
+    "word": "adj.短的",
+    "translation": "3752"
+  },
+  {
+    "id": "3753",
+    "word": "a.技巧上的，细节上的",
+    "translation": "3753"
+  },
+  {
+    "id": "3754",
+    "word": "n.帆布画布；油画",
+    "translation": "3754"
+  },
+  {
+    "id": "3755",
+    "word": "num.四十",
+    "translation": "3755"
+  },
+  {
+    "id": "3756",
+    "word": "vi.要紧，有关系",
+    "translation": "3756"
+  },
+  {
+    "id": "3757",
+    "word": "n.大厅，门厅，穿堂",
+    "translation": "3757"
+  },
+  {
+    "id": "3758",
+    "word": "a.深刻的，浑奥的",
+    "translation": "3758"
+  },
+  {
+    "id": "3759",
+    "word": "n.格式，样式",
+    "translation": "3759"
+  },
+  {
+    "id": "3760",
+    "word": "n.特征;特性",
+    "translation": "3760"
+  },
+  {
+    "id": "3761",
+    "word": "n.通货，货币",
+    "translation": "3761"
+  },
+  {
+    "id": "3762",
+    "word": "turkey n.火鸡 , n.土耳其",
+    "translation": "3762"
+  },
+  {
+    "id": "3763",
+    "word": "vt.保留；预订 n.保留；储备；禁猎区",
+    "translation": "3763"
+  },
+  {
+    "id": "3764",
+    "word": "vi.面露喜色；高兴地微笑",
+    "translation": "3764"
+  },
+  {
+    "id": "3765",
+    "word": "vt.滥用；妄用",
+    "translation": "3765"
+  },
+  {
+    "id": "3766",
+    "word": "n.天文学家",
+    "translation": "3766"
+  },
+  {
+    "id": "3767",
+    "word": "n.腐化；道德败坏",
+    "translation": "3767"
+  },
+  {
+    "id": "3768",
+    "word": "n.立约人；承包人",
+    "translation": "3768"
+  },
+  {
+    "id": "3769",
+    "word": "vi.道歉，谢罪",
+    "translation": "3769"
+  },
+  {
+    "id": "3770",
+    "word": "n.教义，主义；学说",
+    "translation": "3770"
+  },
+  {
+    "id": "3771",
+    "word": "a.真正的，名副其实的；真诚的，坦率的",
+    "translation": "3771"
+  },
+  {
+    "id": "3772",
+    "word": "vi.以拇指翻书页",
+    "translation": "3772"
+  },
+  {
+    "id": "3773",
+    "word": "n.总体布局；统一",
+    "translation": "3773"
+  },
+  {
+    "id": "3774",
+    "word": "vi.背弃；妥协",
+    "translation": "3774"
+  },
+  {
+    "id": "3775",
+    "word": "a.可怕的，恐怖的；讨厌的",
+    "translation": "3775"
+  },
+  {
+    "id": "3776",
+    "word": "a.行为的",
+    "translation": "3776"
+  },
+  {
+    "id": "3777",
+    "word": "a.不算；不包括；把...排斥在外",
+    "translation": "3777"
+  },
+  {
+    "id": "3778",
+    "word": "vt.撒播；使散开，驱散 vi.分散，消散",
+    "translation": "3778"
+  },
+  {
+    "id": "3779",
+    "word": "ad.通常地，常常地",
+    "translation": "3779"
+  },
+  {
+    "id": "3780",
+    "word": "vt.转达，传达",
+    "translation": "3780"
+  },
+  {
+    "id": "3781",
+    "word": "v.冲击",
+    "translation": "3781"
+  },
+  {
+    "id": "3782",
+    "word": "n.(形势的)意想不到的转折；转动v.(使)转动",
+    "translation": "3782"
+  },
+  {
+    "id": "3783",
+    "word": "n.复杂(性)",
+    "translation": "3783"
+  },
+  {
+    "id": "3784",
+    "word": "n.叉",
+    "translation": "3784"
+  },
+  {
+    "id": "3785",
+    "word": "磁盘",
+    "translation": "3785"
+  },
+  {
+    "id": "3786",
+    "word": "vt.减轻",
+    "translation": "3786"
+  },
+  {
+    "id": "3787",
+    "word": "n.怀疑，疑心，猜疑",
+    "translation": "3787"
+  },
+  {
+    "id": "3788",
+    "word": "n.&amp;v.锁",
+    "translation": "3788"
+  },
+  {
+    "id": "3789",
+    "word": "v.&amp;n.完毕，结束，完成",
+    "translation": "3789"
+  },
+  {
+    "id": "3790",
+    "word": "n.卫生保健",
+    "translation": "3790"
+  },
+  {
+    "id": "3791",
+    "word": "n.卫生保健",
+    "translation": "3791"
+  },
+  {
+    "id": "3792",
+    "word": "n.卫生保健",
+    "translation": "3792"
+  },
+  {
+    "id": "3793",
+    "word": "n.卫生保健",
+    "translation": "3793"
+  },
+  {
+    "id": "3794",
+    "word": "n.住所；住宅；公馆",
+    "translation": "3794"
+  },
+  {
+    "id": "3795",
+    "word": "n.害羞",
+    "translation": "3795"
+  },
+  {
+    "id": "3796",
+    "word": "a.富有意义的",
+    "translation": "3796"
+  },
+  {
+    "id": "3797",
+    "word": "n.人行道",
+    "translation": "3797"
+  },
+  {
+    "id": "3798",
+    "word": "n.奥林匹克运动会",
+    "translation": "3798"
+  },
+  {
+    "id": "3799",
+    "word": "a.工艺(学)的；工业技术的",
+    "translation": "3799"
+  },
+  {
+    "id": "3800",
+    "word": "n.签名；签字，签署",
+    "translation": "3800"
+  },
+  {
+    "id": "3801",
+    "word": "a.令人愉快的，舒适的",
+    "translation": "3801"
+  },
+  {
+    "id": "3802",
+    "word": "int.哇，呀",
+    "translation": "3802"
+  },
+  {
+    "id": "3803",
+    "word": "vt.悬挂",
+    "translation": "3803"
+  },
+  {
+    "id": "3804",
+    "word": "n.反叛者",
+    "translation": "3804"
+  },
+  {
+    "id": "3805",
+    "word": "a.固定不变的；冻住的",
+    "translation": "3805"
+  },
+  {
+    "id": "3806",
+    "word": "n.愿望",
+    "translation": "3806"
+  },
+  {
+    "id": "3807",
+    "word": "n.配偶 vt.和…结婚",
+    "translation": "3807"
+  },
+  {
+    "id": "3808",
+    "word": "n.液体",
+    "translation": "3808"
+  },
+  {
+    "id": "3809",
+    "word": "n.养老金；退休金；抚恤金",
+    "translation": "3809"
+  },
+  {
+    "id": "3810",
+    "word": "n.摘要，梗概；个人简历",
+    "translation": "3810"
+  },
+  {
+    "id": "3811",
+    "word": "a.理论的",
+    "translation": "3811"
+  },
+  {
+    "id": "3812",
+    "word": "n.[化]钠",
+    "translation": "3812"
+  },
+  {
+    "id": "3813",
+    "word": "v.&amp;n.吹，吹气，吹响(乐器)，打击",
+    "translation": "3813"
+  },
+  {
+    "id": "3814",
+    "word": "n.促进；提升",
+    "translation": "3814"
+  },
+  {
+    "id": "3815",
+    "word": "a.细软的，纤细的；精美的；微妙的",
+    "translation": "3815"
+  },
+  {
+    "id": "3816",
+    "word": "n.前额",
+    "translation": "3816"
+  },
+  {
+    "id": "3817",
+    "word": "v.再建，改建；改造，使复原",
+    "translation": "3817"
+  },
+  {
+    "id": "3818",
+    "word": "vi.弹起;弹跳",
+    "translation": "3818"
+  },
+  {
+    "id": "3819",
+    "word": "a.电的，电气的",
+    "translation": "3819"
+  },
+  {
+    "id": "3820",
+    "word": "n.钩，钩状物",
+    "translation": "3820"
+  },
+  {
+    "id": "3821",
+    "word": "n.侦探",
+    "translation": "3821"
+  },
+  {
+    "id": "3822",
+    "word": "n.旅客，旅游者",
+    "translation": "3822"
+  },
+  {
+    "id": "3823",
+    "word": "v.发出咔哒或喀嚓声",
+    "translation": "3823"
+  },
+  {
+    "id": "3824",
+    "word": "n.补偿(赔偿)；补偿(赔偿)金",
+    "translation": "3824"
+  },
+  {
+    "id": "3825",
+    "word": "n.信号",
+    "translation": "3825"
+  },
+  {
+    "id": "3826",
+    "word": "n.出口(处)",
+    "translation": "3826"
+  },
+  {
+    "id": "3827",
+    "word": "n.吸引，魅力",
+    "translation": "3827"
+  },
+  {
+    "id": "3828",
+    "word": "vt.献给; 献身于",
+    "translation": "3828"
+  },
+  {
+    "id": "3829",
+    "word": "ad.完全地",
+    "translation": "3829"
+  },
+  {
+    "id": "3830",
+    "word": "n.小卡车；轻型货车",
+    "translation": "3830"
+  },
+  {
+    "id": "3831",
+    "word": "vt.雕刻；雕刻成；靠勤奋创(业)",
+    "translation": "3831"
+  },
+  {
+    "id": "3832",
+    "word": "n.针（状物）",
+    "translation": "3832"
+  },
+  {
+    "id": "3833",
+    "word": "n.肚，腹部",
+    "translation": "3833"
+  },
+  {
+    "id": "3834",
+    "word": "n.船",
+    "translation": "3834"
+  },
+  {
+    "id": "3835",
+    "word": "v.惊吓",
+    "translation": "3835"
+  },
+  {
+    "id": "3836",
+    "word": "n.（个人或公司所持有的）有价证券；公文包",
+    "translation": "3836"
+  },
+  {
+    "id": "3837",
+    "word": "n.航天飞机；梭子v.穿梭来回(运送)",
+    "translation": "3837"
+  },
+  {
+    "id": "3838",
+    "word": "a.看不见的",
+    "translation": "3838"
+  },
+  {
+    "id": "3839",
+    "word": "n.时机的选择",
+    "translation": "3839"
+  },
+  {
+    "id": "3840",
+    "word": "n.订婚，婚约；约会",
+    "translation": "3840"
+  },
+  {
+    "id": "3841",
+    "word": "n.踝；踝关节",
+    "translation": "3841"
+  },
+  {
+    "id": "3842",
+    "word": "n.办理，处理；(一笔)交易，业务",
+    "translation": "3842"
+  },
+  {
+    "id": "3843",
+    "word": "vt. save from danger 拯救，营救，挽救",
+    "translation": "3843"
+  },
+  {
+    "id": "3844",
+    "word": "n.对应的人(或物)；对手(方)",
+    "translation": "3844"
+  },
+  {
+    "id": "3845",
+    "word": "ad.历史地；与历史有关",
+    "translation": "3845"
+  },
+  {
+    "id": "3846",
+    "word": "ad.强有力地；牢牢地",
+    "translation": "3846"
+  },
+  {
+    "id": "3847",
+    "word": "a.温和的，温柔的；轻微的，不严重的",
+    "translation": "3847"
+  },
+  {
+    "id": "3848",
+    "word": "n.骑手，骑车人",
+    "translation": "3848"
+  },
+  {
+    "id": "3849",
+    "word": "n.玩具娃娃",
+    "translation": "3849"
+  },
+  {
+    "id": "3850",
+    "word": "n.中午",
+    "translation": "3850"
+  },
+  {
+    "id": "3851",
+    "word": "vt.展出,显示",
+    "translation": "3851"
+  },
+  {
+    "id": "3852",
+    "word": "prep. 在...之中",
+    "translation": "3852"
+  },
+  {
+    "id": "3853",
+    "word": "a.同一的；完全相同的",
+    "translation": "3853"
+  },
+  {
+    "id": "3854",
+    "word": "a.精确的，严格的",
+    "translation": "3854"
+  },
+  {
+    "id": "3855",
+    "word": "a.担心的；渴望的",
+    "translation": "3855"
+  },
+  {
+    "id": "3856",
+    "word": "a.结构的",
+    "translation": "3856"
+  },
+  {
+    "id": "3857",
+    "word": "a.(市镇的)居住的；住宅区的",
+    "translation": "3857"
+  },
+  {
+    "id": "3858",
+    "word": "a.高声的",
+    "translation": "3858"
+  },
+  {
+    "id": "3859",
+    "word": "vt./vi.诊断(疾病)；判断",
+    "translation": "3859"
+  },
+  {
+    "id": "3860",
+    "word": "n.碳水化合物；[pl.]淀粉质食物",
+    "translation": "3860"
+  },
+  {
+    "id": "3861",
+    "word": "n.自由，自由权；冒昧，失礼；特许权，特权",
+    "translation": "3861"
+  },
+  {
+    "id": "3862",
+    "word": "n.招贴，海报",
+    "translation": "3862"
+  },
+  {
+    "id": "3863",
+    "word": "n.神学，宗教",
+    "translation": "3863"
+  },
+  {
+    "id": "3864",
+    "word": "a.非赢利的",
+    "translation": "3864"
+  },
+  {
+    "id": "3865",
+    "word": "vi.&amp;n.爬(行)",
+    "translation": "3865"
+  },
+  {
+    "id": "3866",
+    "word": "n.氧，氧气",
+    "translation": "3866"
+  },
+  {
+    "id": "3867",
+    "word": "a.英俊的；大方的",
+    "translation": "3867"
+  },
+  {
+    "id": "3868",
+    "word": "n.魔法，魔术 a.有魔力的",
+    "translation": "3868"
+  },
+  {
+    "id": "3869",
+    "word": "n.总数；金额 vi.共计 vt.总结",
+    "translation": "3869"
+  },
+  {
+    "id": "3870",
+    "word": "conj.假如，若是",
+    "translation": "3870"
+  },
+  {
+    "id": "3871",
+    "word": "n.商人",
+    "translation": "3871"
+  },
+  {
+    "id": "3872",
+    "word": "a.有希望的；有前途的",
+    "translation": "3872"
+  },
+  {
+    "id": "3873",
+    "word": "a.意识到的，感到的；神志清醒的",
+    "translation": "3873"
+  },
+  {
+    "id": "3874",
+    "word": "n.决心，决定",
+    "translation": "3874"
+  },
+  {
+    "id": "3875",
+    "word": "n.捐献者；赠送人；（组织、器官等的）供体",
+    "translation": "3875"
+  },
+  {
+    "id": "3876",
+    "word": "pron.她的",
+    "translation": "3876"
+  },
+  {
+    "id": "3877",
+    "word": "n.牧师",
+    "translation": "3877"
+  },
+  {
+    "id": "3878",
+    "word": "n.爵士乐",
+    "translation": "3878"
+  },
+  {
+    "id": "3879",
+    "word": "n.a musical play 歌剧(院)",
+    "translation": "3879"
+  },
+  {
+    "id": "3880",
+    "word": "Japanese n.日本人；日语；日文 a.日本的；日本语的 , adj. 日本的；n. 日本人",
+    "translation": "3880"
+  },
+  {
+    "id": "3881",
+    "word": "vt./vi./n.咬，叮，蜇",
+    "translation": "3881"
+  },
+  {
+    "id": "3882",
+    "word": "n.构架，框架",
+    "translation": "3882"
+  },
+  {
+    "id": "3883",
+    "word": "a.坏的，邪恶的",
+    "translation": "3883"
+  },
+  {
+    "id": "3884",
+    "word": "n.获取",
+    "translation": "3884"
+  },
+  {
+    "id": "3885",
+    "word": "n.(地面的)坑，洼；(田径场上的)沙坑",
+    "translation": "3885"
+  },
+  {
+    "id": "3886",
+    "word": "n.&amp;vt.(紧紧)拥抱",
+    "translation": "3886"
+  },
+  {
+    "id": "3887",
+    "word": "n.野生动植物",
+    "translation": "3887"
+  },
+  {
+    "id": "3888",
+    "word": "v.处罚，惩罚",
+    "translation": "3888"
+  },
+  {
+    "id": "3889",
+    "word": "n.巨人；巨物，巨大的动物 a.巨大的",
+    "translation": "3889"
+  },
+  {
+    "id": "3890",
+    "word": "a.首要的；最初的",
+    "translation": "3890"
+  },
+  {
+    "id": "3891",
+    "word": "n.公平；公正",
+    "translation": "3891"
+  },
+  {
+    "id": "3892",
+    "word": "a.&amp;ad.错误的，有毛病的；错，不对",
+    "translation": "3892"
+  },
+  {
+    "id": "3893",
+    "word": "n.门口；门道",
+    "translation": "3893"
+  },
+  {
+    "id": "3894",
+    "word": "n.离开，启程，出发",
+    "translation": "3894"
+  },
+  {
+    "id": "3895",
+    "word": "n.电梯，升降机",
+    "translation": "3895"
+  },
+  {
+    "id": "3896",
+    "word": "a.青少年的",
+    "translation": "3896"
+  },
+  {
+    "id": "3897",
+    "word": "n.引导，指导",
+    "translation": "3897"
+  },
+  {
+    "id": "3898",
+    "word": "n.快乐；幸福",
+    "translation": "3898"
+  },
+  {
+    "id": "3899",
+    "word": "n.雕像",
+    "translation": "3899"
+  },
+  {
+    "id": "3900",
+    "word": "n.追踪，追捕；追求，寻求；乐趣，消遣",
+    "translation": "3900"
+  },
+  {
+    "id": "3901",
+    "word": "v.&amp;n.修理",
+    "translation": "3901"
+  },
+  {
+    "id": "3902",
+    "word": "a.合宜的；得体的",
+    "translation": "3902"
+  },
+  {
+    "id": "3903",
+    "word": "n.[口]体育馆，健身房",
+    "translation": "3903"
+  },
+  {
+    "id": "3904",
+    "word": "a.口头的，口的",
+    "translation": "3904"
+  },
+  {
+    "id": "3905",
+    "word": "n.办事员，公务员；(美)店员",
+    "translation": "3905"
+  },
+  {
+    "id": "3906",
+    "word": "a.以色列的",
+    "translation": "3906"
+  },
+  {
+    "id": "3907",
+    "word": "n.信封",
+    "translation": "3907"
+  },
+  {
+    "id": "3908",
+    "word": "n.目的地，终点",
+    "translation": "3908"
+  },
+  {
+    "id": "3909",
+    "word": "n.拳头",
+    "translation": "3909"
+  },
+  {
+    "id": "3910",
+    "word": "v.赞同，支持",
+    "translation": "3910"
+  },
+  {
+    "id": "3911",
+    "word": "n.考察；勘探；探查",
+    "translation": "3911"
+  },
+  {
+    "id": "3912",
+    "word": "a.慷慨的，大方的",
+    "translation": "3912"
+  },
+  {
+    "id": "3913",
+    "word": "Bath 巴斯(英国城市) , n.浴，洗澡；浴缸",
+    "translation": "3913"
+  },
+  {
+    "id": "3914",
+    "word": "vt. save from danger 拯救，营救，挽救",
+    "translation": "3914"
+  },
+  {
+    "id": "3915",
+    "word": "ad.由此，从而",
+    "translation": "3915"
+  },
+  {
+    "id": "3916",
+    "word": "a.all 全面的",
+    "translation": "3916"
+  },
+  {
+    "id": "3917",
+    "word": "指示符",
+    "translation": "3917"
+  },
+  {
+    "id": "3918",
+    "word": "n.阳光；日照",
+    "translation": "3918"
+  },
+  {
+    "id": "3919",
+    "word": "n.反馈",
+    "translation": "3919"
+  },
+  {
+    "id": "3920",
+    "word": "n.光谱；波谱",
+    "translation": "3920"
+  },
+  {
+    "id": "3921",
+    "word": "n.紫色，紫红色 a.紫色",
+    "translation": "3921"
+  },
+  {
+    "id": "3922",
+    "word": "n.激光",
+    "translation": "3922"
+  },
+  {
+    "id": "3923",
+    "word": "a.大胆的",
+    "translation": "3923"
+  },
+  {
+    "id": "3924",
+    "word": "a.不愿意的，勉强的",
+    "translation": "3924"
+  },
+  {
+    "id": "3925",
+    "word": "a.起始的",
+    "translation": "3925"
+  },
+  {
+    "id": "3926",
+    "word": "n.专门知识(技能等)；专家鉴定，评价",
+    "translation": "3926"
+  },
+  {
+    "id": "3927",
+    "word": "ad.实际上",
+    "translation": "3927"
+  },
+  {
+    "id": "3928",
+    "word": "n.=programme 计划；程序；节目 vt.编程序",
+    "translation": "3928"
+  },
+  {
+    "id": "3929",
+    "word": "n.图画",
+    "translation": "3929"
+  },
+  {
+    "id": "3930",
+    "word": "n.曲调；和谐，协调 vt.调音；使合谐，调节",
+    "translation": "3930"
+  },
+  {
+    "id": "3931",
+    "word": "n.年龄",
+    "translation": "3931"
+  },
+  {
+    "id": "3932",
+    "word": "vt.主动讲；自愿提供",
+    "translation": "3932"
+  },
+  {
+    "id": "3933",
+    "word": "n.暗示，迹象",
+    "translation": "3933"
+  },
+  {
+    "id": "3934",
+    "word": "ad.严厉地",
+    "translation": "3934"
+  },
+  {
+    "id": "3935",
+    "word": "vt.使列队行进 n.游行；检阅",
+    "translation": "3935"
+  },
+  {
+    "id": "3936",
+    "word": "n.辩护者；律师；提倡者 vt.提倡，拥护",
+    "translation": "3936"
+  },
+  {
+    "id": "3937",
+    "word": "n.领域；王国",
+    "translation": "3937"
+  },
+  {
+    "id": "3938",
+    "word": "vt.禁止，取缔 n.禁止；禁令",
+    "translation": "3938"
+  },
+  {
+    "id": "3939",
+    "word": "vt.剥(光)；剥夺",
+    "translation": "3939"
+  },
+  {
+    "id": "3940",
+    "word": "vt.offset 取消，撤消；删去",
+    "translation": "3940"
+  },
+  {
+    "id": "3941",
+    "word": "n.混合物",
+    "translation": "3941"
+  },
+  {
+    "id": "3942",
+    "word": "n.治疗专家",
+    "translation": "3942"
+  },
+  {
+    "id": "3943",
+    "word": "n.薄片 v.切，割",
+    "translation": "3943"
+  },
+  {
+    "id": "3944",
+    "word": "n.(水果、蔬菜)皮 vi.剥落 vt.削去...的皮",
+    "translation": "3944"
+  },
+  {
+    "id": "3945",
+    "word": "n.意大利馅饼，比萨饼",
+    "translation": "3945"
+  },
+  {
+    "id": "3946",
+    "word": "n.接受者，接收者",
+    "translation": "3946"
+  },
+  {
+    "id": "3947",
+    "word": "vi.犹豫，迟疑不决",
+    "translation": "3947"
+  },
+  {
+    "id": "3948",
+    "word": "v.掷，弹",
+    "translation": "3948"
+  },
+  {
+    "id": "3949",
+    "word": "n.会计(学)",
+    "translation": "3949"
+  },
+  {
+    "id": "3950",
+    "word": "vt.辩论",
+    "translation": "3950"
+  },
+  {
+    "id": "3951",
+    "word": "n.偏见",
+    "translation": "3951"
+  },
+  {
+    "id": "3952",
+    "word": "int.哼! 哈!",
+    "translation": "3952"
+  },
+  {
+    "id": "3953",
+    "word": "n.隐喻",
+    "translation": "3953"
+  },
+  {
+    "id": "3954",
+    "word": "n.蜡烛",
+    "translation": "3954"
+  },
+  {
+    "id": "3955",
+    "word": "n.柄，把手 vt.运用，操纵；经营，管理",
+    "translation": "3955"
+  },
+  {
+    "id": "3956",
+    "word": "vi.担心",
+    "translation": "3956"
+  },
+  {
+    "id": "3957",
+    "word": "a.司法的，法庭的，审判的；公正的",
+    "translation": "3957"
+  },
+  {
+    "id": "3958",
+    "word": "n.存在，实体；统一性",
+    "translation": "3958"
+  },
+  {
+    "id": "3959",
+    "word": "n.痛苦",
+    "translation": "3959"
+  },
+  {
+    "id": "3960",
+    "word": "a.专任的",
+    "translation": "3960"
+  },
+  {
+    "id": "3961",
+    "word": "v.感觉，感到",
+    "translation": "3961"
+  },
+  {
+    "id": "3962",
+    "word": "n.灯 vt.照亮",
+    "translation": "3962"
+  },
+  {
+    "id": "3963",
+    "word": "n.废料；垃圾；废物",
+    "translation": "3963"
+  },
+  {
+    "id": "3964",
+    "word": "n.仆人",
+    "translation": "3964"
+  },
+  {
+    "id": "3965",
+    "word": "n.附加物",
+    "translation": "3965"
+  },
+  {
+    "id": "3966",
+    "word": "a.规章的；调节的",
+    "translation": "3966"
+  },
+  {
+    "id": "3967",
+    "word": "a.外交上的",
+    "translation": "3967"
+  },
+  {
+    "id": "3968",
+    "word": "a.文雅的，雅致的",
+    "translation": "3968"
+  },
+  {
+    "id": "3969",
+    "word": "adv.,prep.,adj./n.在里面；在…里面",
+    "translation": "3969"
+  },
+  {
+    "id": "3970",
+    "word": "a.招待会",
+    "translation": "3970"
+  },
+  {
+    "id": "3971",
+    "word": "vi.消失，突然不见",
+    "translation": "3971"
+  },
+  {
+    "id": "3972",
+    "word": "ad.自动地；无意识地",
+    "translation": "3972"
+  },
+  {
+    "id": "3973",
+    "word": "n.下巴",
+    "translation": "3973"
+  },
+  {
+    "id": "3974",
+    "word": "vi.逐渐变弱",
+    "translation": "3974"
+  },
+  {
+    "id": "3975",
+    "word": "n.需要，必要性；必需品",
+    "translation": "3975"
+  },
+  {
+    "id": "3976",
+    "word": "vt.承认；坦白",
+    "translation": "3976"
+  },
+  {
+    "id": "3977",
+    "word": "n.种族歧视，种族偏见；种族主义",
+    "translation": "3977"
+  },
+  {
+    "id": "3978",
+    "word": "n.(竞的)参加者；导火线，起因，发令员",
+    "translation": "3978"
+  },
+  {
+    "id": "3979",
+    "word": "n.内部",
+    "translation": "3979"
+  },
+  {
+    "id": "3980",
+    "word": "n.银行业",
+    "translation": "3980"
+  },
+  {
+    "id": "3981",
+    "word": "a.偶然的，碰巧的",
+    "translation": "3981"
+  },
+  {
+    "id": "3982",
+    "word": "n.严肃，认真；重要性；［物］重力",
+    "translation": "3982"
+  },
+  {
+    "id": "3983",
+    "word": "v.注册，登记",
+    "translation": "3983"
+  },
+  {
+    "id": "3984",
+    "word": "vi.变少，变小，降低 vt.减少，减小，降低",
+    "translation": "3984"
+  },
+  {
+    "id": "3985",
+    "word": "n.阻止，妨碍，预防",
+    "translation": "3985"
+  },
+  {
+    "id": "3986",
+    "word": "Arab n.阿拉伯人 , n. 阿拉伯人",
+    "translation": "3986"
+  },
+  {
+    "id": "3987",
+    "word": "n.价值，实用性，重要性",
+    "translation": "3987"
+  },
+  {
+    "id": "3988",
+    "word": "vt.使减到最少",
+    "translation": "3988"
+  },
+  {
+    "id": "3989",
+    "word": "n.(连骨的)块肉",
+    "translation": "3989"
+  },
+  {
+    "id": "3990",
+    "word": "n.演出者，表演者；履行者，执行者",
+    "translation": "3990"
+  },
+  {
+    "id": "3991",
+    "word": "n.意图，目的",
+    "translation": "3991"
+  },
+  {
+    "id": "3992",
+    "word": "vt.[常被动]使孤立；使脱离；使隔离",
+    "translation": "3992"
+  },
+  {
+    "id": "3993",
+    "word": "vt.(用泵)抽水 n.泵",
+    "translation": "3993"
+  },
+  {
+    "id": "3994",
+    "word": "n.详细目录，清单",
+    "translation": "3994"
+  },
+  {
+    "id": "3995",
+    "word": "a.多产的，富有的",
+    "translation": "3995"
+  },
+  {
+    "id": "3996",
+    "word": "n.组装；集会",
+    "translation": "3996"
+  },
+  {
+    "id": "3997",
+    "word": "a.公民的，市民的",
+    "translation": "3997"
+  },
+  {
+    "id": "3998",
+    "word": "n.丝绸",
+    "translation": "3998"
+  },
+  {
+    "id": "3999",
+    "word": "n.重要性，重大；巨大，广大",
+    "translation": "3999"
+  },
+  {
+    "id": "4000",
+    "word": "a.陡峭的",
+    "translation": "4000"
+  }
+]

@@ -4753,7 +4753,6 @@ n.金属
 1585
 fat
 fat a.肥胖的；厚的，丰满的 n.脂肪，肥肉 , (file allocation table)文件分配
-表
 1586
 ticket
 n.门票，车票
@@ -5194,8 +5193,7 @@ earth
 earth n.地球；陆地，地面；土，泥土，土壤；土地 , 地球
 1732
 Japanese
-Japanese n.日本人；日语；日文 a.日本的；日本语的 , adj. 日本的；n. 日
-本人
+Japanese n.日本人；日语；日文 a.日本的；日本语的 , adj. 日本的；n. 日本人
 1733
 chest
 n.木盒子
